@@ -48,23 +48,23 @@
   "
 >
   <!-- Facebook -->
-  <a href="#" style="width: 35px; height: 35px; transform: rotate(0deg); opacity: 1;">
+  <a href="https://www.facebook.com/delcomBj/?locale=fr_FR" style="width: 35px; height: 35px; transform: rotate(0deg); opacity: 1;">
   <img src="@/assets/images/Group.png" alt="Facebook" style="width: 100%; height: 100%;" />
 </a>
 
 
   <!-- Instagram -->
-  <a href="#" style="width: 35px; height: 35px; transform: rotate(0deg); opacity: 1;">
+  <a href="https://www.instagram.com/delcomgroup/" style="width: 35px; height: 35px; transform: rotate(0deg); opacity: 1;">
     <img src="@/assets/images/Group (1).png" alt="Instagram" style="width: 100%; height: 100%;" />
   </a>
 
   <!-- LinkedIn -->
-  <a href="#" style="width: 35px; height: 35px; transform: rotate(0deg); opacity: 1;">
+  <a href="https://www.linkedin.com/company/delcomgroup/" style="width: 35px; height: 35px; transform: rotate(0deg); opacity: 1;">
     <img src="@/assets/images/Group (2).png" alt="LinkedIn" style="width: 100%; height: 100%;" />
   </a>
 
   <!-- YouTube -->
-  <a href="#" style="width: 35px; height: 35px; transform: rotate(0deg); opacity: 1;">
+  <a href="https://www.youtube.com/@delcomgroup2257" style="width: 35px; height: 35px; transform: rotate(0deg); opacity: 1;">
     <img src="@/assets/images/Group (3).png" alt="YouTube" style="width: 100%; height: 100%;" />
   </a>
 </div>
@@ -304,9 +304,15 @@ leading-trim: NONE;
 line-height: 100%;
 letter-spacing: 0%;
 text-align: right;
-
 ">
-        Copyright 2022 DELCOM | Mentions légales et Politique de confidentialité
+        
+        
+         <router-link
+    to="/mention_legale"
+    class="hover:text-yellow-400"
+  >
+    Copyright 2022 DELCOM | Mentions légales et Politique de confidentialité
+  </router-link>
       </div>
     </div>
   </footer>

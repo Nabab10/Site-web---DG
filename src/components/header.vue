@@ -58,35 +58,46 @@
 >
 
   <div
-    class="
-      w-[520px]
-      h-[40px]
-      px-[40px]
-      py-[10px]
-      flex
-      items-center
-      justify-between
-      gap-[35px]
-      rounded-[50px]
-      opacity-100
-    "
-  >
-    <a
-  href="#"
-  class="w-[59px] h-[20px] flex items-center justify-center gap-[10px] text-white font-be-vietnam font-normal hover:HoverA1 transition"
+  class="
+    flex
+    items-center
+    justify-start
+    gap-[50px]   <!-- espace plus grand entre les liens -->
+    px-[40px]
+    py-[10px]
+    rounded-[50px]
+    opacity-100
+  "
 >
-  Accueil
-</a>
-    <a href="#" class="w-[141px] h-[20px] flex items-center justify-center gap-[10px] text-white font-be-vietnam font-normal hover:HoverA1 transition">
-      Qui sommes-nous
-    </a>
-    <a href="#" class="w-[99px] h-[20px] flex items-center justify-center gap-[10px] text-white font-be-vietnam font-normal hover:HoverA1 transition">
-      Nos services
-    </a>
-    <a href="#" class="w-[36px] h-[20px] flex items-center justify-center gap-[10px] text-white font-be-vietnam font-normal hover:HoverA1 transition">
-      Blog
-    </a>
-  </div>
+  <router-link
+    to="/"
+    class="text-white font-be-vietnam font-normal text-base hover:HoverA1 transition"
+  >
+    Accueil
+  </router-link>
+
+  <router-link
+    to="/apropos"
+    class="text-white font-be-vietnam font-normal text-base hover:HoverA1 transition"
+  >
+    Qui sommes-nous
+  </router-link>
+
+  <router-link
+    to="/services"
+    class="text-white font-be-vietnam font-normal text-base hover:HoverA1 transition"
+  >
+    Nos services
+  </router-link>
+
+  <router-link
+    to="/blogs"
+    class="text-white font-be-vietnam font-normal text-base hover:HoverA1 transition"
+  >
+    Blogs
+  </router-link>
+</div>
+
 
   <a
   href="#"
