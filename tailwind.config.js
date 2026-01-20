@@ -20,8 +20,10 @@ export default {
           900: '#1e3a8a',
         },
       },
+      fontFamily: {   // ✅ BON emplacement
+        bebas: ["'Bebas Neue'", "sans-serif"],
+      },
     },
   },
   plugins: [],
-}
-
+};

@@ -19,6 +19,7 @@
           class="text-white font-be-vietnam font-normal text-base hover:HoverA1 transition nav-link-hover">
           Accueil
         </router-link>
+        
         <router-link to="/apropos"
           class="text-white font-be-vietnam font-normal text-base hover:HoverA1 transition nav-link-hover">
           À propos
