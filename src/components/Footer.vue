@@ -127,18 +127,18 @@ button {
   transition: all 0.3s ease;
 }
 
-/* Responsive pour mobile */
+
 @media (max-width: 767px) {
   .max-w-[1440px] {
     padding: 20px;
   }
 
-  /* Ajustement des colonnes en mode mobile */
+
   .flex.flex-col.md\:flex-row {
     flex-direction: column;
   }
 
-  /* Largeur pleine pour les sections en mobile */
+
   .w-full.md\:w-\[263px\],
   .w-full.md\:w-\[141px\] {
     width: 100%;
