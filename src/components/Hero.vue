@@ -35,7 +35,7 @@
 
 <script setup>
 import { ref, onMounted, onBeforeUnmount } from "vue";
-import Header from '@/components/Header.vue';
+import Header from '@/components/header.vue';
 
 const isExpertiseOpen = ref(false);
 const isFormationsOpen = ref(false);
