@@ -5,6 +5,10 @@
     <Hero />
     <About />
        <Offres/>
+       <Stats/>
+        <Filiere/>
+        <Reference/>
+        <Ressource/>
     <Footer />
   </div>
 </template>
@@ -13,6 +17,10 @@
 import Hero from '@/components/Hero.vue';
 import About from '@/components/About.vue';
 import Footer from '@/components/Footer.vue'
-import Offres from '@/components/offres.vue'
+import Offres from '@/components/Offres.vue';
+import Stats from '@/components/Stats.vue';
+import Filiere from '@/components/Filiere.vue';
 import Meta from '@/components/Meta.vue'
+import Reference from '@/components/Reference.vue'
+import Ressource from '@/components/Ressource.vue'
 </script>
