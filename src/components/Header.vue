@@ -242,7 +242,6 @@ onBeforeUnmount(() => {
   width: 100%;
 }
 
-/* Bouton Contactez-nous */
 .contact-btn {
   padding: 8px 15px;
   gap: 10px;
@@ -280,7 +279,6 @@ onBeforeUnmount(() => {
   opacity: 1;
 }
 
-/* Bouton Demander un devis dans le menu mobile */
 .contact-btn-mobile {
   transition: all 0.3s ease;
 }

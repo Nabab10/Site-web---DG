@@ -35,7 +35,7 @@
 
 <script setup>
 import { ref, onMounted, onBeforeUnmount } from "vue";
-import Header from '@/components/header.vue';
+import Header from '@/components/Header.vue';
 
 const isExpertiseOpen = ref(false);
 const isFormationsOpen = ref(false);
@@ -63,9 +63,8 @@ function startTypewriter() {
   showButton.value = false;
   showCursor.value = true;
   
-  // Calculer la durée totale de l'animation
   const totalChars = textParts.reduce((sum, part) => sum + part.text.length, 0);
-  const typewriterDuration = totalChars * 30; // 30ms par caractère
+  const typewriterDuration = totalChars * 30;
   
   typewriterInterval = setInterval(() => {
     if (currentPartIndex < textParts.length) {
@@ -75,12 +74,10 @@ function startTypewriter() {
         const char = currentPart.text[currentCharIndex];
         
         if (currentPart.isHighlight) {
-          // Pour la partie highlightée, construire le span complet progressivement
           const partialText = currentPart.text.substring(0, currentCharIndex + 1);
           const beforeHighlight = textParts.slice(0, currentPartIndex).map(p => p.text).join('');
           displayedText.value = beforeHighlight + `<span class="text-yellow-400">${partialText}</span>`;
         } else {
-          // Pour le texte normal, ajouter caractère par caractère
           const beforeText = textParts.slice(0, currentPartIndex).map(p => 
             p.isHighlight ? `<span class="text-yellow-400">${p.text}</span>` : p.text
           ).join('');
@@ -89,38 +86,32 @@ function startTypewriter() {
         
         currentCharIndex++;
       } else {
-        // Passer à la partie suivante
         currentPartIndex++;
         currentCharIndex = 0;
         
-        // Construire le texte complet jusqu'à présent
         displayedText.value = textParts.slice(0, currentPartIndex).map(p => 
           p.isHighlight ? `<span class="text-yellow-400">${p.text}</span>` : p.text
         ).join('');
       }
     } else {
-      // Animation terminée - masquer le curseur après un court délai
       displayedText.value = textParts.map(p => 
         p.isHighlight ? `<span class="text-yellow-400">${p.text}</span>` : p.text
       ).join('');
       clearInterval(typewriterInterval);
       
-      // Masquer le curseur après 500ms
       setTimeout(() => {
         showCursor.value = false;
         
-        // Afficher la description après 300ms
         setTimeout(() => {
           showDescription.value = true;
           
-          // Afficher le bouton après 500ms supplémentaires
           setTimeout(() => {
             showButton.value = true;
           }, 500);
         }, 300);
       }, 500);
     }
-  }, 30); // Vitesse d'écriture (30ms par caractère)
+  }, 30);
 }
 
 function toggleExpertise() {
@@ -147,7 +138,6 @@ function handleClickOutside(event) {
 
 onMounted(() => {
   document.addEventListener("click", handleClickOutside);
-  // Démarrer l'animation après un court délai
   setTimeout(() => {
     startTypewriter();
   }, 500);
@@ -202,7 +192,6 @@ onBeforeUnmount(() => {
   width: 100%;
 }
 
-/* Bouton Contactez-nous */
 .contact-btn {
   padding: 8px 15px;
   gap: 10px;
@@ -240,13 +229,11 @@ onBeforeUnmount(() => {
   opacity: 1;
 }
 
-/* Background global du site */
 .bg-site {
   background-color: #F6F7FF;
   opacity: 1;
 }
 
-/* Bouton En savoir plus */
 .savoir-btn {
   width: 160px;
   height: 45px;
@@ -276,7 +263,6 @@ onBeforeUnmount(() => {
   transition: all 0.3s ease;
 }
 
-/* Hover */
 .savoir-btn:hover {
   width: 180px;
   background-color: #F2DA46;
@@ -291,12 +277,10 @@ onBeforeUnmount(() => {
   transform: translateX(0);
 }
 
-/* Animations pour le texte du hero */
 .hero-title {
   animation: fadeIn 0.5s ease-out;
   animation-fill-mode: both;
 }
-
 
 .typewriter-cursor {
   display: inline-block;
@@ -344,7 +328,6 @@ onBeforeUnmount(() => {
   }
 }
 
-/* Animation supplémentaire pour le mot "solutions" */
 .hero-title .text-yellow-400 {
   display: inline-block;
   animation: highlightPulse 2s ease-in-out 1s infinite;
@@ -359,7 +342,6 @@ onBeforeUnmount(() => {
   }
 }
 
-/* Media Queries pour mobile/tablette uniquement */
 @media (max-width: 1023px) {
   section {
     padding: 15px;

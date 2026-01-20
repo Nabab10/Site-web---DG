@@ -32,3 +32,4 @@
       <img src="@/assets/images/b28defaa0793ab61b1759b3dc576b333df5e305f.png" class="w-full h-full object-cover" alt="" />
     </div>
   </template>
+

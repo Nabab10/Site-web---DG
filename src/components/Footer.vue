@@ -109,35 +109,28 @@
 </script>
 
 <style scoped>
-/* Police personnalisée */
 @import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700&display=swap');
 
-/* Application de la police à tout le footer */
 footer {
   font-family: 'Be Vietnam Pro', sans-serif;
 }
 
-/* Style des liens */
 a {
   transition: color 0.3s ease;
 }
 
-/* Style des boutons */
 button {
   transition: all 0.3s ease;
 }
-
 
 @media (max-width: 767px) {
   .max-w-[1440px] {
     padding: 20px;
   }
 
-
   .flex.flex-col.md\:flex-row {
     flex-direction: column;
   }
-
 
   .w-full.md\:w-\[263px\],
   .w-full.md\:w-\[141px\] {
@@ -145,3 +138,4 @@ button {
   }
 }
 </style>
+
