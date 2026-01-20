@@ -223,42 +223,8 @@
     </section>
 
     <!-- SECTION OFFRES DELCOM GROUP -->
-    <section class="mt-[20px] pt-[20px] px-4 lg:px-[50px]">
-      <div class="max-w-full lg:max-w-[1240px] mx-auto flex flex-col lg:flex-row">
-        <!-- OFFRE 01 -->
-        <div class="relative border-b lg:border-r border-[#D6D9F0] w-full lg:w-[488px] h-auto lg:h-[656px] py-6 lg:py-0 px-4 lg:px-0" style="padding-top: 30px; padding-left: 20px; padding-right: 20px;">
-          <span class="block lg:absolute top-[20px] lg:top-[40px] left-[20px] lg:left-[70px] text-[60px] lg:text-[96px] font-bold text-[#C9CCE6] opacity-60 leading-none">
-            01
-          </span>
-          <div class="mt-8 lg:mt-[90px] text-center lg:text-left">
-            <p class="text-[14px] font-be-vietnam text-black mb-2 lg:mb-3">OFFRE DELCOM GROUP</p>
-            <h3 class="text-[20px] lg:text-[28px] font-bold font-be-vietnam leading-[24px] lg:leading-[36px] text-black">RNI & CEM / EMF<br />& EM Compliance</h3>
-          </div>
-        </div>
 
-        <!-- OFFRE 02 -->
-        <div class="relative border-b lg:border-r border-[#D6D9F0] w-full lg:w-[488px] h-auto lg:h-[656px] py-6 lg:py-0 px-4 lg:px-0" style="padding-top: 30px; padding-left: 20px; padding-right: 20px;">
-          <span class="block lg:absolute top-[20px] lg:top-[40px] left-[20px] lg:left-[70px] text-[60px] lg:text-[96px] font-bold text-[#C9CCE6] opacity-60 leading-none">
-            02
-          </span>
-          <div class="mt-8 lg:mt-[90px] text-center lg:text-left">
-            <p class="text-[14px] font-be-vietnam text-black mb-2 lg:mb-3">OFFRE DELCOM GROUP</p>
-            <h3 class="text-[20px] lg:text-[28px] font-bold font-be-vietnam leading-[24px] lg:leading-[36px] text-black">QoS mobile /<br />Mobile QoS</h3>
-          </div>
-        </div>
 
-        <!-- OFFRE 03 -->
-        <div class="relative w-full lg:w-[488px] h-auto lg:h-[656px] py-6 lg:py-0 px-4 lg:px-0" style="padding-top: 30px; padding-left: 20px; padding-right: 20px;">
-          <span class="block lg:absolute top-[20px] lg:top-[40px] left-[20px] lg:left-[70px] text-[60px] lg:text-[96px] font-bold text-[#C9CCE6] opacity-60 leading-none">
-            03
-          </span>
-          <div class="mt-8 lg:mt-[90px] text-center lg:text-left">
-            <p class="text-[14px] font-be-vietnam text-black mb-2 lg:mb-3">OFFRE DELCOM GROUP</p>
-            <h3 class="text-[20px] lg:text-[28px] font-bold font-be-vietnam leading-[24px] lg:leading-[36px] text-black">IoT appliqué /<br />Applied IoT</h3>
-          </div>
-        </div>
-      </div>
-    </section>
   </div>
 </template>
 
