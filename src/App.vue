@@ -1,11 +1,12 @@
 <template>
   <div id="app">
+    <LoadingBar />
     <router-view />
   </div>
 </template>
 
 <script setup>
-// App principale
+import LoadingBar from '@/components/LoadingBar.vue'
 </script>
 
 <style scoped>
