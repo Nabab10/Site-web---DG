@@ -8,24 +8,23 @@
       <!-- Overlay sombre -->
       <div class="absolute inset-0 bg-black/50"></div>
       <div class="absolute inset-0 bg-gradient-to-b from-[rgba(3,12,91,0.3)] to-[rgba(5,19,145,0.4)]"></div>
-      <div class="absolute top-0 left-0 right-0 z-20 flex justify-center pt-[30px] px-0 lg:px-[30px]">
+      <div class="absolute top-0 left-0 right-0 z-20 flex justify-center pt-0 lg:pt-[30px] px-0 lg:px-[30px]">
         <Header />
-        <MobileNavbar />
       </div>
-      <!-- Contenu texte overlay pour desktop -->
-      <div class="absolute inset-0 z-10 hidden lg:flex flex-col items-center justify-start pt-12 px-4">
-        <!-- Contenu principal pour desktop -->
-        <div class="hidden lg:flex w-[1240px] h-[379px] px-[30px] pr-[20px] flex-col gap-[24px] opacity-100 max-w-full mt-auto mb-12">
-          <h1 class="hero-title w-[815px] h-[180px] text-[55px] leading-[60px] tracking-[0] font-langar font-normal text-white opacity-100">
+
+      <!-- Contenu texte overlay -->
+      <div class="absolute inset-0 z-10 flex flex-col items-start justify-end lg:justify-start pt-[80px] md:pt-[90px] lg:pt-[150px] pb-8 md:pb-12 lg:pb-0 px-4 md:px-6 lg:px-8">
+        <div class="flex flex-col items-start text-left w-full max-w-full md:max-w-[90%] lg:max-w-[1240px] lg:ml-[100px] space-y-3 md:space-y-4 lg:space-y-6">
+          <h1 class="hero-title text-[20px] sm:text-[24px] md:text-[32px] lg:text-[55px] leading-[26px] sm:leading-[30px] md:leading-[38px] lg:leading-[60px] font-langar font-normal text-white w-full lg:w-[815px] opacity-100">
             <span v-html="displayedText"></span><span v-if="showCursor" class="typewriter-cursor">|</span>
           </h1>
-          <p v-if="showDescription" class="hero-description w-[597px] h-auto text-[20px] leading-[24px] tracking-[0] font-be-vietnam font-normal text-white opacity-100">
+          <p v-if="showDescription" class="hero-description text-[13px] sm:text-[14px] md:text-[16px] lg:text-[20px] leading-[18px] sm:leading-[20px] md:leading-[22px] lg:leading-[24px] font-be-vietnam font-normal text-white w-full lg:w-[597px] opacity-100">
             <span class="font-bold">DELCOM Group</span> est une entreprise spécialisée dans les mesures et audits des rayonnements électromagnétiques non ionisants, réseaux informatiques et de télécommunications, le déploiement de la fibre optique, ainsi que la formation pratique aux métiers du numérique.
           </p>
-          <div v-if="showButton" class="hero-button">
-            <button class="savoir-btn flex items-center justify-center gap-[10px]">
-              <span class="savoir-text">En savoir plus</span>
-              <img src="@/assets/images/maki_arrow.png" alt="Arrow" class="savoir-icon" />
+          <div v-if="showButton" class="hero-button pt-2 md:pt-0">
+            <button class="savoir-btn flex items-center justify-center gap-[10px] w-[140px] sm:w-[160px] lg:w-auto h-[40px] sm:h-[45px]">
+              <span class="savoir-text text-[13px] sm:text-[14px] lg:text-base">En savoir plus</span>
+              <img src="@/assets/images/maki_arrow.png" alt="Arrow" class="savoir-icon w-[11px] h-[11px] sm:w-[12px] sm:h-[12px] lg:w-auto lg:h-auto" />
             </button>
           </div>
         </div>
@@ -37,7 +36,6 @@
 <script setup>
 import { ref, onMounted, onBeforeUnmount } from "vue";
 import Header from '@/components/header.vue';
-import MobileNavbar from '@/components/MobileNavbar.vue';
 
 const isExpertiseOpen = ref(false);
 const isFormationsOpen = ref(false);

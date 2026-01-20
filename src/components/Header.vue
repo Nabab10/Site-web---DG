@@ -1,8 +1,18 @@
 <template>
   <div
-    class="hidden lg:flex w-[1240px] h-[84px] pl-[40px] pr-[40px] px-[20px] py-[20px] items-center justify-between rounded-[100px] bg-white/30 backdrop-blur-[20px] opacity-100 navbar-glass">
-    <img src="@/assets/images/LOGO copie 1.png" alt="Logo Delcom Group" class="w-[171px] h-[44px] object-contain" />
-    <nav class="w-[1019px] h-[40px] flex items-center justify-end gap-[20px] opacity-100">
+    class="flex w-full lg:w-[1240px] h-[60px] lg:h-[84px] px-4 lg:pl-[40px] lg:pr-[40px] lg:px-[20px] items-center justify-between lg:rounded-[100px] bg-white/30 backdrop-blur-[20px] opacity-100 navbar-glass">
+    <!-- Logo -->
+    <img src="@/assets/images/LOGO copie 1.png" alt="Logo Delcom Group" class="w-[120px] lg:w-[171px] h-auto object-contain flex-shrink-0" />
+    
+    <!-- Menu burger pour mobile/tablette -->
+    <button @click="toggleMobileMenu" class="lg:hidden p-2 rounded-md focus:outline-none flex-shrink-0">
+      <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+    
+    <!-- Navigation desktop -->
+    <nav class="hidden lg:flex w-[1019px] h-[40px] items-center justify-end gap-[20px] opacity-100">
       <div class="flex items-center justify-start gap-[50px] px-[40px] py-[10px] rounded-[50px] opacity-100"
         style="width: 793px; height: 40px; gap: 25px;">
         <router-link to="/"
@@ -81,6 +91,63 @@
         <img src="@/assets/images/maki_arrow.png" alt="Arrow" class="contact-icon" />
       </a>
     </nav>
+
+    <!-- Menu Mobile/Tablette -->
+    <div v-if="isMobileMenuOpen" class="lg:hidden fixed inset-0 z-50 bg-black bg-opacity-70">
+      <div class="absolute top-0 right-0 w-[85%] h-full bg-white shadow-lg p-4 overflow-y-auto">
+        <div class="flex justify-end mb-4">
+          <button @click="toggleMobileMenu" class="p-2 rounded-md">
+            <svg class="w-8 h-8 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <nav class="flex flex-col space-y-4">
+          <router-link to="/" class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded" @click="toggleMobileMenu">Accueil</router-link>
+          <router-link to="/apropos" class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded" @click="toggleMobileMenu">À propos</router-link>
+
+          <!-- Menu Notre expertise avec sous-menus -->
+          <div class="border-b border-gray-200 pb-2">
+            <button @click="toggleMobileExpertise" class="flex justify-between items-center w-full text-black font-be-vietnam font-normal text-base py-2 px-4 rounded">
+              <span>Notre expertise</span>
+              <svg class="w-4 h-4 transition-transform duration-300" :class="{ 'rotate-180': isMobileExpertiseOpen }" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div v-if="isMobileExpertiseOpen" class="ml-4 mt-2 space-y-2">
+              <router-link to="/rni-cem" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">RNI & CEM / EMF & EM Compliance</router-link>
+              <router-link to="/qos-mobile" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">QoS mobile / Mobile QoS</router-link>
+              <router-link to="/iot" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">IoT appliqué / Applied IoT</router-link>
+            </div>
+          </div>
+
+          <!-- Menu Formations avec sous-menus -->
+          <div class="border-b border-gray-200 pb-2">
+            <button @click="toggleMobileFormations" class="flex justify-between items-center w-full text-black font-be-vietnam font-normal text-base py-2 px-4 rounded">
+              <span>Formations</span>
+              <svg class="w-4 h-4 transition-transform duration-300" :class="{ 'rotate-180': isMobileFormationsOpen }" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div v-if="isMobileFormationsOpen" class="ml-4 mt-2 space-y-2">
+              <router-link to="/reseaux" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">Réseaux (Cisco NetAcad)</router-link>
+              <router-link to="/fibre" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">Fibre optique / Fiber optics</router-link>
+            </div>
+          </div>
+
+          <router-link to="/blogs" class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded" @click="toggleMobileMenu">Ressources</router-link>
+          <router-link to="/services" class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded" @click="toggleMobileMenu">Références</router-link>
+          
+          <!-- Bouton Demander un devis dans le menu -->
+          <div class="pt-4 border-t border-gray-200">
+            <a href="#" class="contact-btn-mobile w-full flex items-center justify-center rounded-[50px] bg-[#F2DA46] transition-all duration-300 gap-[10px] py-3 px-4" @click="toggleMobileMenu">
+              <span class="contact-text-mobile text-[14px] font-be-vietnam font-normal text-[#030C5B]">Demandez un devis</span>
+              <img src="@/assets/images/maki_arrow.png" alt="Arrow" class="w-[12px] h-[12px]" />
+            </a>
+          </div>
+        </nav>
+      </div>
+    </div>
   </div>
 </template>
 
@@ -217,5 +284,19 @@ onBeforeUnmount(() => {
 .bg-site {
   background-color: #F6F7FF;
   opacity: 1;
+}
+
+/* Bouton Demander un devis dans le menu mobile */
+.contact-btn-mobile {
+  transition: all 0.3s ease;
+}
+
+.contact-btn-mobile:hover {
+  background-color: #FFE066;
+  transform: scale(1.02);
+}
+
+.contact-text-mobile {
+  font-weight: 500;
 }
 </style>
