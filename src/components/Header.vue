@@ -280,12 +280,6 @@ onBeforeUnmount(() => {
   opacity: 1;
 }
 
-/* Background global du site */
-.bg-site {
-  background-color: #F6F7FF;
-  opacity: 1;
-}
-
 /* Bouton Demander un devis dans le menu mobile */
 .contact-btn-mobile {
   transition: all 0.3s ease;
@@ -300,3 +294,4 @@ onBeforeUnmount(() => {
   font-weight: 500;
 }
 </style>
+
