@@ -1,10 +1,7 @@
 <template>
   <section class="relative flex justify-center items-start overflow-hidden  pb-[30px] bg-site">
     <div class="relative w-full h-[350px] lg:h-[636px] overflow-hidden">
-      <video autoplay loop muted class="w-full h-full object-cover">
-        <source src="@/assets/videos/ITSupportSpecialist.mp4" type="video/mp4" />
-        Votre navigateur ne supporte pas la balise vidéo.
-      </video>
+      <img src="@/assets/videos/video_hero.gif" alt="Hero animation" class="w-full h-full object-cover" />
       <!-- Overlay sombre -->
       <div class="absolute inset-0 bg-black/50"></div>
       <div class="absolute inset-0 bg-gradient-to-b from-[rgba(3,12,91,0.3)] to-[rgba(5,19,145,0.4)]"></div>
