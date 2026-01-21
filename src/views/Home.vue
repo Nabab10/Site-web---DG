@@ -9,6 +9,7 @@
         <Filiere/>
         <Reference/>
         <Ressource/>
+        <Partenaires/>
     <Footer />
   </div>
 </template>
@@ -23,4 +24,5 @@ import Filiere from '@/components/Filiere.vue';
 import Meta from '@/components/Meta.vue'
 import Reference from '@/components/Reference.vue'
 import Ressource from '@/components/Ressource.vue'
+import Partenaires from '@/components/Partenaires.vue'
 </script>

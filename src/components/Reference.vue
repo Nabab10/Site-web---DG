@@ -26,7 +26,6 @@
       <div class="right">
         <div class="ref-card" v-for="n in 6" :key="n">
           <span class="icon">
-            <!-- IMAGE A LA PLACE DE SVG -->
             <img src="/src/assets/images/no-missile_17491387 1.png" />
           </span>
           <span class="text">RNI/CEM</span>
@@ -43,6 +42,10 @@ export default {
 </script>
 
 <style scoped>
+/* Police personnalisée */
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700&family=Inter:wght@400&display=swap');
+
+/* === STYLE ORIGINAL POUR PC (1440px) === */
 .reference-section {
   width: 1440px;
   height: 582px;
@@ -146,8 +149,8 @@ export default {
 }
 
 .icon img {
-  width: 44px;      /* exact */
-  height: 44px;     /* exact */
+  width: 44px;
+  height: 44px;
   object-fit: cover;
 }
 
@@ -165,16 +168,76 @@ export default {
 }
 
 .ref-card:hover {
-  background: #FFFFFF; /* change seulement le fond */
+  background: #FFFFFF;
 }
 
 .ref-card:hover .text {
-  color: #030C5B; /* change seulement la couleur du texte */
+  color: #030C5B;
 }
 
-/* changer l'image au hover */
 .ref-card:hover .icon img {
   content: url("/src/assets/images/no-missile_17491387 1 (1).png");
 }
 
+/* === RESPONSIVE POUR MOBILE/TABLETTE (< 1440px) === */
+@media (max-width: 1439px) {
+  .reference-section {
+    width: 100%;
+    height: auto;
+    min-height: 600px;
+    padding: 20px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+  }
+
+  .content {
+    display: flex;
+    flex-direction: column;
+    grid-template-columns: none;
+    gap: 30px;
+    width: 100%;
+    height: auto;
+  }
+
+  .left {
+    width: 100%;
+    height: auto;
+    padding: 20px 0;
+  }
+
+  .text-block {
+    width: 100%;
+    height: auto;
+    text-align: center;
+    align-items: center;
+  }
+
+  .title {
+    font-size: 32px;
+  }
+
+  .desc {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .right {
+    width: 100%;
+    height: auto;
+    padding: 0 20px;
+  }
+
+  .ref-card {
+    width: 100%;
+    height: 60px;
+    padding: 10px;
+    justify-content: flex-start;
+    gap: 20px;
+  }
+
+  .text {
+    font-size: 20px;
+  }
+}
 </style>
