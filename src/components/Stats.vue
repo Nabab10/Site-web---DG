@@ -1,8 +1,8 @@
 <template>
   <!-- SECTION STATS -->
   <section
-    class="relative w-[1440px] h-[356px] overflow-hidden flex flex-col items-center justify-center"
-    style="gap: 25px; padding: 80px 179px; opacity: 1; "
+    class="relative w-full min-h-[300px] md:min-h-[356px] overflow-hidden flex flex-col items-center justify-center py-10 md:py-20 px-4 md:px-44"
+    style="gap: 20px; opacity: 1;"
   >
     <!-- Background réseau -->
     <img
@@ -11,178 +11,72 @@
       class="absolute inset-0 w-full h-full object-cover"
     />
 
+    <!-- Texte au-dessus -->
+    <div
+      class="absolute top-4 md:top-5 left-1/2 -translate-x-1/2 z-10 w-full md:w-[562px] text-2xl md:text-[40px] font-bold text-white text-center"
+      style="font-family: 'Be Vietnam Pro', sans-serif; line-height: 100%; opacity: 1;"
+    >
+      Agréé ARCEP • Agréé MTFP
+    </div>
+
     <!-- Contenu central -->
     <div
-  class="relative z-10 flex items-center justify-center text-white text-center"
-  style="
-    width: 1091px;
-    height: 120px;
-    gap: 231px;
-    opacity: 1;
-  "
-
+      class="relative z-10 flex flex-col md:flex-row items-center justify-center w-full md:w-[1091px] gap-8 md:gap-20"
+    >
       <!-- Stat 1 -->
       <div
-  class="flex flex-col items-center justify-center"
-  style="
-    width: 242px;
-    height: 120px;
-    padding: 10px;
-    opacity: 1;
-  "
->
-  <span class="text-center"
-  style="
-    width: 161px;
-    height: 81px;
-    font-family: 'Be Vietnam Pro', sans-serif;
-    font-weight: 800;
-    font-style: normal; /* ExtraBold n'existe pas en CSS, on utilise font-weight:800 */
-    font-size: 64px;
-    line-height: 100%;
-    letter-spacing: 0%;
-    opacity: 1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-  ">+150</span>
-  <p
-  class="text-center"
-  style="
-    width: 222px;
-    height: 30px;
-    font-family: 'Be Vietnam Pro', sans-serif;
-    font-weight: 400;
-    font-style: normal; /* Regular correspond à normal en CSS */
-    font-size: 24px;
-    line-height: 100%;
-    letter-spacing: 0%;
-    text-align: center;
-    opacity: 1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  "
->
-  Personnes formées
-</p>
-
-</div>
-
+        class="flex flex-col items-center justify-center w-[200px] md:w-[242px] h-auto md:h-[120px] p-2 md:p-4"
+      >
+        <span
+          class="text-center w-[120px] md:w-[161px] text-4xl md:text-6xl font-extrabold text-white"
+          style="font-family: 'Be Vietnam Pro', sans-serif; line-height: 100%;"
+        >
+          +150
+        </span>
+        <p
+          class="text-center w-[180px] md:w-[222px] text-lg md:text-2xl font-normal text-white mt-1 md:mt-2"
+          style="font-family: 'Be Vietnam Pro', sans-serif; line-height: 100%;"
+        >
+          Personnes formées
+        </p>
+      </div>
 
       <!-- Stat 2 -->
-      <div class="flex flex-col items-center justify-center"
-  style="
-    width: 242px;
-    height: 120px;
-    padding: 10px;
-    opacity: 1;
-  ">
+      <div
+        class="flex flex-col items-center justify-center w-[200px] md:w-[242px] h-auto md:h-[120px] p-2 md:p-4"
+      >
         <span
-  class="text-center"
-  style="
-    width: 161px;
-    height: 81px;
-    font-family: 'Be Vietnam Pro', sans-serif;
-    font-weight: 800;
-    font-style: normal; /* ExtraBold n'existe pas en CSS, on utilise font-weight:800 */
-    font-size: 64px;
-    line-height: 100%;
-    letter-spacing: 0%;
-    opacity: 1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-  "
->
-  +45
-</span>
-
-        <p class="text-center"
-  style="
-    width: 222px;
-    height: 30px;
-    font-family: 'Be Vietnam Pro', sans-serif;
-    font-weight: 400;
-    font-style: normal; /* Regular correspond à normal en CSS */
-    font-size: 24px;
-    line-height: 100%;
-    letter-spacing: 0%;
-    text-align: center;
-    opacity: 1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  ">Marchés exécutés</p>
+          class="text-center w-[120px] md:w-[161px] text-4xl md:text-6xl font-extrabold text-white"
+          style="font-family: 'Be Vietnam Pro', sans-serif; line-height: 100%;"
+        >
+          +45
+        </span>
+        <p
+          class="text-center w-[180px] md:w-[222px] text-lg md:text-2xl font-normal text-white mt-1 md:mt-2"
+          style="font-family: 'Be Vietnam Pro', sans-serif; line-height: 100%;"
+        >
+          Marchés exécutés
+        </p>
       </div>
 
       <!-- Stat 3 -->
-      <div class="flex flex-col items-center justify-center"
-  style="
-    width: 242px;
-    height: 120px;
-    padding: 10px;
-    opacity: 1;
-  ">
-        <span class="text-center"
-  style="
-    width: 161px;
-    height: 81px;
-    font-family: 'Be Vietnam Pro', sans-serif;
-    font-weight: 800;
-    font-style: normal; /* ExtraBold n'existe pas en CSS, on utilise font-weight:800 */
-    font-size: 64px;
-    line-height: 100%;
-    letter-spacing: 0%;
-    opacity: 1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-  ">+10</span>
-        <p class="text-center"
-  style="
-    width: 222px;
-    height: 30px;
-    font-family: 'Be Vietnam Pro', sans-serif;
-    font-weight: 400;
-    font-style: normal; /* Regular correspond à normal en CSS */
-    font-size: 24px;
-    line-height: 100%;
-    letter-spacing: 0%;
-    text-align: center;
-    opacity: 1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  ">Partenaires</p>
+      <div
+        class="flex flex-col items-center justify-center w-[200px] md:w-[242px] h-auto md:h-[120px] p-2 md:p-4"
+      >
+        <span
+          class="text-center w-[120px] md:w-[161px] text-4xl md:text-6xl font-extrabold text-white"
+          style="font-family: 'Be Vietnam Pro', sans-serif; line-height: 100%;"
+        >
+          +10
+        </span>
+        <p
+          class="text-center w-[180px] md:w-[222px] text-lg md:text-2xl font-normal text-white mt-1 md:mt-2"
+          style="font-family: 'Be Vietnam Pro', sans-serif; line-height: 100%;"
+        >
+          Partenaires
+        </p>
       </div>
     </div>
-
-    <!-- Texte au-dessus -->
-    <!-- Texte au-dessus -->
-<div
-  class="absolute top-[20px] left-1/2 -translate-x-1/2 z-10"
-  style="
-    width: 562px;
-    height: 51px;
-    font-family: 'Be Vietnam Pro', sans-serif;
-    font-weight: 700;
-    font-style: normal;
-    font-size: 40px;
-    line-height: 100%;
-    letter-spacing: 0%;
-    text-align: center;
-    text-transform: capitalize;
-    color: #FFFFFF;
-    opacity: 1;
-  "
->
-  Agréé ARCEP • Agréé MTFP
-</div>
-
   </section>
 </template>
 
@@ -191,5 +85,14 @@
 </script>
 
 <style scoped>
-/* Aucun style additionnel */
+/* Police personnalisée (à ajouter dans votre projet) */
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700;800&display=swap');
+
+/* Style pour les écrans PC (largeur ≥ 1440px) */
+@media (min-width: 1440px) {
+  section {
+    width: 1440px !important;
+    padding: 80px 179px !important;
+  }
+}
 </style>
