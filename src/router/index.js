@@ -7,7 +7,7 @@ import Mention_Legale from '@/views/Mention_Legale.vue'
 
 const routes = [
   { path: '/', name: 'Home', component: Home },
-  { path: '/apropos', name: 'Apropos', component: Apropos },
+  { path: '/a-propos', name: 'Apropos', component: Apropos },
   { path: '/blogs', name: 'Blogs', component: Blogs },
   { path: '/services', name: 'Services', component: Services },
   { path: '/mention_legale', name: 'Mention_Legale', component: Mention_Legale },

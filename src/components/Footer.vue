@@ -72,7 +72,7 @@
           </h2>
 
           <form class="flex flex-col gap-5">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-[16px] w-full" style="gap: 16px;">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-[16px] w-full" style="gap: 16px;">
               <input
                 type="text"
                 placeholder="Nom & Prénoms"

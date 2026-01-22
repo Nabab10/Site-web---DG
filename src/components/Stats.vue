@@ -6,7 +6,7 @@
   >
     <!-- Background réseau -->
     <img
-      src="@/assets/images/f81b9ab24f6be0a24c6e6ca8118b1f0585b04874.jpg"
+      src="/src/assets/images/7051fb991436a5681e0813e7c34c5f30853bbd5e.gif"
       alt="Background réseau"
       class="absolute inset-0 w-full h-full object-cover"
     />
