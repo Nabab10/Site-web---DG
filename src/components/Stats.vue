@@ -1,7 +1,7 @@
 <template>
   <!-- SECTION STATS -->
   <section
-    class="relative w-full min-h-[300px] md:min-h-[356px] overflow-hidden flex flex-col items-center justify-center py-10 md:py-20 px-4 md:px-44"
+    class="relative w-full min-h-[300px]  overflow-hidden flex flex-col items-center justify-center  md:py-20"
     style="gap: 20px; opacity: 1;"
   >
     <!-- Background réseau -->

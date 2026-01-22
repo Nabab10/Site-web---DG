@@ -3,13 +3,15 @@
     <Meta title="Accueil – Delcom Group | Réseaux, Télécommunications & IoT"
       description="Delcom Group est une entreprise spécialisée en réseaux informatiques, télécommunications et solutions IoT. Nous accompagnons les entreprises dans la conception, le déploiement et la sécurisation d'infrastructures numériques performantes et innovantes." />
     <Hero />
-    <About />
-       <Offres/>
-       <Stats/>
-        <Filiere/>
-        <Reference/>
-        <Ressource/>
-        <Partenaires/>
+    <Container>
+      <About />
+      <Offres class="mt-[150px]"/>
+      <Stats class="mt-[150px]"/>
+      <Filiere class="mt-[150px]"/>
+      <Reference class="mt-10"/>
+      <Ressource class="mt-10"/>
+      <Partenaires class="mt-10"/>
+    </Container>
     <Footer />
   </div>
 </template>
@@ -25,4 +27,5 @@ import Meta from '@/components/Meta.vue'
 import Reference from '@/components/Reference.vue'
 import Ressource from '@/components/Ressource.vue'
 import Partenaires from '@/components/Partenaires.vue'
+import Container from '@/components/Container.vue'
 </script>

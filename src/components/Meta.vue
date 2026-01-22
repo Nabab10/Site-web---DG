@@ -1,9 +1,9 @@
 <template>
-  <!-- Composant invisible qui gère les métadonnées -->
 </template>
 
 <script setup>
 import { watch, onMounted } from 'vue'
+import faviconUrl from '@/assets/favicon/fav.png'
 
 const props = defineProps({
   title: {
@@ -34,10 +34,16 @@ const props = defineProps({
 
 // Fonction pour mettre à jour les métadonnées
 const updateMeta = () => {
-  // Mise à jour du titre
   document.title = props.title
-
-  // Mise à jour ou création de la meta description
+  
+  // Mise à jour ou création du favicon
+  let faviconLink = document.querySelector('link[rel="icon"]') || document.querySelector('link[rel="shortcut icon"]')
+  if (!faviconLink) {
+    faviconLink = document.createElement('link')
+    faviconLink.setAttribute('rel', 'icon')
+    document.head.appendChild(faviconLink)
+  }
+  faviconLink.setAttribute('href', faviconUrl)
   let metaDescription = document.querySelector('meta[name="description"]')
   if (!metaDescription) {
     metaDescription = document.createElement('meta')
