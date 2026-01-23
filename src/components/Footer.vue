@@ -1,12 +1,10 @@
 <template>
-  <footer
-    class="w-full text-white"
-    style="border-top-left-radius: 50px; border-top-right-radius: 50px; background: linear-gradient(180deg, #0619C1 0%, #030C5B 100%);"
-  >
-    <div class="w-full max-w-[1490px] mx-auto px-5 md:px-40 py-14 md:py-[59px]">
-      <div class="flex flex-col md:flex-row justify-between gap-8 md:gap-[30px] w-full md:w-[1040px] h-auto md:h-[408px] opacity-100">
-        <!-- Section Entreprise -->
-        <div class="flex flex-col w-full md:w-[340px] gap-6 md:gap-[25px]">
+  <footer class="w-full text-white bg-gradient-to-b from-[#1a3db8] to-[#0d1f5f] font-['Be_Vietnam_Pro']">
+    <div class="w-full max-w-[1490px] mx-auto px-5 md:px-10 lg:px-20 py-12 md:py-16">
+      <!-- 4 colonnes principales -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-6 lg:gap-8 mb-8">
+        <!-- Colonne 1: Informations Entreprise -->
+        <div class="flex flex-col gap-4">
           <div class="flex items-center">
             <img
               src="@/assets/images/image 1.png"
@@ -14,124 +12,107 @@
               class="w-[230px] h-[61px]"
             />
           </div>
-
-          <p class="text-[16px] leading-[20px] font-normal">
+          <p class="text-sm leading-6 text-white/90">
             DELCOM est une entreprise spécialisée dans les domaines des réseaux informatiques et de télécommunications, la formation pratique, ainsi que les mesures d'expositions aux ondes électromagnétiques.
           </p>
+        </div>
 
-          <div class="flex gap-4 mt-4">
-            <!-- Réseaux sociaux -->
-            <a href="https://www.facebook.com/delcomBj/?locale=fr_FR" class="w-[35px] h-[35px]">
-              <img src="@/assets/images/Group.png" alt="Facebook" class="w-full h-full" />
-            </a>
-            <a href="https://www.instagram.com/delcomgroup/" class="w-[35px] h-[35px]">
-              <img src="@/assets/images/Group (1).png" alt="Instagram" class="w-full h-full" />
-            </a>
-            <a href="https://www.linkedin.com/company/delcomgroup/" class="w-[35px] h-[35px]">
-              <img src="@/assets/images/Group (2).png" alt="LinkedIn" class="w-full h-full" />
-            </a>
-            <a href="https://www.youtube.com/@delcomgroup2257" class="w-[35px] h-[35px]">
-              <img src="@/assets/images/Group (3).png" alt="YouTube" class="w-full h-full" />
-            </a>
+        <!-- Colonne 2: Quick Links -->
+        <div class="flex flex-col gap-4">
+          <h3 class="text-white font-bold text-base mb-2">Liens Utiles</h3>
+          <div class="flex flex-col gap-3">
+            <a href="#" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">A propos</a>
+            <a href="#" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">Contactez-nous</a>
+            <a href="#" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">Notre expertise</a>
+            <a href="#" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">Formations</a>
+            <a href="#" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">Ressources</a>
+            <a href="#" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">Références</a>
           </div>
         </div>
 
-        <!-- Liens utiles -->
-        <div class="w-full md:w-[340px] h-auto md:h-[408px] gap-[13px] opacity-100 flex flex-col">
-          <h3 class="text-[#F2DA46] font-bold text-[18px]">Liens Utiles</h3>
-
-          <a href="#" class="hover:text-yellow-400">A propos</a>
-          <a href="#" class="hover:text-yellow-400">Notre expertise</a>
-          <a href="#" class="hover:text-yellow-400">Formations</a>
-          <a href="#" class="hover:text-yellow-400">Ressources</a>
-          <a href="#" class="hover:text-yellow-400">Références</a>
-
-          <div class="flex flex-col w-full gap-4 mt-6">
-            <h3 class="text-yellow-400 font-bold text-[18px]">Adresse</h3>
-            <p class="text-[16px] leading-[20px]">
-              Ouédo, Cité Béthel GCITT, Villa 24k, Abomey-Calavi
-            </p>
-            <p class="text-[16px] leading-[20px]">
-              02 BP 1381 Cotonou, BENIN<br/>infos@delcom-tech.com
-            </p>
-            <p class="text-[16px] leading-[20px]">
-              Tel : +229 9113 4880
-            </p>
+        <!-- Colonne 3: Community -->
+        <div class="flex flex-col gap-4">
+          <h3 class="text-white font-bold text-base mb-2">Communauté</h3>
+          <div class="flex flex-col gap-3">
+            <a href="#" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">Documents</a>
+            <a href="#" class="text-white/90 hover:text-white transition-colors duration-300 text-sm flex items-center gap-1">
+              Supports
+              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+              </svg>
+            </a>
+            <a href="#" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">FAQs</a>
+            <router-link to="/mention_legale" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">
+              Politique de confidentialité
+            </router-link>
+            <a href="#" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">Actualités et blogs</a>
+            <a href="#" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">Conditions d'utilisation</a>
           </div>
         </div>
 
-        <!-- Section Formulaire -->
-        <div
-          class="from-blue-800 to-blue-950 p-6 rounded-xl w-full md:w-[340px] h-auto md:h-[332px] gap-5 md:gap-[20px] opacity-1 flex flex-col justify-between"
-        >
-          <h2
-            class="font-bold w-full md:w-[340px] h-[23px] opacity-1"
-            style="font-family: 'Be Vietnam Pro', sans-serif; font-weight: 700; font-size: 18px; line-height: 100%; letter-spacing: 0%; color: #F2DA46;"
-          >
-            Un besoin urgent ? Parlons-en.
-          </h2>
-
-          <form class="flex flex-col gap-5">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-[16px] w-full" style="gap: 16px;">
-              <input
-                type="text"
-                placeholder="Nom & Prénoms"
-                class="w-full md:w-[162px] h-[42px] px-[30px] py-[10px] border border-gray-300 rounded-[3px] bg-white text-gray-700 outline-none"
-              />
-
-              <input
-                type="email"
-                placeholder="Email"
-                class="w-full md:w-[162px] h-[42px] px-[30px] py-[10px] border border-gray-300 rounded-[3px] bg-white text-gray-700 outline-none"
-              />
-
-              <input
-                type="tel"
-                placeholder="Tél"
-                class="w-full md:w-[162px] h-[42px] px-[30px] py-[10px] border border-gray-300 rounded-[3px] bg-white text-gray-700 outline-none"
-              />
-
-              <input
-                type="text"
-                placeholder="Objet"
-                class="w-full md:w-[162px] h-[42px] px-[30px] py-[10px] border border-gray-300 rounded-[3px] bg-white text-gray-700 outline-none"
-              />
+        <!-- Colonne 4: Contact & Réseaux sociaux -->
+        <div class="flex flex-col gap-6">
+          <div class="flex flex-col gap-4">
+            <h3 class="text-white font-bold text-base">Contact</h3>
+            <div class="flex flex-col gap-2 text-sm text-white/90">
+              <p>Ouédo, Cité Béthel GCITT, Villa 24k, Abomey-Calavi</p>
+              <p>02 BP 1381 Cotonou, BENIN</p>
+              <p>infos@delcom-tech.com</p>
+              <p>Tel : +229 9113 4880</p>
             </div>
+          </div>
 
-            <textarea
-              rows="4"
-              placeholder="Message..."
-              class="w-full md:w-[340px] h-[104px] px-[30px] py-[10px] border border-gray-300 rounded-[3px] bg-white text-gray-700 outline-none resize-none"
-            ></textarea>
-
-            <button
-              type="submit"
-              class="w-[193px] h-[44px] px-[10px] py-[5px] rounded-[3px] flex items-center justify-center gap-[10px] bg-[#F2DA46] border-none cursor-pointer"
-            >
-              <span
-                class="w-[84px] h-[29px] text-[20px] font-bold text-[#0A1E3F] flex items-center justify-center"
-                style="font-family: 'Be Vietnam Pro', sans-serif; letter-spacing: 5%;"
+          <div class="flex flex-col gap-4">
+            <h3 class="text-white font-bold text-base">Suivez-nous</h3>
+            <div class="flex gap-3">
+              <a 
+                href="https://www.facebook.com/delcomBj/?locale=fr_FR" 
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-10 h-10 bg-white/10 hover:bg-white/20 rounded flex items-center justify-center transition-all duration-300 hover:scale-110"
               >
-                Envoyez
-              </span>
-            </button>
-          </form>
+                <img src="@/assets/images/Group.png" alt="Facebook" class="w-5 h-5" />
+              </a>
+              <a 
+                href="https://www.instagram.com/delcomgroup/" 
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-10 h-10 bg-white/10 hover:bg-white/20 rounded flex items-center justify-center transition-all duration-300 hover:scale-110"
+              >
+                <img src="@/assets/images/Group (1).png" alt="Instagram" class="w-5 h-5" />
+              </a>
+              <a 
+                href="https://www.linkedin.com/company/delcomgroup/" 
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-10 h-10 bg-white/10 hover:bg-white/20 rounded flex items-center justify-center transition-all duration-300 hover:scale-110"
+              >
+                <img src="@/assets/images/Group (2).png" alt="LinkedIn" class="w-5 h-5" />
+              </a>
+              <a 
+                href="https://www.youtube.com/@delcomgroup2257" 
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-10 h-10 bg-white/10 hover:bg-white/20 rounded flex items-center justify-center transition-all duration-300 hover:scale-110"
+              >
+                <img src="@/assets/images/Group (3).png" alt="YouTube" class="w-5 h-5" />
+              </a>
+            </div>
+          </div>
         </div>
       </div>
 
-      <hr class="border-gray-500 my-6 border-t border-white" />
+      <!-- Ligne de séparation -->
+      <hr class="border-t border-white/20 my-6" />
 
-      <div class="flex flex-col md:flex-row justify-between text-sm">
-        <div class="flex space-x-4 mb-2 md:mb-0">
-          <a href="#" class="hover:text-yellow-400">Privacy Policy</a>
-          <span>.</span>
-          <a href="#" class="hover:text-yellow-400">Terms & Construction</a>
-          <span>.</span>
-          <a href="#" class="hover:text-yellow-400">FAQ</a>
+      <!-- Section copyright -->
+      <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-white/70">
+        <div class="text-center md:text-left">
+          <p>Copyright © 2024 DELCOM. Tous droits réservés.</p>
         </div>
-        <div class="text-right">
-          <router-link to="/mention_legale" class="hover:text-yellow-400">
-            Copyright 2022 DELCOM | Mentions légales et Politique de confidentialité
+        <div class="flex flex-wrap items-center gap-2 text-center md:text-right">
+          <router-link to="/mention_legale" class="hover:text-white transition-colors duration-300">
+            Mentions légales
           </router-link>
         </div>
       </div>
@@ -144,44 +125,4 @@
 </script>
 
 <style scoped>
-@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700&display=swap');
-
-footer {
-  font-family: 'Be Vietnam Pro', sans-serif;
-}
-
-a {
-  transition: color 0.3s ease;
-}
-
-button {
-  transition: all 0.3s ease;
-}
-
-/* Responsive pour mobile */
-@media (max-width: 767px) {
-  .max-w-[1490px] {
-    padding: 20px;
-  }
-
-  .flex.flex-col.md\:flex-row {
-    flex-direction: column;
-  }
-
-  .w-full.md\:w-\[340px\] {
-    width: 100%;
-  }
-
-  .grid.grid-cols-2 {
-    grid-template-columns: 1fr;
-  }
-
-  .md\:w-[162px] {
-    width: 100%;
-  }
-
-  .md\:w-[340px] {
-    width: 100%;
-  }
-}
 </style>

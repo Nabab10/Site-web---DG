@@ -16,12 +16,14 @@
       <div class="flex items-center justify-start gap-[50px] px-[40px] py-[10px] rounded-[50px] opacity-100"
         style="width: 793px; height: 40px; gap: 25px;">
         <router-link to="/"
-          class="text-white font-be-vietnam font-normal text-base hover:HoverA1 transition nav-link-hover">
+          class="text-white font-be-vietnam font-normal text-base hover:HoverA1 transition nav-link-hover"
+          :class="{ 'router-link-active': route.path === '/' }">
           Accueil
         </router-link>
         
         <router-link to="/a-propos"
-          class="text-white font-be-vietnam font-normal text-base hover:HoverA1 transition nav-link-hover">
+          class="text-white font-be-vietnam font-normal text-base hover:HoverA1 transition nav-link-hover"
+          :class="{ 'router-link-active': route.path === '/a-propos' }">
           À propos
         </router-link>
 
@@ -77,11 +79,13 @@
         </div>
 
         <router-link to="/blogs"
-          class="text-white font-be-vietnam font-normal text-base hover:HoverA1 transition nav-link-hover">
+          class="text-white font-be-vietnam font-normal text-base hover:HoverA1 transition nav-link-hover"
+          :class="{ 'router-link-active': route.path === '/blogs' }">
           Ressources
         </router-link>
         <router-link to="/services"
-          class="text-white font-be-vietnam font-normal text-base hover:HoverA1 transition nav-link-hover">
+          class="text-white font-be-vietnam font-normal text-base hover:HoverA1 transition nav-link-hover"
+          :class="{ 'router-link-active': route.path === '/services' }">
           Références
         </router-link>
       </div>
@@ -104,8 +108,14 @@
           </button>
         </div>
         <nav class="flex flex-col space-y-4">
-          <router-link to="/" class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded" @click="toggleMobileMenu">Accueil</router-link>
-          <router-link to="/apropos" class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded" @click="toggleMobileMenu">À propos</router-link>
+          <router-link to="/" 
+            class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded transition-colors"
+            :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/' }"
+            @click="toggleMobileMenu">Accueil</router-link>
+          <router-link to="/a-propos" 
+            class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded transition-colors"
+            :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/a-propos' }"
+            @click="toggleMobileMenu">À propos</router-link>
 
           <!-- Menu Notre expertise avec sous-menus -->
           <div class="border-b border-gray-200 pb-2">
@@ -136,8 +146,14 @@
             </div>
           </div>
 
-          <router-link to="/blogs" class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded" @click="toggleMobileMenu">Ressources</router-link>
-          <router-link to="/services" class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded" @click="toggleMobileMenu">Références</router-link>
+          <router-link to="/blogs" 
+            class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded transition-colors"
+            :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/blogs' }"
+            @click="toggleMobileMenu">Ressources</router-link>
+          <router-link to="/services" 
+            class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded transition-colors"
+            :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/services' }"
+            @click="toggleMobileMenu">Références</router-link>
           
           <!-- Bouton Demander un devis dans le menu -->
           <div class="pt-4 border-t border-gray-200">
@@ -154,6 +170,9 @@
 
 <script setup>
 import { ref, onMounted, onBeforeUnmount } from "vue";
+import { useRoute } from "vue-router";
+
+const route = useRoute();
 
 const isExpertiseOpen = ref(false);
 const isFormationsOpen = ref(false);
@@ -241,6 +260,15 @@ onBeforeUnmount(() => {
 
 .nav-link-hover:hover::after {
   width: 100%;
+}
+
+.router-link-active {
+  color: #F2DA46;
+}
+
+.router-link-active::after {
+  width: 100%;
+  background-color: #F2DA46;
 }
 
 .contact-btn {

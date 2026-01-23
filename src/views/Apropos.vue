@@ -7,7 +7,7 @@
     <Vision />
     <Horizon />
     <Organisation />
-        <Partenaires/>
+    <Partenaires />
     <Footer />
   </div>
 </template>
