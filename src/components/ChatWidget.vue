@@ -53,25 +53,22 @@
           <div class="flex-1">
             <div class=" rounded-lg p-4 shadow-sm">
               <p class="text-sm text-gray-800 leading-relaxed">
-                Bonjour et bienvenue sur le site de <span class="font-bold text-[#030C5B]">DELCOM Group</span> ! 👋
-              </p>
-              <p class="text-sm text-gray-800 mt-2 leading-relaxed">
-                Je suis votre assistant virtuel et je suis là pour répondre à toutes vos questions. Comment puis-je vous aider aujourd'hui ?
+                <span v-html="displayedWelcomeText"></span><span v-if="isTypingWelcome" class="animate-pulse">|</span>
               </p>
             </div>
             <p class="text-xs text-gray-500 mt-1">Il y a quelques instants</p>
           </div>
         </div>
 
-        <!-- Suggestions de questions rapides -->DELCOM Group propose plusieurs services :
-        <div class="space-y-3">
-          <p class="text-xs text-gray-600 font-semibold uppercase tracking-wide">Sélectionnez une question :</p>
+        <!-- Suggestions de questions rapides -->
+        <div v-if="welcomeComplete" class="space-y-3">
           <div class="rounded">
             <button
-              v-for="(suggestion, index) in quickSuggestions"
+              v-for="(suggestion, index) in visibleSuggestions"
               :key="index"
               @click="sendQuickMessage(suggestion)"
-              class="w-full text-left  hover:bg-gray-50 px-4 py-3 text-sm font-normal text-gray-700 hover:text-[#030C5B] transition-colors duration-200 flex items-center gap-3  last:border-b-0"
+              class="w-full text-left hover:bg-gray-50 px-4 py-3 text-sm font-normal text-gray-700 hover:text-[#030C5B] transition-colors duration-200 flex items-center gap-3 last:border-b-0 animate-fade-in"
+              :style="{ animationDelay: `${index * 200}ms` }"
             >
               <svg class="w-4 h-4 text-gray-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
@@ -97,14 +94,17 @@
         </div>
         <div class="flex-1" :class="{ 'flex flex-col items-end': message.isUser }">
           <div
-            class="rounded-lg p-3 shadow-sm max-w-[80%]"
-            :class="message.isUser ? 'bg-[#030C5B] text-white' : 'bg-white text-gray-800 border-l-4 border-[#F2DA46]'"
+            class="rounded-lg p-3 max-w-[80%]"
+            :class="message.isUser ? 'bg-[#030C5B] text-white' : 'bg-white text-gray-800'"
           >
-            <p class="text-sm whitespace-pre-wrap leading-relaxed">{{ message.text }}</p>
+            <p v-if="message.isUser" class="text-sm whitespace-pre-wrap leading-relaxed">{{ message.text }}</p>
+            <p v-else class="text-sm whitespace-pre-wrap leading-relaxed">
+              <span v-html="message.displayedText || message.text"></span><span v-if="message.isTyping" class="animate-pulse">|</span>
+            </p>
             
             <!-- Réseaux sociaux après certaines réponses -->
-            <div v-if="!message.isUser && message.showSocials" class="mt-4 pt-4 border-t border-gray-200">
-              <p class="text-xs text-gray-600 mb-3 font-medium">Contactez-nous sur nos réseaux sociaux :</p>
+            <div v-if="!message.isUser && message.showSocials && !message.isTyping" class="mt-4 pt-4 border-t border-gray-200">
+              <p class="text-xs text-gray-600 mb-3 font-medium">Contactez-nous sur nos réseaux sociaux</p>
               <div class="flex gap-3">
                 <a 
                   href="https://www.facebook.com/delcomBj/?locale=fr_FR" 
@@ -200,11 +200,11 @@
           type="text"
           placeholder="Tapez votre message..."
           class="flex-1 px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#F2DA46] focus:border-[#F2DA46] text-sm"
-          :disabled="isTyping"
+          :disabled="isTyping || isBotTyping"
         />
         <button
           type="submit"
-          :disabled="!inputMessage.trim() || isTyping"
+          :disabled="!inputMessage.trim() || isTyping || isBotTyping"
           class="w-10 h-10 bg-[#F2DA46] hover:bg-[#e6c93d] text-[#030C5B] rounded-lg flex items-center justify-center transition-colors disabled:opacity-50 disabled:cursor-not-allowed font-bold"
         >
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -226,6 +226,18 @@ const messages = ref([])
 const isTyping = ref(false)
 const messagesContainer = ref(null)
 const showSuggestions = ref(true)
+
+// Vérifier si un message est en train d'être écrit
+const isBotTyping = computed(() => {
+  return messages.value.some(message => !message.isUser && message.isTyping)
+})
+
+// Variables pour l'effet de frappe du message de bienvenue
+const welcomeText = 'Bonjour et bienvenue sur le site de <span class="font-bold text-[#030C5B]">DELCOM Group</span> ! 👋\n\nJe suis votre assistant virtuel et je suis là pour répondre à toutes vos questions. Comment puis-je vous aider aujourd\'hui ?'
+const displayedWelcomeText = ref('')
+const isTypingWelcome = ref(false)
+const welcomeComplete = ref(false)
+const visibleSuggestions = ref([])
 
 const quickSuggestions = [
   { 
@@ -290,10 +302,108 @@ const knowledgeBase = {
   }
 }
 
+function typeWriter(text, callback) {
+  displayedWelcomeText.value = ''
+  isTypingWelcome.value = true
+  let index = 0
+  
+  const type = () => {
+    if (index < text.length) {
+      // Gérer les balises HTML
+      if (text[index] === '<') {
+        // Trouver la fin de la balise
+        const tagEnd = text.indexOf('>', index)
+        if (tagEnd !== -1) {
+          displayedWelcomeText.value += text.substring(index, tagEnd + 1)
+          index = tagEnd + 1
+        } else {
+          displayedWelcomeText.value += text[index]
+          index++
+        }
+      } else {
+        displayedWelcomeText.value += text[index]
+        index++
+      }
+      
+      setTimeout(type, 30) // Vitesse de frappe (30ms par caractère)
+    } else {
+      isTypingWelcome.value = false
+      if (callback) callback()
+    }
+  }
+  
+  type()
+}
+
+function typeWriterResponse(text, messageIndex, callback) {
+  if (!messages.value[messageIndex]) return
+  
+  messages.value[messageIndex].displayedText = ''
+  messages.value[messageIndex].isTyping = true
+  let index = 0
+  
+  const type = () => {
+    if (index < text.length && messages.value[messageIndex]) {
+      // Gérer les sauts de ligne
+      if (text[index] === '\n') {
+        messages.value[messageIndex].displayedText += '<br>'
+        index++
+      } else {
+        messages.value[messageIndex].displayedText += text[index]
+        index++
+      }
+      
+      scrollToBottom()
+      setTimeout(type, 20) // Vitesse de frappe (20ms par caractère pour les réponses)
+    } else {
+      if (messages.value[messageIndex]) {
+        messages.value[messageIndex].isTyping = false
+      }
+      if (callback) callback()
+    }
+  }
+  
+  type()
+}
+
+function showSuggestionsOneByOne() {
+  visibleSuggestions.value = []
+  let index = 0
+  
+  const showNext = () => {
+    if (index < quickSuggestions.length) {
+      visibleSuggestions.value.push(quickSuggestions[index])
+      index++
+      setTimeout(showNext, 200) // 200ms entre chaque question
+    }
+  }
+  
+  showNext()
+}
+
 function openChat() {
   isOpen.value = true
   hasNewMessage.value = false
   showSuggestions.value = true // Réafficher les suggestions à l'ouverture
+  
+  // Réinitialiser les variables d'animation si nécessaire
+  if (messages.value.length === 0) {
+    displayedWelcomeText.value = ''
+    welcomeComplete.value = false
+    visibleSuggestions.value = []
+    
+    // Démarrer l'animation du message de bienvenue
+    setTimeout(() => {
+      typeWriter(welcomeText, () => {
+        welcomeComplete.value = true
+        // Attendre un peu avant d'afficher les questions
+        setTimeout(() => {
+          showSuggestionsOneByOne()
+        }, 500)
+      })
+    }, 300)
+  }
+  
   scrollToBottom()
 }
 
@@ -333,15 +443,25 @@ function sendMessage() {
     const responseData = generateResponse(userMessage)
     const responseTime = new Date().toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })
     
+    // Créer le message avec le texte vide initialement
+    const messageIndex = messages.value.length
     messages.value.push({
       text: responseData.response,
+      displayedText: '',
       isUser: false,
       time: responseTime,
-      showSocials: responseData.showSocials || false
+      showSocials: responseData.showSocials || false,
+      isTyping: true
     })
 
     isTyping.value = false
     scrollToBottom()
+    
+    // Animer la frappe de la réponse
+    typeWriterResponse(responseData.response, messageIndex, () => {
+      messages.value[messageIndex].isTyping = false
+      scrollToBottom()
+    })
   }, 1500)
 }
 
@@ -383,6 +503,22 @@ onMounted(() => {
       hasNewMessage.value = true
     }
   }, 5000)
+  
+  // Si le chat est ouvert au montage, démarrer l'animation
+  if (isOpen.value && messages.value.length === 0) {
+    displayedWelcomeText.value = ''
+    welcomeComplete.value = false
+    visibleSuggestions.value = []
+    
+    setTimeout(() => {
+      typeWriter(welcomeText, () => {
+        welcomeComplete.value = true
+        setTimeout(() => {
+          showSuggestionsOneByOne()
+        }, 500)
+      })
+    }, 300)
+  }
 })
 </script>
 
@@ -400,6 +536,22 @@ onMounted(() => {
 
 .animate-slide-up {
   animation: slide-up 0.3s ease-out;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.4s ease-out forwards;
+  opacity: 0;
 }
 
 /* Scrollbar personnalisée */
