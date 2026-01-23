@@ -1,4 +1,4 @@
-<template>
+<template> 
   <header class="header">
     <!-- NAVBAR -->
     <nav class="navbar">
@@ -20,10 +20,10 @@
           <button class="nav-link dropdown-btn" @click="toggleExpertise">
             Notre expertise
             <img
-      src="/src/assets/images/weui_arrow-filled.png"
-      class="chevron-icon"
-      :class="{ 'open': isExpertiseOpen }"
-    />
+              src="/src/assets/images/weui_arrow-filled.png"
+              class="chevron-icon"
+              :class="{ 'open': isExpertiseOpen }"
+            />
           </button>
 
           <div v-if="isExpertiseOpen" class="dropdown">
@@ -38,10 +38,10 @@
           <button class="nav-link dropdown-btn" @click="toggleFormations">
             Formations
             <img
-      src="/src/assets/images/weui_arrow-filled.png"
-      class="chevron-icon"
-      :class="{ 'open': isFormationsOpen }"
-    />
+              src="/src/assets/images/weui_arrow-filled.png"
+              class="chevron-icon"
+              :class="{ 'open': isFormationsOpen }"
+            />
           </button>
 
           <div v-if="isFormationsOpen" class="dropdown">
@@ -61,12 +61,10 @@
 
       <div class="nav-right">
         <router-link to="/demander-devis" class="cta">
-    <span class="cta-text">Demandez un devis</span>
-    <img src="/src/assets/images/maki_arrow.png" alt="arrow" class="cta-icon" />
-  </router-link>
+          <span class="cta-text">Demandez un devis</span>
+          <img src="/src/assets/images/maki_arrow.png" alt="arrow" class="cta-icon" />
+        </router-link>
       </div>
-
-      
     </nav>
 
     <!-- HERO -->
@@ -80,9 +78,8 @@
 
     <!-- BADGE -->
     <div class="badge">
-  <span class="badge-text">Agréé ARCEP • Agréé MTFP</span>
-</div>
-
+      <span class="badge-text">Agréé ARCEP • Agréé MTFP</span>
+    </div>
   </header>
 </template>
 
@@ -133,7 +130,7 @@ onBeforeUnmount(() => {
 
 /* ===== HEADER ===== */
 .header {
-  width: 1440px;
+  
   height: 649px;
   position: relative;
   font-family: 'Poppins', sans-serif;
@@ -212,7 +209,6 @@ onBeforeUnmount(() => {
 }
 .nav-link.open {
   color: #FFF3A7;
-  
 }
 
 .dropdown-btn {
@@ -224,7 +220,6 @@ onBeforeUnmount(() => {
 .chevron-icon {
   width: 24px;
   height: 12px;
- 
 }
 .chevron-icon.open {
   transform: rotate(180deg); /* vers le bas */
@@ -264,7 +259,7 @@ onBeforeUnmount(() => {
   background: #FFF3A7;
 }
 .dropdown-item:first-child {
-  border-top: none; /* pas de ligne au début */
+  border-top: none;
 }
 /* CTA */
 .cta {
@@ -314,7 +309,6 @@ onBeforeUnmount(() => {
 /* HERO */
 .hero {
   position: relative;
-  width: 1440px;
   height: 538px;
   margin: 0 auto;
   padding: 38px 110px 200px 110px;
@@ -335,12 +329,11 @@ onBeforeUnmount(() => {
   height: 100%;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-end;
   align-items: center;
   text-align: center;
   color: #ffffff;
   gap: 10px;
-  justify-content: flex-end;
   padding-bottom: 10px;
 }
 
@@ -356,7 +349,6 @@ onBeforeUnmount(() => {
   margin-bottom: 12px;
 }
 
-
 .breadcrumb {
   font-size: 24px;
   opacity: 0.9;
@@ -365,7 +357,7 @@ onBeforeUnmount(() => {
 /* BADGE */
 .badge {
   position: relative;
-  width: 1440px;
+  
   height: 111px;
   margin: 0 auto;
   padding: 30px 16px;
@@ -400,6 +392,4 @@ onBeforeUnmount(() => {
   letter-spacing: 0;
   text-transform: capitalize;
 }
-
-
 </style>

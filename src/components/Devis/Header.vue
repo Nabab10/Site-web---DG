@@ -126,7 +126,7 @@ onBeforeUnmount(() => {
 
 /* ===== HEADER ===== */
 .header {
-  width: 1440px;
+  
   position: relative;
   font-family: 'Poppins', sans-serif;
   overflow: hidden;

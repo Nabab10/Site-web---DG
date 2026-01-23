@@ -1,6 +1,6 @@
 <template>
   <section
-    class="w-[1440px] px-[88px] py-[48px]
+    class=" px-[88px] py-[48px]
            flex items-center justify-center bg-[#F6F7FF]"
   >
     <!-- IMPORTANT : items-stretch -->

@@ -28,7 +28,6 @@ export default {
 @import url('https://fonts.googleapis.com/css2?family=Alberta+Sans:wght@500;700&display=swap');
 
 .about {
-  width: 1440px;
   height: 655px;
   display: flex;
   justify-content: space-between;
