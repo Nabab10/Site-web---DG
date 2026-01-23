@@ -10,8 +10,8 @@
       </div>
 
       <!-- Contenu texte overlay -->
-      <div class="absolute inset-0 z-10 flex flex-col items-start justify-end lg:justify-start pt-[80px] md:pt-[90px] lg:pt-[150px] pb-8 md:pb-12 lg:pb-0 px-4 md:px-6 lg:px-8">
-        <div class="flex flex-col items-start text-left w-full max-w-full md:max-w-[90%] lg:max-w-[1240px] lg:ml-[100px] space-y-3 md:space-y-4 lg:space-y-6">
+      <div class="absolute inset-0 z-10 flex flex-col items-start justify-end lg:justify-start pt-[80px] md:pt-[90px] lg:pt-[150px] pb-8 md:pb-12 lg:pb-0 px-4 sm:px-6 lg:px-8">
+        <div class="  flex flex-col items-start text-left w-full max-w-full md:max-w-[90%] lg:max-w-[1230px] mx-auto space-y-3 md:space-y-4 lg:space-y-6">
           <h1 class="hero-title text-[20px] sm:text-[24px] md:text-[32px] lg:text-[55px] leading-[26px] sm:leading-[30px] md:leading-[38px] lg:leading-[60px] font-langar font-normal text-white w-full lg:w-[815px] opacity-100">
             <span v-html="displayedText"></span><span v-if="showCursor" class="typewriter-cursor">|</span>
           </h1>

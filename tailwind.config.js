@@ -6,6 +6,9 @@ export default {
   ],
   theme: {
     extend: {
+      screens: {
+        'xl-custom': '1440px',
+      },
       colors: {
         primary: {
           50: '#eff6ff',
