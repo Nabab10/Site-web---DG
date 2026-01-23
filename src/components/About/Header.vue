@@ -60,11 +60,13 @@
       </ul>
 
       <div class="nav-right">
-        <button class="cta">
-          <span class="cta-text">Demandez un devis</span>
-          <img src="/src/assets/images/maki_arrow.png" alt="arrow" class="cta-icon" />
-        </button>
+        <router-link to="/demander-devis" class="cta">
+    <span class="cta-text">Demandez un devis</span>
+    <img src="/src/assets/images/maki_arrow.png" alt="arrow" class="cta-icon" />
+  </router-link>
       </div>
+
+      
     </nav>
 
     <!-- HERO -->

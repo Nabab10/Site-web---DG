@@ -86,11 +86,11 @@
         </router-link>
       </div>
 
-      <a href="#"
+      <router-link to="/demander-devis"
         class="contact-btn w-[175px] h-[38px] flex items-center justify-center rounded-[50px] bg-white transition-all duration-300 gap-[10px]">
         <span class="contact-text">Demandez un devis</span>
         <img src="@/assets/images/maki_arrow.png" alt="Arrow" class="contact-icon" />
-      </a>
+      </router-link>
     </nav>
 
     <!-- Menu Mobile/Tablette -->
