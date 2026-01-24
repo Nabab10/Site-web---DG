@@ -98,8 +98,9 @@
     </nav>
 
     <!-- Menu Mobile/Tablette -->
-    <div v-if="isMobileMenuOpen" class="lg:hidden fixed inset-0 z-50 bg-black bg-opacity-70">
-      <div class="absolute top-0 right-0 w-[85%] h-full bg-white shadow-lg p-4 overflow-y-auto">
+    <teleport to="body">
+      <div v-if="isMobileMenuOpen" class="lg:hidden fixed inset-0 z-[9999] bg-black/70">
+        <div class="absolute top-0 right-0 w-[85%] max-w-[380px] h-full bg-white shadow-lg p-4 pt-6 overflow-y-auto text-black">
         <div class="flex justify-end mb-4">
           <button @click="toggleMobileMenu" class="p-2 rounded-md">
             <svg class="w-8 h-8 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -107,11 +108,14 @@
             </svg>
           </button>
         </div>
-        <nav class="flex flex-col space-y-4">
+        <nav class="flex flex-col space-y-2">
+          <div class="flex items-center justify-start pb-2 border">
+            <img src="@/assets/logos/delcom.png" alt="Delcom" class="w-32 h-32 object-contain" />
+          </div>
           <router-link to="/" 
-            class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded transition-colors"
-            :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/' }"
+            class="text-black font-be-vietnam font-normal text-base hover:bg-gray-200 px-4 rounded transition-colors"
             @click="toggleMobileMenu">Accueil</router-link>
+            
           <router-link to="/a-propos" 
             class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded transition-colors"
             :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/a-propos' }"
@@ -163,8 +167,9 @@
             </a>
           </div>
         </nav>
+        </div>
       </div>
-    </div>
+    </teleport>
   </div>
 </template>
 

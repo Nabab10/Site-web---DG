@@ -1,6 +1,6 @@
 <template>
-  <section class="relative flex justify-center items-start overflow-hidden  pb-[30px] bg-site">
-    <div class="relative w-full h-[350px] lg:h-[636px] overflow-hidden">
+  <section class="relative flex justify-center items-start overflow-hidden pb-[30px] bg-site">
+    <div class="relative w-full h-[450px] lg:h-[636px] overflow-hidden">
       <img src="@/assets/videos/video_hero.gif" alt="Hero animation" class="w-full h-full object-cover" />
       <!-- Overlay sombre -->
       <div class="absolute inset-0 bg-black/50"></div>
@@ -10,12 +10,12 @@
       </div>
 
       <!-- Contenu texte overlay -->
-      <div class="absolute inset-0 z-10 flex flex-col items-start justify-end lg:justify-start pt-[80px] md:pt-[90px] lg:pt-[150px] pb-8 md:pb-12 lg:pb-0 px-4 sm:px-6 lg:px-8">
-        <div class="  flex flex-col items-start text-left w-full max-w-full md:max-w-[90%] lg:max-w-[1230px] mx-auto space-y-3 md:space-y-4 lg:space-y-6">
+      <div class="  absolute inset-0 z-10 flex flex-col items-start justify-start pt-[80px] md:pt-[90px] lg:pt-[150px] pb-8 md:pb-12 lg:pb-0 px-4 lg:px-8">
+        <div class="  border-red-500 flex flex-col items-start text-left w-full max-w-full md:max-w-[90%] lg:max-w-[1230px] mx-auto space-y-3 md:space-y-4 lg:space-y-6">
           <h1 class="hero-title text-[20px] sm:text-[24px] md:text-[32px] lg:text-[55px] leading-[26px] sm:leading-[30px] md:leading-[38px] lg:leading-[60px] font-langar font-normal text-white w-full lg:w-[815px] opacity-100">
             <span v-html="displayedText"></span><span v-if="showCursor" class="typewriter-cursor">|</span>
           </h1>
-          <p v-if="showDescription" class="hidden md:block hero-description text-[13px] sm:text-[14px] md:text-[16px] lg:text-[20px] leading-[18px] sm:leading-[20px] md:leading-[22px] lg:leading-[24px] font-be-vietnam font-normal text-white w-full lg:w-[597px] opacity-100">
+          <p v-if="showDescription" class=" hero-description text-[13px] sm:text-[14px] md:text-[16px] lg:text-[20px] leading-[18px] sm:leading-[20px] md:leading-[22px] lg:leading-[24px] font-be-vietnam font-normal text-white w-full lg:w-[597px] opacity-100">
             <span class="font-bold">DELCOM Group</span> est une entreprise spécialisée dans les mesures et audits des rayonnements électromagnétiques non ionisants, réseaux informatiques et de télécommunications, le déploiement de la fibre optique, ainsi que la formation pratique aux métiers du numérique.
           </p>
           <div v-if="showButton" class="hero-button pt-2 md:pt-0">
@@ -275,7 +275,7 @@ onBeforeUnmount(() => {
 }
 
 .hero-title {
-  animation: fadeIn 0.5s ease-out;
+  animation: fadeInDown 0.6s ease-out;
   animation-fill-mode: both;
 }
 
@@ -305,12 +305,12 @@ onBeforeUnmount(() => {
 }
 
 .hero-description {
-  animation: fadeInUp 0.8s ease-out;
+  animation: fadeInDown 0.8s ease-out;
   animation-fill-mode: both;
 }
 
 .hero-button {
-  animation: fadeInUp 0.8s ease-out;
+  animation: fadeInDown 0.8s ease-out;
   animation-fill-mode: both;
 }
 
@@ -318,6 +318,17 @@ onBeforeUnmount(() => {
   from {
     opacity: 0;
     transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
   }
   to {
     opacity: 1;
@@ -341,15 +352,16 @@ onBeforeUnmount(() => {
 
 @media (max-width: 1023px) {
   section {
-    padding: 15px;
+    padding: 0;
+    padding-bottom: 30px;
   }
 
   .relative.w\[1540px\] {
-    width: calc(100% + 30px);
-    height: 350px;
-    border-radius: 25px;
-    margin-left: -15px;
-    margin-right: -15px;
+    width: 100%;
+    height: 450px;
+    border-radius: 0;
+    margin-left: 0;
+    margin-right: 0;
   }
 }
 </style>

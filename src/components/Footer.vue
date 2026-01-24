@@ -7,9 +7,9 @@
         <div class="flex flex-col gap-4">
           <div class="flex items-center">
             <img
-              src="@/assets/images/image 1.png"
+              src="@/assets/logos/logo_dark.png"
               alt="Delcom Logo"
-              class="w-[230px] h-[61px]"
+              class="h-[61px] w-auto object-contain"
             />
           </div>
           <p class="text-sm leading-6 text-white/90">
