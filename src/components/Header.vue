@@ -118,7 +118,6 @@
             
           <router-link to="/a-propos" 
             class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded transition-colors"
-            :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/a-propos' }"
             @click="toggleMobileMenu">À propos</router-link>
 
           <!-- Menu Notre expertise avec sous-menus -->
