@@ -18,7 +18,7 @@ export default {
 
 <style scoped>
 .vision {
-  width: 1440px;
+ 
   height: 356px;
   padding: 80px 179px;
   background: url("/src/assets/images/b214b5b64726a34df1f9374b644b3b89c8ee5697.jpg") center/cover no-repeat;

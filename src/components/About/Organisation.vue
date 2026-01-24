@@ -69,7 +69,7 @@
 
 <style scoped>
 .organisation {
-  width: 1440px;
+ 
   display: flex;
   flex-direction: column;
   align-items: center;
