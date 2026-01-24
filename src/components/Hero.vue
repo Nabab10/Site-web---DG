@@ -1,6 +1,6 @@
 <template>
-  <section class="relative flex justify-center items-start overflow-hidden  pb-[30px] bg-site">
-    <div class="relative w-full h-[350px] lg:h-[636px] overflow-hidden">
+  <section class="relative flex justify-center items-start overflow-hidden pb-[30px] bg-site">
+    <div class="relative w-full h-[450px] lg:h-[636px] overflow-hidden">
       <img src="@/assets/videos/video_hero.gif" alt="Hero animation" class="w-full h-full object-cover" />
       <!-- Overlay sombre -->
       <div class="absolute inset-0 bg-black/50"></div>
@@ -10,8 +10,8 @@
       </div>
 
       <!-- Contenu texte overlay -->
-      <div class="absolute inset-0 z-10 flex flex-col items-start justify-end lg:justify-start pt-[80px] md:pt-[90px] lg:pt-[150px] pb-8 md:pb-12 lg:pb-0 px-4 sm:px-6 lg:px-8">
-        <div class="  flex flex-col items-start text-left w-full max-w-full md:max-w-[90%] lg:max-w-[1230px] mx-auto space-y-3 md:space-y-4 lg:space-y-6">
+      <div class="  absolute inset-0 z-10 flex flex-col items-start justify-end lg:justify-start pt-[80px] md:pt-[90px] lg:pt-[150px] pb-8 md:pb-12 lg:pb-0 px-4 lg:px-8">
+        <div class="  border-red-500 flex flex-col items-start text-left w-full max-w-full md:max-w-[90%] lg:max-w-[1230px] mx-auto space-y-3 md:space-y-4 lg:space-y-6">
           <h1 class="hero-title text-[20px] sm:text-[24px] md:text-[32px] lg:text-[55px] leading-[26px] sm:leading-[30px] md:leading-[38px] lg:leading-[60px] font-langar font-normal text-white w-full lg:w-[815px] opacity-100">
             <span v-html="displayedText"></span><span v-if="showCursor" class="typewriter-cursor">|</span>
           </h1>
@@ -341,15 +341,16 @@ onBeforeUnmount(() => {
 
 @media (max-width: 1023px) {
   section {
-    padding: 15px;
+    padding: 0;
+    padding-bottom: 30px;
   }
 
   .relative.w\[1540px\] {
-    width: calc(100% + 30px);
-    height: 350px;
-    border-radius: 25px;
-    margin-left: -15px;
-    margin-right: -15px;
+    width: 100%;
+    height: 450px;
+    border-radius: 0;
+    margin-left: 0;
+    margin-right: 0;
   }
 }
 </style>
