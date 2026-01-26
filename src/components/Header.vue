@@ -2,7 +2,9 @@
   <div
     class="flex w-full lg:w-[1240px] h-[60px] lg:h-[84px] px-4 lg:pl-[40px] lg:pr-[40px] lg:px-[20px] items-center justify-between lg:rounded-[100px] bg-white/30 backdrop-blur-[20px] opacity-100 navbar-glass">
     <!-- Logo -->
-    <img src="@/assets/images/LOGO copie 1.png" alt="Logo Delcom Group" class="w-[120px] lg:w-[171px] h-auto object-contain flex-shrink-0" />
+    <router-link to="/" class="flex-shrink-0">
+      <img src="@/assets/images/logo.png" alt="Logo Delcom Group" class="w-[120px] lg:w-[171px] h-auto object-contain" />
+    </router-link>
     
     <!-- Menu burger pour mobile/tablette -->
     <button @click="toggleMobileMenu" class="lg:hidden p-2 rounded-md focus:outline-none flex-shrink-0">
@@ -109,9 +111,9 @@
           </button>
         </div>
         <nav class="flex flex-col space-y-2">
-          <div class="flex items-center justify-start pb-2 border">
+          <router-link to="/" @click="toggleMobileMenu" class="flex items-center justify-start pb-2">
             <img src="@/assets/logos/delcom.png" alt="Delcom" class="w-32 h-32 object-contain" />
-          </div>
+          </router-link>
           <router-link to="/" 
             class="text-black font-be-vietnam font-normal text-base hover:bg-gray-200 px-4 rounded transition-colors"
             @click="toggleMobileMenu">Accueil</router-link>

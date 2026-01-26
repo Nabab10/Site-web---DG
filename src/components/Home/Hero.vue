@@ -10,12 +10,12 @@
       </div>
 
       <!-- Contenu texte overlay -->
-      <div class="  absolute inset-0 z-10 flex flex-col items-start justify-start pt-[80px] md:pt-[90px] lg:pt-[150px] pb-8 md:pb-12 lg:pb-0 px-4 lg:px-8">
-        <div class="  border-red-500 flex flex-col items-start text-left w-full max-w-full md:max-w-[90%] lg:max-w-[1230px] mx-auto space-y-3 md:space-y-4 lg:space-y-6">
-          <h1 class="hero-title text-[20px] sm:text-[24px] md:text-[32px] lg:text-[55px] leading-[26px] sm:leading-[30px] md:leading-[38px] lg:leading-[60px] font-langar font-normal text-white w-full lg:w-[815px] opacity-100">
+      <div class="  absolute inset-0 z-10 flex flex-col items-start justify-start pt-[130px] md:pt-[90px] lg:pt-[150px] pb-8 md:pb-12 lg:pb-0 px-4 lg:px-8 ">
+        <div class="flex flex-col items-start text-left w-full max-w-full md:max-w-[90%] lg:max-w-[1230px] mx-auto space-y-3 md:space-y-4 lg:space-y-6">
+          <h1 class="hero-title text-[30px] sm:text-[24px] md:text-[32px] lg:text-[55px] leading-[26px] sm:leading-[30px] md:leading-[38px] lg:leading-[60px] font-langar font-normal text-white w-full lg:w-[815px] opacity-100">
             <span v-html="displayedText"></span><span v-if="showCursor" class="typewriter-cursor">|</span>
           </h1>
-          <p v-if="showDescription" class=" hero-description text-[13px] sm:text-[14px] md:text-[16px] lg:text-[20px] leading-[18px] sm:leading-[20px] md:leading-[22px] lg:leading-[24px] font-be-vietnam font-normal text-white w-full lg:w-[597px] opacity-100">
+          <p v-if="showDescription" class=" hero-description text-[15px] sm:text-[16px] md:text-[16px] lg:text-[20px] leading-[18px] sm:leading-[20px] md:leading-[22px] lg:leading-[24px] font-be-vietnam font-normal text-white w-full lg:w-[597px] opacity-100">
             <span class="font-bold">DELCOM Group</span> est une entreprise spécialisée dans les mesures et audits des rayonnements électromagnétiques non ionisants, réseaux informatiques et de télécommunications, le déploiement de la fibre optique, ainsi que la formation pratique aux métiers du numérique.
           </p>
           <div v-if="showButton" class="hero-button pt-2 md:pt-0">
