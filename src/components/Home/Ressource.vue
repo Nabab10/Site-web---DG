@@ -60,7 +60,7 @@ export default {
   data() {
     return {
       currentIndex: 0,
-      cardWidth: 382, // 357px card + 25px gap
+      cardWidth: 382,
       visibleCards: 3,
       resources: [
         {
