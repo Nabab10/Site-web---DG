@@ -5,7 +5,7 @@
     <Hero />
     <Container class="">
       <About />
-      <Offres class="mt-[150px]"/>
+      <Offres class="mt-[50px] mb-[150px]"/>
       <Stats class="mt-[150px]"/>
       <Filiere class="mt-[150px]"/>
       <Reference class="mt-10"/>

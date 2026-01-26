@@ -3,7 +3,7 @@
     <h1 
       data-aos="fade-up" 
       data-aos-delay="100"
-      class="text-[32px] lg:text-[48px] font-be-vietnam font-bold text-[#030C5B] mb-8 lg:mb-12 text-center lg:text-left">
+      class="text-[32px] lg:text-[48px] font-be-vietnam font-bold text-[#030C5B] mb-8 lg:mb-12 text-start lg:text-left px-4">
       Nos services
     </h1>
     <div class="w-full flex flex-col lg:flex-row border 0">

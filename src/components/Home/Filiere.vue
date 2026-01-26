@@ -1,5 +1,5 @@
 <template>
-  <section class="relative w-full py-[50px] px-5 overflow-hidden flex justify-center">
+  <section class="relative w-full py-[50px]  overflow-hidden flex justify-center">
     <!-- Image background avec opacity 20% -->
     <div class="absolute inset-0 bg-[url('src/assets/images/b28defaa0793ab61b1759b3dc576b333df5e305f.png')] bg-no-repeat bg-center bg-cover opacity-20 z-0"></div>
     

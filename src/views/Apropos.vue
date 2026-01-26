@@ -4,7 +4,7 @@
       description="Delcom Group est une entreprise spécialisée en réseaux informatiques, télécommunications et solutions IoT. Nous accompagnons les entreprises dans la conception, le déploiement et la sécurisation d'infrastructures numériques performantes et innovantes." />
     <Hero />
     <Container>
-      <About class="mt-20" />
+      <About class="mt-10 md:mt-20 px-4" />
       <Vision class="mt-20" />
       <Horizon class="mt-20" />
       <Organisation class="mt-20" />

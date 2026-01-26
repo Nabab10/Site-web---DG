@@ -1,17 +1,23 @@
 <template>
-  <section class="horizon">
-    <div class="horizon__left">
+  <section 
+    ref="sectionRef"
+    class="flex flex-col lg:flex-row w-full opacity-0 translate-y-8 transition-all duration-700 ease-out"
+    :class="{ 'animate-fade-in-up': isVisible }"
+  >
+    <div class="w-full lg:w-1/2 overflow-hidden bg-white">
       <img
-        class="horizon__image"
+        class="w-full h-[300px] sm:h-[400px] lg:h-[655px] object-cover lg:rounded-br-[150px] transition-transform duration-700 hover:scale-105"
         src="/src/assets/images/7c67d0aa3754fbf71834e2d3b74bfd898a2cc884.jpg"
         alt="Horizon image"
       />
     </div>
 
-    <div class="horizon__right">
-      <h1 class="horizon__title">A l’horizon 2030 :</h1>
+    <div class="w-full lg:w-1/2 bg-white flex flex-col justify-center px-4 sm:px-8 lg:px-20 py-8 lg:py-0">
+      <h1 class="text-[#0a1a62] mb-5 lg:mb-5 font-bold text-[28px] sm:text-[32px] lg:text-[40px] leading-[230%]">
+        A l'horizon 2030 :
+      </h1>
 
-      <ul class="horizon__list">
+      <ul class="text-black list-disc pl-6 sm:pl-8 lg:pl-[30px] space-y-3 lg:space-y-4 font-normal text-[18px] sm:text-[20px] lg:text-[24px] leading-[140%] w-full lg:w-[450px]">
         <li>
           Afficher les agréments ARCEP et MTFP sur le site web de DELCOM GROUP,
           et les pages LinkedIn/Facebook/Instagram pour plus de visibilité.
@@ -25,74 +31,45 @@
 </template>
 
 <script>
+import { ref, onMounted, onBeforeUnmount } from 'vue';
+
 export default {
   name: "Horizon",
+  setup() {
+    const sectionRef = ref(null);
+    const isVisible = ref(false);
+
+    const handleScroll = () => {
+      if (!sectionRef.value) return;
+      
+      const rect = sectionRef.value.getBoundingClientRect();
+      const windowHeight = window.innerHeight || document.documentElement.clientHeight;
+      
+      if (rect.top < windowHeight * 0.8 && rect.bottom > 0) {
+        isVisible.value = true;
+      }
+    };
+
+    onMounted(() => {
+      window.addEventListener('scroll', handleScroll);
+      handleScroll();
+    });
+
+    onBeforeUnmount(() => {
+      window.removeEventListener('scroll', handleScroll);
+    });
+
+    return {
+      sectionRef,
+      isVisible
+    };
+  }
 };
 </script>
 
 <style scoped>
-.horizon {
-  display: flex;
-  width: 100%;
-}
-
-.horizon__left {
-  width: 50%;
-  overflow: hidden;
-  background: #ffffff;
-}
-
-.horizon__image {
-  
-  object-fit: cover;
-
-  width: 743px;
-height: 655px;
-angle: 0 deg;
-opacity: 1;
-border-bottom-right-radius: 150px;
-
-}
-
-.horizon__right {
-  width: 50%;
-  background: #ffffff;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 0 80px;
-
-}
-
-.horizon__title {
-  color: #0a1a62; /* bleu foncé */
-  margin-bottom: 20px;
- 
-font-weight: 700;
-font-style: Bold;
-font-size: 40px;
-leading-trim: NONE;
-line-height: 2.3;
-letter-spacing: 0%;
-
-}
-
-.horizon__list {
-  line-height: 1.4;
-  color: #000000;
-  list-style: disc;
-  padding-left: 30px;
-
-font-weight: 400;
-font-style: Regular;
-font-size: 24px;
-leading-trim: NONE;
-letter-spacing: 0%;
-width: 450px;
-height: 296px;
-angle: 0 deg;
-opacity: 1;
-
-
+.animate-fade-in-up {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
 }
 </style>
