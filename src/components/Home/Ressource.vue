@@ -222,9 +222,7 @@ export default {
       track.style.transform = `translateX(-${this.currentIndex * this.cardWidth}px)`;
     },
     updateDotIndex() {
-      // Mise à jour de l'index du dot basé sur l'animation
-      // Cette fonction sera appelée périodiquement pour synchroniser les dots
-      const animationDuration = 20000; // 20 secondes pour une boucle complète
+
       const cardsPerLoop = this.resources.length;
       const timePerCard = animationDuration / cardsPerLoop;
       
