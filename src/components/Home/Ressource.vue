@@ -160,6 +160,9 @@
 </template>
 
 <script>
+import blog1 from '@/assets/images/blogs/blog1.jpg'
+import blog2 from '@/assets/images/blogs/blog2.jpg'
+
 export default {
   name: "Ressource",
   data() {
@@ -171,21 +174,21 @@ export default {
       dotInterval: null,
       resources: [
         {
-          image: "/src/assets/images/5bc9a83db92d8e5f3fbe6a50d31641056b3a006e.jpg",
+          image: blog1,
           date: "04 Janvier 2026",
           title: "La fibre optique représente l'avenir des réseaux de télécommunication haut débit.",
           description:
             "La fibre optique représente l'avenir des réseaux de télécommunication haut débit. Elle offre des performances supérieures aux technologies traditionnelles comme le câble coaxial ou le DSL, permettant des vitesses de transfert de données beaucoup plus élevées."
         },
         {
-          image: "/src/assets/images/9d4491c33414bcb6957c00f5a6537ada56d757d3.jpg",
+          image: blog2,
           date: "04 Janvier 2026",
           title: "Les avantages de la fibre optique pour les entreprises",
           description:
             "La fibre optique offre de nombreux avantages pour les entreprises. Elle permet de transférer des données à des vitesses beaucoup plus élevées, ce qui est essentiel pour les entreprises qui ont besoin de transférer des données rapidement."
         },
         {
-          image: "/src/assets/images/9b73655be0baadb454ee10d37c1ffafe38d6e50f.jpg",
+          image: blog2,
           date: "04 Janvier 2026",
           title: "Les inconvénients de la fibre optique",
           description:

@@ -21,7 +21,7 @@
             />
           </div>
         </div>
-        <!-- Deuxième série de logos (pour l'effet infini) -->
+      
         <div class="logos-track">
           <div
             class="logo w-[140px] lg:w-[190px] h-[100px] lg:h-[132px] flex-shrink-0 flex items-center justify-center transition-transform duration-300 ease-in-out hover:-translate-y-[6px] hover:scale-105"
@@ -41,20 +41,22 @@
 </template>
 
 <script setup>
+import mapcom from '@/assets/images/partenaires/mapcom.png'
+import isocel from '@/assets/images/partenaires/isocel.png'
+import urphoran from '@/assets/images/partenaires/urphoran.png'
+import euphorbia from '@/assets/images/partenaires/euphorbia.png'
+
 const logos = [
-  { src: '/src/assets/images/f5a803fced3adc42e5cf00cc9739795143368388.png', alt: 'Mapcom' },
-  { src: '/src/assets/images/820adb56763a3ee2184346c5eb05f27a813b5c7e.png', alt: 'Barreau' },
-  { src: '/src/assets/images/3a24f92a81c22982b53190d76bdc3bed951ae60d.png', alt: 'ISDCEL' },
-  { src: '/src/assets/images/4fd1b530702ee754f5f10304033354a88c503a20.png', alt: 'Urphor' },
-  { src: '/src/assets/images/25f10de13e520b5c326cb5109c9023fbddbf5417.png', alt: 'Urphor' },
-  { src: '/src/assets/images/f5a803fced3adc42e5cf00cc9739795143368388.png', alt: 'Urphor' },
-  { src: '/src/assets/images/820adb56763a3ee2184346c5eb05f27a813b5c7e.png', alt: 'Urphor' },
+  { src: mapcom, alt: 'Mapcom' },
+  { src: isocel, alt: 'Isocel' },
+  { src: urphoran, alt: 'Urphoran' },
+  { src: euphorbia, alt: 'Euphorbia' }
 ]
 </script>
 
 <style scoped>
 .logos-scroll-container {
-  display: flex;
+  display: flex;  
   width: fit-content;
   animation: scroll-infinite 30s linear infinite;
 }
