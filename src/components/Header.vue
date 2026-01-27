@@ -39,15 +39,15 @@
           <!-- Menu déroulant Notre expertise -->
           <div v-if="isExpertiseOpen"
             class="absolute top-full mt-3 w-[380px] bg-white rounded-xl shadow-lg overflow-hidden flex flex-col items-center">
-            <router-link to="/rni-cem"
+            <router-link to="/Expertise-1"
               class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]">
               <span class="w-[300px] h-[30px] text-center flex items-center justify-center">RNI & CEM / EMF & EM Compliance</span>
             </router-link>
-            <router-link to="/qos-mobile"
+            <router-link to="/Expertise-2"
               class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]">
               <span class="w-[300px] h-[30px] text-center flex items-center justify-center">QoS mobile / Mobile QoS</span>
             </router-link>
-            <router-link to="/iot"
+            <router-link to="/Expertise-3"
               class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]">
               <span class="w-[300px] h-[30px] text-center flex items-center justify-center">IoT appliqué / Applied IoT</span>
             </router-link>
@@ -67,11 +67,11 @@
           <!-- Menu déroulant Formations -->
           <div v-if="isFormationsOpen"
             class="absolute top-full mt-3 w-[494px] bg-white rounded-xl shadow-lg overflow-hidden flex flex-col items-center">
-            <router-link to="/reseaux"
+            <router-link to="/Formation"
               class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]">
               <span class="w-[450px] h-[30px] text-center flex items-center justify-center">Réseaux (Cisco NetAcad) / Networking (Cisco NetAcad)</span>
             </router-link>
-            <router-link to="/fibre"
+            <router-link to="/Formation"
               class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]">
               <span class="w-[450px] h-[30px] text-center flex items-center justify-center">Fibre optique / Fiber optics (théorie + pratique)</span>
             </router-link>
