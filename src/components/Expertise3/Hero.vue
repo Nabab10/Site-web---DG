@@ -1,8 +1,8 @@
 <template>
-  <section class="relative flex justify-center items-start overflow-hidden pb-[30px] bg-site">
-    <div class="relative w-full h-[350px] lg:h-[636px] overflow-hidden">
+  <section class="relative flex justify-center items-start overflow-hidden bg-site">
+    <div class="relative w-full h-[280px] lg:h-[480px] overflow-hidden">
       <!-- Image de fond -->
-      <img src="/src/assets/images/c7f911f551bc0e54d7f952aa6b7e16b4aed86ac5.jpg" alt="À propos - fond" class="w-full h-full object-cover" />
+      <img :src="heroBg" alt="À propos - fond" class="w-full h-full object-cover" />
       <div class="absolute inset-0 bg-black/50"></div>
       <div class="absolute inset-0 bg-gradient-to-b from-[rgba(3,12,91,0.3)] to-[rgba(5,19,145,0.4)]"></div>
       
@@ -32,6 +32,7 @@
 
 <script setup>
 import Header from '@/components/Header.vue';
+import heroBg from '@/assets/images/c7f911f551bc0e54d7f952aa6b7e16b4aed86ac5.jpg'
 </script>
 
 <style scoped>
@@ -109,6 +110,18 @@ import Header from '@/components/Header.vue';
   }
 }
 </style>
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

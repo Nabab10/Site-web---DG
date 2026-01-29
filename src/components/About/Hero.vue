@@ -12,7 +12,7 @@
       </div>
 
       <!-- Contenu texte overlay -->
-      <div class="absolute inset-0 z-10 flex flex-col items-center justify-end pb-8 md:pb-12 lg:pb-20 px-4 sm:px-6 lg:px-8">
+      <div class="absolute inset-0 z-10 flex flex-col items-center justify-center pb-8 md:pb-12 lg:pb-20 px-4 sm:px-6 lg:px-8">
         <div class="flex flex-col items-center text-center w-full max-w-full md:max-w-[90%] lg:max-w-[1230px] mx-auto space-y-3 md:space-y-4">
           <h1 class="hero-title text-[32px] sm:text-[40px] md:text-[48px] lg:text-[55px] leading-[38px] sm:leading-[48px] md:leading-[55px] lg:leading-[60px] font-langar font-normal text-white opacity-100">
             À propos de nous

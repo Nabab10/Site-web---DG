@@ -1,6 +1,6 @@
 <template>
   <section class="relative flex justify-center items-start overflow-hidden bg-site">
-    <div class="relative w-full h-[350px] lg:h-[636px] overflow-hidden">
+    <div class="relative w-full h-[280px] lg:h-[480px] overflow-hidden">
       <!-- Image de fond -->
       <img :src="heroBg" alt="À propos - fond" class="w-full h-full object-cover" />
       <div class="absolute inset-0 bg-black/50"></div>
@@ -110,6 +110,22 @@ import heroBg from '@/assets/Formations/22e272f45e8a390aea8a07c973bff140ec0feb56
   }
 }
 </style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

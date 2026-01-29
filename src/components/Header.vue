@@ -78,15 +78,16 @@
           </div>
         </div>
 
-        <router-link to="/blogs"
-          class="text-white font-be-vietnam font-normal text-base hover:HoverA1 transition nav-link-hover"
-          :class="{ 'router-link-active': route.path === '/blogs' }">
-          Ressources
-        </router-link>
-        <router-link to="/services"
+        
+        <router-link to="/References"
           class="text-white font-be-vietnam font-normal text-base hover:HoverA1 transition nav-link-hover"
           :class="{ 'router-link-active': route.path === '/services' }">
           Références
+        </router-link>
+        <router-link to="/Ressources"
+          class="text-white font-be-vietnam font-normal text-base hover:HoverA1 transition nav-link-hover"
+          :class="{ 'router-link-active': route.path === '/blogs' }">
+          Ressources
         </router-link>
       </div>
 

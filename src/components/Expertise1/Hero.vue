@@ -1,8 +1,8 @@
 <template>
-  <section class="relative flex justify-center items-start overflow-hidden pb-[30px] bg-site">
-    <div class="relative w-full h-[350px] lg:h-[636px] overflow-hidden">
+  <section class="relative flex justify-center items-start overflow-hidden bg-site">
+    <div class="relative w-full h-[280px] lg:h-[480px] overflow-hidden">
       <!-- Image de fond -->
-      <img src="/src/assets/images/5601c8cc985831201c96d1597af9a4f8c68edaa2.jpg" alt="À propos - fond" class="w-full h-full object-cover" />
+      <img :src="heroBg" alt="À propos - fond" class="w-full h-full object-cover" />
       <div class="absolute inset-0 bg-black/50"></div>
       <div class="absolute inset-0 bg-gradient-to-b from-[rgba(3,12,91,0.3)] to-[rgba(5,19,145,0.4)]"></div>
       
@@ -15,7 +15,7 @@
       <div class="absolute inset-0 z-10 flex flex-col items-center justify-end pb-8 md:pb-12 lg:pb-20 px-4 sm:px-6 lg:px-8">
         <div class="flex flex-col items-center text-center w-full max-w-full md:max-w-[90%] lg:max-w-[1230px] mx-auto space-y-3 md:space-y-4">
           <h1 class="hero-title text-[32px] sm:text-[40px] md:text-[48px] lg:text-[55px] leading-[38px] sm:leading-[48px] md:leading-[55px] lg:leading-[60px] font-langar font-normal text-white opacity-100">
-            Rayonnements non ionisants (RNI HF/BF) / EMF Compliance (HF/LF)
+             Rayonnements non ionisants (RNI HF/BF) / EMF Compliance (HF/LF)
           </h1>
           <p class="breadcrumb text-lg sm:text-xl md:text-2xl text-white opacity-90">
             Home / Expertise 1
@@ -32,6 +32,7 @@
 
 <script setup>
 import Header from '@/components/Header.vue';
+import heroBg from '@/assets/images/5601c8cc985831201c96d1597af9a4f8c68edaa2.jpg'
 </script>
 
 <style scoped>
@@ -109,6 +110,10 @@ import Header from '@/components/Header.vue';
   }
 }
 </style>
+
+
+
+
 
 
 

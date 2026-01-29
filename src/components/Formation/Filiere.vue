@@ -1,5 +1,5 @@
 <template>
-  <section class="w-full bg-site mx-auto flex">
+  <section class="w-full bg-white mx-auto flex">
     <!-- Bloc 1 -->
     <div
       class="filiere-block filiere-1 group relative w-[720px] h-[340px] bg-site
@@ -8,7 +8,7 @@
     >
       <!-- Overlay -->
       <div
-        class="absolute inset-0 bg-black/60 opacity-0
+        class="absolute inset-0  opacity-0
                group-hover:opacity-100 transition-opacity duration-300 z-0"
       ></div>
 
@@ -34,15 +34,14 @@
           (Cisco NetAcad)
         </h2>
 
-        <button
-          class="opacity-0 translate-y-4
-                 group-hover:opacity-100 group-hover:translate-y-0
-                 transition-all duration-300
-                 bg-yellow-400 text-black font-semibold
-                 px-6 py-2 rounded-full"
-        >
-          En savoir plus
-        </button>
+        <button class="en-savoir-plus-btn opacity-0 translate-y-4
+               group-hover:opacity-100 group-hover:translate-y-0
+               mt-8">
+  <span class="en-savoir-plus-text">En savoir plus</span>
+  <img src="@/assets/images/maki_arrow.png" alt="Arrow" class="en-savoir-plus-icon" />
+</button>
+
+
       </div>
     </div>
 
@@ -54,7 +53,7 @@
     >
       <!-- Overlay -->
       <div
-        class="absolute inset-0 bg-black/60 opacity-0
+        class="absolute inset-0 opacity-0
                group-hover:opacity-100 transition-opacity duration-300 z-0"
       ></div>
 
@@ -80,15 +79,14 @@
           (théorie + pratique)
         </h2>
 
-        <button
-          class="opacity-0 translate-y-4
-                 group-hover:opacity-100 group-hover:translate-y-0
-                 transition-all duration-300
-                 bg-yellow-400 text-black font-semibold
-                 px-6 py-2 rounded-full"
-        >
-          En savoir plus
-        </button>
+        <button class="en-savoir-plus-btn opacity-0 translate-y-4
+               group-hover:opacity-100 group-hover:translate-y-0
+               mt-8">
+  <span class="en-savoir-plus-text">En savoir plus</span>
+  <img src="@/assets/images/maki_arrow.png" alt="Arrow" class="en-savoir-plus-icon" />
+</button>
+
+
       </div>
     </div>
   </section>
@@ -106,9 +104,74 @@ export default {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+  position: relative;
 }
 
-/* Images appelées UNIQUEMENT au hover */
+/* Teinte couleur permanente */
+.filiere-block::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #030C5B38; /* teinte légère */
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 1;
+}
+
+/* La teinte apparaît avec l’image */
+.filiere-block:hover::before {
+  opacity: 1;
+}
+
+.en-savoir-plus-btn {
+  width: 180px; /* taille initiale */
+  height: 48px;
+  padding: 10px 20px;
+  border-radius: 50px;
+  background: #F2DA46;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.en-savoir-plus-text {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  color: #030C5B;
+  transition: color 0.3s ease;
+}
+
+.en-savoir-plus-icon {
+  width: 12px;
+  height: 12px;
+  opacity: 0;
+  transform: translateX(-5px);
+  transition: all 0.3s ease;
+}
+
+.en-savoir-plus-btn:hover {
+  width: 200px; /* augmente légèrement la largeur */
+  background: #F2DA46;
+}
+
+.en-savoir-plus-btn:hover .en-savoir-plus-text {
+  color: #030C5B;
+}
+
+.en-savoir-plus-btn:hover .en-savoir-plus-icon {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+
+/* Images au hover */
 .filiere-1:hover {
   background-image: url("@/assets/Formations/664f611826cd0eb532148b83b3722c034bc6608b.jpg");
 }
@@ -116,4 +179,5 @@ export default {
 .filiere-2:hover {
   background-image: url("@/assets/Formations/08b11ff1debf2306631bd0926d84d9c9d3ea2507.jpg");
 }
+
 </style>

@@ -9,6 +9,8 @@ import Expertise1 from '@/views/Expertise1.vue'
 import Expertise2 from '@/views/Expertise2.vue'
 import Expertise3 from '@/views/Expertise3.vue'
 import Formation from '@/views/Formation.vue'
+import Reference from '@/views/Reference.vue'
+import Ressource from '@/views/Ressource.vue'
 
 const routes = [
   { path: '/', name: 'Home', component: Home },
@@ -21,6 +23,8 @@ const routes = [
   { path: '/Expertise-2', name: 'Expertise2', component: Expertise2 },
   { path: '/Expertise-3', name: 'Expertise3', component: Expertise3 },
   { path: '/Formation', name: 'Formation', component: Formation },
+  { path: '/References', name: 'Reference', component: Reference },
+  { path: '/Ressources', name: 'Ressource', component: Ressource },
 ]
 
 const router = createRouter({
