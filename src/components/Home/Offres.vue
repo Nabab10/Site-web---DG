@@ -3,7 +3,7 @@
     <h1 
       data-aos="fade-up" 
       data-aos-delay="100"
-      class="text-[32px] lg:text-[48px] font-be-vietnam font-bold text-[#030C5B] mb-8 lg:mb-12 text-center lg:text-left">
+      class="text-[32px] lg:text-[48px] font-be-vietnam font-bold text-[#030C5B] mb-8 lg:mb-12 text-start lg:text-left px-4">
       Nos services
     </h1>
     <div class="w-full flex flex-col lg:flex-row border 0">
@@ -14,7 +14,7 @@
         data-aos-delay="200"
         class="relative group overflow-hidden border-b lg:border-r border-[#D6D9F0] w-full lg:w-[488px] h-auto lg:h-[656px] pt-[30px]">
         <!-- Image de fond -->
-        <img src="/src/assets/images/6afff83e16f39d963d87c2fadac318f9f4c079e2.jpg" alt=""
+        <img :src="offres3" alt=""
           class="absolute inset-0 w-full h-full object-cover opacity-100 group-hover:opacity-0 transition-opacity duration-800 ease-in-out" />
 
         <!-- Overlay sombre par défaut -->
@@ -56,7 +56,7 @@
         data-aos-delay="300"
         class="relative group overflow-hidden border-b lg:border-r border-[#D6D9F0] w-full lg:w-[488px] h-auto lg:h-[656px] pt-[30px]">
         <!-- Image de fond -->
-        <img src="/src/assets/images/9f35e019cf4414586884de99e7caaec09fc172cc.jpg" alt=""
+        <img :src="offres1" alt=""
           class="absolute inset-0 w-full h-full object-cover opacity-100 group-hover:opacity-0 transition-opacity duration-800 ease-in-out" />
 
         <!-- Overlay sombre par défaut -->
@@ -95,7 +95,7 @@
         data-aos-delay="400"
         class="relative group overflow-hidden border-b lg:border-r border-[#D6D9F0] w-full lg:w-[488px] h-auto lg:h-[656px] pt-[30px]">
         <!-- Image de fond -->
-        <img src="/src/assets/images/2af1f809eb1b19eaba99653a30fde6f3d6585e0e.jpg" alt=""
+        <img :src="offres2" alt=""
           class="absolute inset-0 w-full h-full object-cover opacity-100 group-hover:opacity-0 transition-opacity duration-800 ease-in-out" />
 
         <!-- Overlay sombre par défaut -->
@@ -137,6 +137,9 @@
 <script setup>
 import { onMounted } from 'vue'
 import AOS from 'aos'
+import offres1 from '@/assets/images/offres/offres1.jpg'
+import offres2 from '@/assets/images/offres/offres2.jpg'
+import offres3 from '@/assets/images/offres/offres3.jpg'
 
 onMounted(() => {
   AOS.refresh()

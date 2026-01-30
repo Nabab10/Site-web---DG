@@ -5,7 +5,7 @@
     <Hero />
     <Container class="">
       <About />
-      <Offres class="mt-[150px]"/>
+      <Offres class="mt-[50px] mb-[150px]"/>
       <Stats class="mt-[150px]"/>
       <Filiere class="mt-[150px]"/>
       <Reference class="mt-10"/>
@@ -17,15 +17,15 @@
 </template>
 
 <script setup>
-import Hero from '@/components/Hero.vue';
-import About from '@/components/About.vue';
+import Hero from '@/components/Home/Hero.vue';
+import About from '@/components/Home/About.vue';
 import Footer from '@/components/Footer.vue'
-import Offres from '@/components/Offres.vue';
-import Stats from '@/components/Stats.vue';
-import Filiere from '@/components/Filiere.vue';
+import Offres from '@/components/Home/Offres.vue';
+import Stats from '@/components/Home/Stats.vue';
+import Filiere from '@/components/Home/Filiere.vue';
 import Meta from '@/components/Meta.vue'
-import Reference from '@/components/Reference.vue'
-import Ressource from '@/components/Ressource.vue'
-import Partenaires from '@/components/Partenaires.vue'
+import Reference from '@/components/Home/Reference.vue'
+import Ressource from '@/components/Home/Ressource.vue'
+import Partenaires from '@/components/Home/Partenaires.vue'
 import Container from '@/components/Container.vue'
 </script>
