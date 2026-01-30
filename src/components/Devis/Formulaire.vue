@@ -29,30 +29,40 @@
               class="absolute top-[16px] left-0 w-full h-[7px] rounded-[10px]"
               :style="{ background: progressBackground }"
             ></div>
+
             <button
               @click="goToStep(1)"
               class="absolute top-[4px] left-[12%] md:left-[79px] w-[31px] h-[31px] rounded-full"
               :class="currentStep >= 1 ? 'bg-[#030C5B]' : 'bg-[#AAAAAA]'"
             ></button>
+
             <button
               @click="goToStep(2)"
               class="absolute top-[4px] left-[48%] md:left-[307px] w-[31px] h-[31px] rounded-full"
               :class="currentStep >= 2 ? 'bg-[#030C5B]' : 'bg-[#AAAAAA]'"
             ></button>
+
             <button
               @click="goToStep(3)"
               class="absolute top-[4px] left-[85%] md:left-[536px] w-[31px] h-[31px] rounded-full"
               :class="currentStep === 3 ? 'bg-[#030C5B]' : 'bg-[#AAAAAA]'"
             ></button>
           </div>
+
           <div class="flex justify-between text-[14px] md:text-[15px]">
-            <span :class="currentStep >= 1 ? 'text-[#030C5B]' : 'text-[#AAAAAA]'">Coordonnées</span>
-            <span :class="currentStep >= 2 ? 'text-[#030C5B]' : 'text-[#AAAAAA]'">Services</span>
-            <span :class="currentStep === 3 ? 'text-[#030C5B]' : 'text-[#AAAAAA]'">Autres informations</span>
+            <span :class="currentStep >= 1 ? 'text-[#030C5B]' : 'text-[#AAAAAA]'">
+              Coordonnées
+            </span>
+            <span :class="currentStep >= 2 ? 'text-[#030C5B]' : 'text-[#AAAAAA]'">
+              Services
+            </span>
+            <span :class="currentStep === 3 ? 'text-[#030C5B]' : 'text-[#AAAAAA]'">
+              Autres informations
+            </span>
           </div>
         </div>
 
-        <!-- FORM CONTAINER -->
+        <!-- FORM -->
         <div class="h-auto md:h-[471px]">
           <!-- STEP 1 -->
           <form v-if="currentStep === 1" class="flex flex-col gap-[24px] md:gap-[31px]">
@@ -60,7 +70,7 @@
             <input class="input" placeholder="Prénoms" />
             <input class="input" placeholder="Adresse Email" />
             <input class="input" placeholder="Pays" />
-            <input class="input" placeholder="Ville/quartier" />
+            <input class="input" placeholder="Ville / quartier" />
             <button type="button" @click="nextStep" class="btn">Suivant</button>
           </form>
 
@@ -68,16 +78,21 @@
           <form v-if="currentStep === 2" class="flex flex-col gap-[24px] md:gap-[31px]">
             <select class="input">
               <option>Service</option>
-              <option>Développement web</option>
-              <option>Design UI/UX</option>
-              <option>Marketing</option>
+              <option>RNI & CEM / EMF & EM Compliance</option>
+              <option>QoS mobile / Mobile QoS</option>
+              <option>IoT appliqué / Applied IoT</option>
+              <option>Formations</option>
             </select>
             <textarea class="textarea" placeholder="Décrivez ce que vous voulez"></textarea>
             <button type="button" @click="nextStep" class="btn">Suivant</button>
           </form>
 
           <!-- STEP 3 -->
-          <form v-if="currentStep === 3" class="flex flex-col gap-[24px] md:gap-[31px]">
+          <form
+            v-if="currentStep === 3"
+            @submit.prevent="submitForm"
+            class="flex flex-col gap-[24px] md:gap-[31px]"
+          >
             <input class="input" placeholder="Délai souhaité" />
             <select class="input">
               <option>Avez-vous un cahier de charge ?</option>
@@ -90,17 +105,68 @@
       </div>
 
       <!-- RIGHT IMAGE -->
-      <div
-        class="w-full md:w-[595px] h-auto md:h-[819px]
-               flex items-start justify-center"
-      >
+      <div class="w-full md:w-[595px] h-auto md:h-[819px] flex items-start justify-center">
         <img
           src="/src/assets/images/cbd57149c6a7935980641c0c9402c762b21ddaf0.jpg"
           alt="Contact"
-          class="w-full h-auto md:w-[563px] md:h-[668px] object-cover rounded-md max-h-[400px] md:max-h-none"
+          class="w-full h-auto md:w-[563px] md:h-[668px] object-cover rounded-md"
         />
       </div>
     </div>
+
+    <!-- SUCCESS MESSAGE -->
+    <transition name="slide-up">
+  <div
+    v-if="showSuccess"
+    class="fixed inset-0 z-50 flex items-center justify-center bg-black/40"
+  >
+    <div class="relative bg-[#D6E6F3] rounded-[10px] px-[40px] py-[32px] text-center w-[536px] h-[509px]">
+
+      <!-- IMAGE + TITRE -->
+      <div class="flex flex-col items-center">
+        <div class="mb-2 w-[336px] h-[309px]">
+          <img
+            src="/src/assets/images/702600f07d6b31bcbe38fc8854609a5848624572.gif"
+            alt="Success"
+            class="object-contain w-full h-full"
+          />
+        </div>
+
+        <!-- TITRE -->
+        <h3 class="font-[Albert Sans] font-bold text-[40px] leading-[30px] text-black -mt-2">
+  Envois réussi !
+</h3>
+
+          
+      </div>
+
+      <p
+  class="absolute"
+  style="
+    width: 273px;
+    height: 64px;
+    top: 382px;
+    left: 132px;
+    font-family: 'Albert Sans', sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 32px;
+    text-align: center;
+    opacity: 1;
+  "
+>
+  Nous vous contacterons par mail pour la suite
+</p>
+
+
+    </div>
+  </div>
+</transition>
+
+
+
+
   </section>
 </template>
 
@@ -108,6 +174,7 @@
 import { ref, computed } from 'vue';
 
 const currentStep = ref(1);
+const showSuccess = ref(false);
 
 const goToStep = (step) => {
   currentStep.value = step;
@@ -117,9 +184,20 @@ const nextStep = () => {
   if (currentStep.value < 3) currentStep.value++;
 };
 
+const submitForm = () => {
+  showSuccess.value = true;
+
+  setTimeout(() => {
+    showSuccess.value = false;
+    currentStep.value = 1;
+  }, 4000);
+};
+
 const progressBackground = computed(() => {
-  if (currentStep.value === 1) return 'linear-gradient(90deg,#030C5B 16.83%,#AAAAAA 16.84%)';
-  if (currentStep.value === 2) return 'linear-gradient(90deg,#030C5B 50%,#AAAAAA 50%)';
+  if (currentStep.value === 1)
+    return 'linear-gradient(90deg,#030C5B 16.83%,#AAAAAA 16.84%)';
+  if (currentStep.value === 2)
+    return 'linear-gradient(90deg,#030C5B 50%,#AAAAAA 50%)';
   return '#030C5B';
 });
 </script>
@@ -142,5 +220,29 @@ const progressBackground = computed(() => {
   @apply w-[120px] md:w-[136px] h-[46px] rounded-[5px]
          bg-[#030C5B] text-white text-[18px] md:text-[22px]
          font-semibold;
+}
+
+/* ANIMATION */
+.slide-up-enter-from {
+  transform: translateY(100%);
+  opacity: 0;
+}
+.slide-up-enter-to {
+  transform: translateY(0);
+  opacity: 1;
+}
+.slide-up-enter-active {
+  transition: all 0.4s ease;
+}
+.slide-up-leave-from {
+  transform: translateY(0);
+  opacity: 1;
+}
+.slide-up-leave-to {
+  transform: translateY(100%);
+  opacity: 0;
+}
+.slide-up-leave-active {
+  transition: all 0.3s ease;
 }
 </style>
