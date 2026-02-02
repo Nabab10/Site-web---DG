@@ -1,65 +1,60 @@
 <template>
-  <section class="mx-auto bg-site w-full">
-    <div
-      class="grid h-full grid-cols-1 lg:grid-cols-2 gap-[22px] px-[80px] py-[80px]"
-    >
+  <section class="mx-auto bg-site w-full px-4 sm:px-6 md:px-8 lg:px-[80px] py-10 sm:py-12 md:py-16 lg:py-[80px]">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-6 md:gap-8 lg:gap-[22px]">
       <!-- Bloc texte -->
       <div
-        class="flex flex-col text-white rounded-[20px] p-[33px] w-[529px] h-[542px] bg-gradient-to-r from-[#0619C1] to-[#030C5B]"
+        class="flex flex-col text-white rounded-[20px] p-4 sm:p-5 md:p-6 lg:p-[33px] w-full lg:w-[529px] h-auto lg:h-[542px] bg-gradient-to-r from-[#0619C1] to-[#030C5B]"
+        data-aos="fade-right"
       >
         <h2
-          class="text-white"
-          style="
-            font-family: 'Montserrat', sans-serif;
-            font-weight: 800;
-            font-style: normal;
-            font-size: 32px;
-            line-height: 112%;
-            letter-spacing: 0%;
-            width: 463px;
-            height: 108px;
-            opacity: 1;
-          "
+          class="font-montserrat font-bold text-xl sm:text-2xl md:text-2xl lg:text-[32px] leading-tight lg:leading-[112%] tracking-[0%] w-full lg:w-[463px] lg:h-[108px]"
         >
-          Mesures et audits de la <br />
-          qualité de service mobile (2G-5G)
+          Mesures et audits de la <span class="block lg:inline">qualité de service mobile (2G-5G)</span>
         </h2>
 
-        <div
-          style="
-            width: 463px;
-            opacity: 1;
-            font-style: normal;
-            font-size: 24px;
-            line-height: 171%;
-            letter-spacing: 0%;
-            color: #FFFFFF;
-          "
-        >
-          <p class="mt-5">
-            Diagnostiquer. Prioriser. Améliorer l’expérience des abonnés.
+        <div class="w-full lg:w-[463px] mt-4 sm:mt-5">
+          <p class="text-base sm:text-lg md:text-xl lg:text-[24px] leading-snug lg:leading-[171%] text-white">
+            Diagnostiquer. Prioriser. Améliorer l'expérience des abonnés.
           </p>
 
-          <p class="mt-5">
-            Meta description: Drive tests, audits QoS/QoE, KPIs voix/data, analyses causes racines, recommandations d’optimisation, reporting opérationnel.
+          <p class="mt-4 sm:mt-5 text-base sm:text-lg md:text-xl lg:text-[24px] leading-snug lg:leading-[171%] text-white">
+            Drive tests, audits QoS/QoE, KPIs voix/data, analyses causes racines, recommandations d'optimisation, reporting opérationnel.
           </p>
 
           <!-- Bouton collé au texte -->
-          <div class="mt-4">
-            <button class="audit-btn">
-              <span class="audit-text">Planifier une mission</span>
-              <img src="@/assets/images/maki_arrow.png" alt="Arrow" class="audit-icon" />
+          <div class="mt-4 sm:mt-6">
+            <button
+              class="relative inline-flex items-center justify-between w-[200px] sm:w-[220px] lg:w-[240px] h-[48px] sm:h-[52px] lg:h-[56px] px-6 rounded-[50px] bg-[#F2DA46] overflow-hidden transition-all duration-300 hover:w-[210px] sm:hover:w-[230px] lg:hover:w-[250px] group shadow-lg"
+            >
+              <span class="font-bevietnam font-normal text-[14px] sm:text-[15px] lg:text-[16px] text-[#030C5BBF] transition-colors duration-300 group-hover:text-[#030C5B]">
+                Planifier une mission
+              </span>
+
+              <!-- Flèche positionnée à droite du texte -->
+              <span class="absolute right-6 flex items-center justify-center w-6 h-6">
+                <img
+                  src="@/assets/images/maki_arrow.png"
+                  alt="Arrow"
+                  class="w-3 h-3 sm:w-[12px] sm:h-[12px] opacity-0 -translate-x-1 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0"
+                />
+              </span>
+
+              <!-- Glow -->
+              <span class="absolute inset-0 bg-white/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
             </button>
           </div>
         </div>
       </div>
 
       <!-- Bloc image -->
-      <div class="w-[529px] h-[542px] rounded-[20px] overflow-hidden">
+      <div
+        class="w-full lg:w-[529px] h-[300px] sm:h-[350px] md:h-[400px] lg:h-[542px] rounded-[20px] overflow-hidden"
+        data-aos="zoom-in"
+      >
         <img
-          src="/src/assets/images/eda3eb72d358bf3e5ea81e1f5ff3b2be110e193d.jpg"
+          src="@/assets/images/eda3eb72d358bf3e5ea81e1f5ff3b2be110e193d.jpg"
           alt="Mesures et conformité électromagnétique"
-          class="w-full h-full object-cover rounded-[20px]"
+          class="w-full h-full object-cover rounded-[20px] transition-transform duration-700 hover:scale-105"
         />
       </div>
     </div>
@@ -68,52 +63,3 @@
 
 <script setup>
 </script>
-
-<style scoped>
-.audit-btn {
-  width: 240px;
-  height: 56px;
-  padding: 10px 30px;
-  border-radius: 50px;
-  background: #F2DA46;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 4px;
-  border: none;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  overflow: hidden;
-}
-
-.audit-text {
-  font-family: 'Be Vietnam Pro', sans-serif;
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 100%;
-  color: #030C5BBF;
-  transition: color 0.3s ease;
-}
-
-.audit-icon {
-  width: 12px;
-  height: 12px;
-  opacity: 0;
-  transform: translateX(-5px);
-  transition: all 0.3s ease;
-}
-
-.audit-btn:hover {
-  width: 250px;
-  background: #F2DA46;
-}
-
-.audit-btn:hover .audit-text {
-  color: #030C5B;
-}
-
-.audit-btn:hover .audit-icon {
-  opacity: 1;
-  transform: translateX(0);
-}
-</style>

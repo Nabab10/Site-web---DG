@@ -66,24 +66,24 @@
         <div class="h-auto md:h-[471px]">
           <!-- STEP 1 -->
           <form v-if="currentStep === 1" class="flex flex-col gap-[24px] md:gap-[31px]">
-            <input class="input" placeholder="Nom" />
-            <input class="input" placeholder="Prénoms" />
-            <input class="input" placeholder="Adresse Email" />
-            <input class="input" placeholder="Pays" />
-            <input class="input" placeholder="Ville / quartier" />
+            <input v-model="form.nom" class="input" placeholder="Nom" />
+            <input v-model="form.prenoms" class="input" placeholder="Prénoms" />
+            <input v-model="form.email" class="input" placeholder="Adresse Email" />
+            <input v-model="form.pays" class="input" placeholder="Pays" />
+            <input v-model="form.ville" class="input" placeholder="Ville / quartier" />
             <button type="button" @click="nextStep" class="btn">Suivant</button>
           </form>
 
           <!-- STEP 2 -->
           <form v-if="currentStep === 2" class="flex flex-col gap-[24px] md:gap-[31px]">
-            <select class="input">
-              <option>Service</option>
+            <select v-model="form.service" class="input">
+              <option value="">Service</option>
               <option>RNI & CEM / EMF & EM Compliance</option>
               <option>QoS mobile / Mobile QoS</option>
               <option>IoT appliqué / Applied IoT</option>
               <option>Formations</option>
             </select>
-            <textarea class="textarea" placeholder="Décrivez ce que vous voulez"></textarea>
+            <textarea v-model="form.description" class="textarea" placeholder="Décrivez ce que vous voulez"></textarea>
             <button type="button" @click="nextStep" class="btn">Suivant</button>
           </form>
 
@@ -93,9 +93,9 @@
             @submit.prevent="submitForm"
             class="flex flex-col gap-[24px] md:gap-[31px]"
           >
-            <input class="input" placeholder="Délai souhaité" />
-            <select class="input">
-              <option>Avez-vous un cahier de charge ?</option>
+            <input v-model="form.delai" class="input" placeholder="Délai souhaité" />
+            <select v-model="form.cahier" class="input">
+              <option value="">Avez-vous un cahier de charge ?</option>
               <option>Oui</option>
               <option>Non</option>
             </select>
@@ -116,57 +116,49 @@
 
     <!-- SUCCESS MESSAGE -->
     <transition name="slide-up">
-  <div
-    v-if="showSuccess"
-    class="fixed inset-0 z-50 flex items-center justify-center bg-black/40"
-  >
-    <div class="relative bg-[#D6E6F3] rounded-[10px] px-[40px] py-[32px] text-center w-[536px] h-[509px]">
+      <div
+        v-if="showSuccess"
+        class="fixed inset-0 z-50 flex items-center justify-center bg-black/40"
+      >
+        <div class="relative bg-[#D6E6F3] rounded-[10px] px-[40px] py-[32px] text-center w-[536px] h-[509px]">
 
-      <!-- IMAGE + TITRE -->
-      <div class="flex flex-col items-center">
-        <div class="mb-2 w-[336px] h-[309px]">
-          <img
-            src="/src/assets/images/702600f07d6b31bcbe38fc8854609a5848624572.gif"
-            alt="Success"
-            class="object-contain w-full h-full"
-          />
+          <!-- IMAGE + TITRE -->
+          <div class="flex flex-col items-center">
+            <div class="mb-2 w-[336px] h-[309px]">
+              <img
+                src="/src/assets/images/702600f07d6b31bcbe38fc8854609a5848624572.gif"
+                alt="Success"
+                class="object-contain w-full h-full"
+              />
+            </div>
+
+            <!-- TITRE -->
+            <h3 class="font-[Albert Sans] font-bold text-[40px] leading-[30px] text-black -mt-2">
+              Envois réussi !
+            </h3>
+          </div>
+
+          <p
+            class="absolute"
+            style="
+              width: 273px;
+              height: 64px;
+              top: 382px;
+              left: 132px;
+              font-family: 'Albert Sans', sans-serif;
+              font-weight: 500;
+              font-style: normal;
+              font-size: 24px;
+              line-height: 32px;
+              text-align: center;
+              opacity: 1;
+            "
+          >
+            Nous vous contacterons par mail pour la suite
+          </p>
         </div>
-
-        <!-- TITRE -->
-        <h3 class="font-[Albert Sans] font-bold text-[40px] leading-[30px] text-black -mt-2">
-  Envois réussi !
-</h3>
-
-          
       </div>
-
-      <p
-  class="absolute"
-  style="
-    width: 273px;
-    height: 64px;
-    top: 382px;
-    left: 132px;
-    font-family: 'Albert Sans', sans-serif;
-    font-weight: 500;
-    font-style: normal;
-    font-size: 24px;
-    line-height: 32px;
-    text-align: center;
-    opacity: 1;
-  "
->
-  Nous vous contacterons par mail pour la suite
-</p>
-
-
-    </div>
-  </div>
-</transition>
-
-
-
-
+    </transition>
   </section>
 </template>
 
@@ -175,6 +167,18 @@ import { ref, computed } from 'vue';
 
 const currentStep = ref(1);
 const showSuccess = ref(false);
+
+const form = ref({
+  nom: "",
+  prenoms: "",
+  email: "",
+  pays: "",
+  ville: "",
+  service: "",
+  description: "",
+  delai: "",
+  cahier: "",
+});
 
 const goToStep = (step) => {
   currentStep.value = step;
@@ -185,11 +189,40 @@ const nextStep = () => {
 };
 
 const submitForm = () => {
+  // validation simple
+  if (
+    !form.value.nom ||
+    !form.value.prenoms ||
+    !form.value.email ||
+    !form.value.pays ||
+    !form.value.ville ||
+    !form.value.service ||
+    !form.value.description ||
+    !form.value.delai ||
+    !form.value.cahier
+  ) {
+    alert("Veuillez remplir tous les champs.");
+    return;
+  }
+
   showSuccess.value = true;
 
   setTimeout(() => {
     showSuccess.value = false;
     currentStep.value = 1;
+
+    // reset form
+    form.value = {
+      nom: "",
+      prenoms: "",
+      email: "",
+      pays: "",
+      ville: "",
+      service: "",
+      description: "",
+      delai: "",
+      cahier: "",
+    };
   }, 4000);
 };
 

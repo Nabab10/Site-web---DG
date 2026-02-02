@@ -1,93 +1,59 @@
 <template>
-  <section 
-    ref="sectionRef"
-    class="flex flex-col items-center gap-5 sm:gap-6 lg:gap-[20px] px-4 sm:px-8 lg:px-[130px] py-8 sm:py-12 lg:py-16 text-center box-border opacity-0 translate-y-8 transition-all duration-700 ease-out"
-    :class="{ 'animate-fade-in-up': isVisible }"
+  <section
+    ref="section"
+    class="org-section flex flex-col items-center gap-5 px-4 sm:px-8 md:px-12 lg:px-[130px] py-16"
   >
-    <div class="title-main w-full max-w-[376px] h-auto sm:h-[61px] flex items-center justify-center px-4 sm:px-6 lg:px-[27px] py-4 lg:py-4 bg-gradient-to-r from-[#F40522] to-[#B90423] rounded-md text-white font-bold text-[24px] sm:text-[28px] lg:text-[32px] leading-[120%]">
+    <!-- Titre principal -->
+    <div class="org-main-title w-[376px] h-[61px] flex items-center justify-center px-6 py-4 bg-gradient-to-r from-[#F40522] to-[#B90423] rounded-[6px] text-white font-bold text-[32px] leading-[120%]">
       Notre Organisation
     </div>
 
-    <h2 class="section-title w-full max-w-[1180px] font-bold text-[24px] sm:text-[28px] lg:text-[32px] text-center text-[#0748b9] relative">
+    <!-- Direction -->
+    <h2 class="org-subtitle w-full max-w-[1180px] font-bold text-[32px] text-[#0748b9] text-center relative after:block after:content-[''] after:w-[130px] after:h-[6px] after:mx-auto after:mt-2 after:bg-[#FFB700] after:rounded-[12px] transition-all duration-300">
       Direction
     </h2>
 
-    <div class="direction flex flex-col items-center gap-6 sm:gap-8 lg:gap-[31px] w-full">
-      <!-- Première carte Direction -->
-      <div class="card w-full max-w-[378px] h-auto sm:h-[468px] rounded overflow-hidden flex flex-col shadow-lg hover:shadow-xl transition-shadow duration-300">
-        <img src="/src/assets/images/4031b7b115fcae2a7df880f7aacb6ab45822c803.png" alt="Direction" class="w-full h-[250px] sm:h-[calc(100%-117px)] object-cover" />
-        <div class="card-footer w-full h-[117px] flex flex-col justify-center gap-2.5 px-4 sm:px-10 py-3.5 bg-gradient-to-b from-[#1e40af] to-[#1e3a8a] rounded-b items-center">
-          <div class="name w-full max-w-[298px] h-auto font-['Montserrat'] font-semibold text-[20px] sm:text-[22px] lg:text-[24px] leading-[122%] text-center text-white">
-            M. John TUDO
-          </div>
-          <div class="separator w-full max-w-[270px] h-[1px] bg-white border border-white mx-auto"></div>
-          <div class="role w-full max-w-[298px] font-['Montserrat'] font-bold text-[28px] sm:text-[30px] lg:text-[32px] leading-[122%] text-center text-[#FFB700]">
-            DG
-          </div>
+    <!-- Cartes Direction -->
+    <div class="flex flex-col items-center gap-[31px] w-full">
+      <div class="org-card w-[378px] h-[468px] rounded-[4px] overflow-hidden">
+        <img src="/src/assets/images/4031b7b115fcae2a7df880f7aacb6ab45822c803.png" class="w-full h-[calc(100%-117px)] object-cover" />
+        <div class="w-full h-[117px] flex flex-col justify-center gap-2.5 px-10 py-3.5 bg-gradient-to-b from-[#1e40af] to-[#1e3a8a] items-center">
+          <div class="text-white font-semibold text-[24px]">M. John TUDO</div>
+          <div class="w-[270px] h-[1px] bg-white"></div>
+          <div class="text-[#FFB700] font-bold text-[32px]">DG</div>
         </div>
       </div>
 
-      <!-- Deuxième carte Direction -->
-      <div class="card w-full max-w-[350px] h-auto sm:h-[407px] rounded overflow-hidden flex flex-col shadow-lg hover:shadow-xl transition-shadow duration-300">
-        <img src="/src/assets/images/4031b7b115fcae2a7df880f7aacb6ab45822c803.png" alt="Direction" class="w-full h-[220px] sm:h-[calc(100%-117px)] object-cover" />
-        <div class="card-footer w-full h-[117px] flex flex-col justify-center gap-2.5 px-4 sm:px-10 py-3.5 bg-gradient-to-b from-[#1e40af] to-[#1e3a8a] rounded-b items-center">
-          <div class="name w-full max-w-[298px] h-auto font-['Montserrat'] font-semibold text-[20px] sm:text-[22px] lg:text-[24px] leading-[122%] text-center text-white">
-            M. John TUDO
-          </div>
-          <div class="separator w-full max-w-[270px] h-[1px] bg-white border border-white mx-auto"></div>
-          <div class="role w-full max-w-[298px] font-['Montserrat'] font-bold text-[28px] sm:text-[30px] lg:text-[32px] leading-[122%] text-center text-[#FFB700]">
-            DAF
-          </div>
+      <div class="org-card w-[350px] h-[407px] rounded-[4px] overflow-hidden">
+        <img src="/src/assets/images/4031b7b115fcae2a7df880f7aacb6ab45822c803.png" class="w-full h-[calc(100%-117px)] object-cover" />
+        <div class="w-full h-[117px] flex flex-col justify-center gap-2.5 px-10 py-3.5 bg-gradient-to-b from-[#1e40af] to-[#1e3a8a] items-center">
+          <div class="text-white font-semibold text-[24px]">M. John TUDO</div>
+          <div class="w-[270px] h-[1px] bg-white"></div>
+          <div class="text-[#FFB700] font-bold text-[32px]">DAF</div>
         </div>
       </div>
     </div>
 
-    <hr class="w-full max-w-[1180px] h-[1px] bg-[#0C59C1] border-none my-4 sm:my-6 lg:my-[10px]" />
+    <hr class="w-full max-w-[1180px] h-[1px] bg-[#0C59C1] border-none my-4" />
 
-    <h2 class="section-title w-full max-w-[1180px] font-bold text-[24px] sm:text-[28px] lg:text-[32px] text-center text-[#0748b9] relative">
+    <!-- Direction Opérationnelle -->
+    <h2 class="org-subtitle w-full max-w-[1180px] font-bold text-[32px] text-[#0748b9] text-center relative after:block after:content-[''] after:w-[130px] after:h-[6px] after:mx-auto after:mt-2 after:bg-[#FFB700] after:rounded-[12px]">
       Direction Opérationnelle
     </h2>
 
-    <div class="operations flex justify-center flex-wrap gap-6 sm:gap-8 lg:gap-[31px] w-full max-w-[976px]">
-      <!-- Carte DMC -->
-      <div class="card w-full max-w-[298px] h-auto sm:h-[457px] rounded overflow-hidden flex flex-col shadow-lg hover:shadow-xl transition-shadow duration-300">
-        <img src="/src/assets/images/4031b7b115fcae2a7df880f7aacb6ab45822c803.png" alt="DMC" class="w-full h-[250px] sm:h-[calc(100%-166px)] object-cover" />
-        <div class="card-footer w-full h-[166px] flex flex-col justify-center gap-2.5 px-4 py-3.5 bg-gradient-to-b from-[#1e40af] to-[#1e3a8a] rounded-b items-center">
-          <div class="name w-full max-w-[219px] h-auto font-['Montserrat'] font-semibold text-[20px] sm:text-[22px] lg:text-[24px] leading-[122%] text-center text-white">
-            M. John TUDO
-          </div>
-          <div class="separator w-full max-w-[219px] h-[1px] bg-white border border-white mx-auto"></div>
-          <div class="role w-full max-w-[81px] h-auto font-['Montserrat'] font-bold text-[28px] sm:text-[30px] lg:text-[32px] leading-[122%] text-center text-[#FFB700]">
-            DMC
-          </div>
-        </div>
-      </div>
-
-      <!-- Carte DT -->
-      <div class="card w-full max-w-[298px] h-auto sm:h-[457px] rounded overflow-hidden flex flex-col shadow-lg hover:shadow-xl transition-shadow duration-300">
-        <img src="/src/assets/images/4031b7b115fcae2a7df880f7aacb6ab45822c803.png" alt="DT" class="w-full h-[250px] sm:h-[calc(100%-166px)] object-cover" />
-        <div class="card-footer w-full h-[166px] flex flex-col justify-center gap-2.5 px-4 py-3.5 bg-gradient-to-b from-[#1e40af] to-[#1e3a8a] rounded-b items-center">
-          <div class="name w-full max-w-[219px] h-auto font-['Montserrat'] font-semibold text-[20px] sm:text-[22px] lg:text-[24px] leading-[122%] text-center text-white">
-            M. John TUDO
-          </div>
-          <div class="separator w-full max-w-[219px] h-[1px] bg-white border border-white mx-auto"></div>
-          <div class="role w-full max-w-[81px] h-auto font-['Montserrat'] font-bold text-[28px] sm:text-[30px] lg:text-[32px] leading-[122%] text-center text-[#FFB700]">
-            DT
-          </div>
-        </div>
-      </div>
-
-      <!-- Carte DFR -->
-      <div class="card w-full max-w-[298px] h-auto sm:h-[457px] rounded overflow-hidden flex flex-col shadow-lg hover:shadow-xl transition-shadow duration-300">
-        <img src="/src/assets/images/4031b7b115fcae2a7df880f7aacb6ab45822c803.png" alt="DFR" class="w-full h-[250px] sm:h-[calc(100%-166px)] object-cover" />
-        <div class="card-footer w-full h-[166px] flex flex-col justify-center gap-2.5 px-4 py-3.5 bg-gradient-to-b from-[#1e40af] to-[#1e3a8a] rounded-b items-center">
-          <div class="name w-full max-w-[219px] h-auto font-['Montserrat'] font-semibold text-[20px] sm:text-[22px] lg:text-[24px] leading-[122%] text-center text-white">
-            M. John TUDO
-          </div>
-          <div class="separator w-full max-w-[219px] h-[1px] bg-white border border-white mx-auto"></div>
-          <div class="role w-full max-w-[81px] h-auto font-['Montserrat'] font-bold text-[28px] sm:text-[30px] lg:text-[32px] leading-[122%] text-center text-[#FFB700]">
-            DFR
-          </div>
+    <!-- Cartes Opérations -->
+    <div class="flex flex-col items-center gap-[31px] w-full lg:flex-row lg:flex-wrap lg:justify-center lg:w-[976px]">
+      <div
+        v-for="(role, index) in ['DMC', 'DT', 'DFR']"
+        :key="role"
+        class="org-card w-[298px] h-[457px] rounded-[4px] overflow-hidden"
+        :style="{ transitionDelay: `${index * 0.15}s` }"
+      >
+        <img src="/src/assets/images/4031b7b115fcae2a7df880f7aacb6ab45822c803.png" class="w-full h-[calc(100%-166px)] object-cover" />
+        <div class="w-full h-[166px] flex flex-col justify-center gap-2.5 bg-gradient-to-b from-[#1e40af] to-[#1e3a8a] items-center">
+          <div class="text-white font-semibold text-[24px]">M. John TUDO</div>
+          <div class="w-[219px] h-[1px] bg-white"></div>
+          <div class="text-[#FFB700] font-bold text-[32px]">{{ role }}</div>
         </div>
       </div>
     </div>
@@ -95,50 +61,52 @@
 </template>
 
 <script setup>
-import { ref, onMounted, onBeforeUnmount } from 'vue';
+import { onMounted, ref } from "vue";
 
-const sectionRef = ref(null);
-const isVisible = ref(false);
-
-const handleScroll = () => {
-  if (!sectionRef.value) return;
-  
-  const rect = sectionRef.value.getBoundingClientRect();
-  const windowHeight = window.innerHeight || document.documentElement.clientHeight;
-  
-  if (rect.top < windowHeight * 0.8 && rect.bottom > 0) {
-    isVisible.value = true;
-  }
-};
+const section = ref(null);
 
 onMounted(() => {
-  window.addEventListener('scroll', handleScroll);
-  handleScroll();
-});
+  const observer = new IntersectionObserver(
+    ([entry]) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      }
+    },
+    { threshold: 0.2 }
+  );
 
-onBeforeUnmount(() => {
-  window.removeEventListener('scroll', handleScroll);
+  observer.observe(section.value);
 });
 </script>
 
 <style scoped>
-.section-title::after {
-  content: "";
-  display: block;
-  width: 130px;
-  height: 6px;
-  margin: 8px auto 0;
-  background: #FFB700;
-  border-radius: 12px;
-  transition: width 0.35s ease;
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap");
+
+/* États initiaux */
+.org-main-title {
+  opacity: 0;
+  transform: translateY(-40px);
+  transition: all 0.8s ease-out;
 }
 
-.section-title:hover::after {
-  width: 320px;
+.org-subtitle {
+  opacity: 0;
+  transform: scale(0.95);
+  transition: all 0.6s ease-out;
 }
 
-.animate-fade-in-up {
-  opacity: 1 !important;
-  transform: translateY(0) !important;
+.org-card {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.7s ease-out;
+}
+
+/* Visible */
+.org-section.is-visible .org-main-title,
+.org-section.is-visible .org-subtitle,
+.org-section.is-visible .org-card {
+  opacity: 1;
+  transform: translateY(0) scale(1);
 }
 </style>
