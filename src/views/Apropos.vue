@@ -5,7 +5,7 @@
     <Hero />
     <Container>
       <About />
-      <Vision class="mt-20" />
+      <Vision />
       <Horizon class="mt-20" />
       <Organisation class="mt-20" />
       <Partenaires class="mt-10" />

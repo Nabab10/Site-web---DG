@@ -1,25 +1,38 @@
 <template>
-  <section class="horizon">
-    <div class="horizon__left">
-      <img
-        class="horizon__image"
-        src="/src/assets/images/7c67d0aa3754fbf71834e2d3b74bfd898a2cc884.jpg"
-        alt="Horizon image"
-      />
-    </div>
+  <section
+    ref="section"
+    class="horizon-section w-full flex flex-col lg:flex-row bg-white"
+  >
+    <!-- Contenu textuel -->
+    <div
+      class="horizon-text w-full lg:w-1/2 order-1 lg:order-2 flex flex-col justify-center px-4 sm:px-8 lg:px-[80px] py-8 lg:py-0"
+    >
+      <h1
+        class="text-[#0a1a62] font-['Be_Vietnam_Pro'] font-bold text-[28px] sm:text-[32px] lg:text-[40px] leading-[2.3] mb-5 lg:mb-[20px]"
+      >
+        À l'horizon 2030 :
+      </h1>
 
-    <div class="horizon__right">
-      <h1 class="horizon__title">A l’horizon 2030 :</h1>
-
-      <ul class="horizon__list">
+      <ul
+        class="list-disc pl-6 lg:pl-[30px] text-black font-['Be_Vietnam_Pro'] font-normal text-[18px] sm:text-[20px] lg:text-[24px] leading-[1.4] space-y-3 lg:space-y-4 lg:w-[450px]"
+      >
         <li>
           Afficher les agréments ARCEP et MTFP sur le site web de DELCOM GROUP,
           et les pages LinkedIn/Facebook/Instagram pour plus de visibilité.
         </li>
         <li>
-          Créer une médiathèque avec Flickr pour DELCOM GROUP
+          Créer une médiathèque avec Flickr pour DELCOM GROUP.
         </li>
       </ul>
+    </div>
+
+    <!-- Image -->
+    <div class="horizon-image w-full lg:w-1/2 order-2 lg:order-1 overflow-hidden">
+      <img
+        src="/src/assets/images/7c67d0aa3754fbf71834e2d3b74bfd898a2cc884.jpg"
+        alt="Horizon 2030 - DELCOM GROUP"
+        class="w-full h-auto lg:w-[743px] lg:h-[655px] object-cover lg:rounded-br-[150px]"
+      />
     </div>
   </section>
 </template>
@@ -27,72 +40,57 @@
 <script>
 export default {
   name: "Horizon",
+  mounted() {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      },
+      { threshold: 0.25 }
+    );
+
+    observer.observe(this.$refs.section);
+  },
 };
 </script>
 
 <style scoped>
-.horizon {
-  display: flex;
-  width: 100%;
+@import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700&display=swap");
+
+/* État initial */
+.horizon-text {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
 }
 
-.horizon__left {
-  width: 50%;
-  overflow: hidden;
-  background: #ffffff;
+.horizon-image {
+  opacity: 0;
+  transform: translateX(-60px);
+  transition: opacity 0.9s ease-out, transform 0.9s ease-out;
 }
 
-.horizon__image {
-  
-  object-fit: cover;
-
-  width: 743px;
-height: 655px;
-angle: 0 deg;
-opacity: 1;
-border-bottom-right-radius: 150px;
-
+/* Visible */
+.horizon-section.is-visible .horizon-text,
+.horizon-section.is-visible .horizon-image {
+  opacity: 1;
+  transform: translate(0);
 }
 
-.horizon__right {
-  width: 50%;
-  background: #ffffff;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 0 80px;
-
+/* Mobile : tout depuis le bas */
+@media (max-width: 1023px) {
+  .horizon-image {
+    transform: translateY(40px);
+  }
 }
 
-.horizon__title {
-  color: #0a1a62; /* bleu foncé */
-  margin-bottom: 20px;
- 
-font-weight: 700;
-font-style: Bold;
-font-size: 40px;
-leading-trim: NONE;
-line-height: 2.3;
-letter-spacing: 0%;
-
+/* Bonus stagger */
+.horizon-text h1 {
+  transition-delay: 0.1s;
 }
-
-.horizon__list {
-  line-height: 1.4;
-  color: #000000;
-  list-style: disc;
-  padding-left: 30px;
-
-font-weight: 400;
-font-style: Regular;
-font-size: 24px;
-leading-trim: NONE;
-letter-spacing: 0%;
-width: 450px;
-height: 296px;
-angle: 0 deg;
-opacity: 1;
-
-
+.horizon-text ul {
+  transition-delay: 0.25s;
 }
 </style>

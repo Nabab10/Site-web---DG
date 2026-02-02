@@ -130,9 +130,9 @@
               </svg>
             </button>
             <div v-if="isMobileExpertiseOpen" class="ml-4 mt-2 space-y-2">
-              <router-link to="/rni-cem" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">RNI & CEM / EMF & EM Compliance</router-link>
-              <router-link to="/qos-mobile" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">QoS mobile / Mobile QoS</router-link>
-              <router-link to="/iot" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">IoT appliqué / Applied IoT</router-link>
+              <router-link to="/Expertise-1" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">RNI & CEM / EMF & EM Compliance</router-link>
+              <router-link to="/Expertise-2" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">QoS mobile / Mobile QoS</router-link>
+              <router-link to="/Expertise-3" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">IoT appliqué / Applied IoT</router-link>
             </div>
           </div>
 
@@ -145,26 +145,26 @@
               </svg>
             </button>
             <div v-if="isMobileFormationsOpen" class="ml-4 mt-2 space-y-2">
-              <router-link to="/reseaux" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">Réseaux (Cisco NetAcad)</router-link>
-              <router-link to="/fibre" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">Fibre optique / Fiber optics</router-link>
+              <router-link to="/Formation" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">Réseaux (Cisco NetAcad)</router-link>
+              <router-link to="/Formation" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">Fibre optique / Fiber optics</router-link>
             </div>
           </div>
 
-          <router-link to="/blogs" 
+          <router-link to="/Ressources" 
             class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded transition-colors"
             :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/blogs' }"
             @click="toggleMobileMenu">Ressources</router-link>
-          <router-link to="/services" 
+          <router-link to="/References" 
             class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded transition-colors"
             :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/services' }"
             @click="toggleMobileMenu">Références</router-link>
           
           <!-- Bouton Demander un devis dans le menu -->
           <div class="pt-4 border-t border-gray-200">
-            <a href="#" class="contact-btn-mobile w-full flex items-center justify-center rounded-[50px] bg-[#F2DA46] transition-all duration-300 gap-[10px] py-3 px-4" @click="toggleMobileMenu">
+            <router-link to="/demander-devis"  class="contact-btn-mobile w-full flex items-center justify-center rounded-[50px] bg-[#F2DA46] transition-all duration-300 gap-[10px] py-3 px-4" @click="toggleMobileMenu">
               <span class="contact-text-mobile text-[14px] font-be-vietnam font-normal text-[#030C5B]">Demandez un devis</span>
               <img src="@/assets/images/maki_arrow.png" alt="Arrow" class="w-[12px] h-[12px]" />
-            </a>
+            </router-link>
           </div>
         </nav>
         </div>
