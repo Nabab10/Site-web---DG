@@ -9,10 +9,12 @@
     <div class="w-full flex flex-col lg:flex-row border 0">
 
       <!-- OFFRE 01 -->
+      
       <div
         data-aos="fade-up"
         data-aos-delay="200"
         class="relative group overflow-hidden border-b lg:border-r border-[#D6D9F0] w-full lg:w-[488px] h-auto lg:h-[656px] pt-[30px]">
+        <router-link to="/Expertise-1">
         <!-- Image de fond -->
         <img :src="offres3" alt=""
           class="absolute inset-0 w-full h-full object-cover opacity-100 group-hover:opacity-0 transition-opacity duration-800 ease-in-out" />
@@ -45,16 +47,21 @@
             RNI & CEM / EMF<br />& EM Compliance
           </h3>
         </div>
+        </router-link>
 
       </div>
+      
+
 
 
 
       <!-- OFFRE 02 -->
+
       <div
         data-aos="fade-up"
         data-aos-delay="300"
         class="relative group overflow-hidden border-b lg:border-r border-[#D6D9F0] w-full lg:w-[488px] h-auto lg:h-[656px] pt-[30px]">
+        <router-link to="/Expertise-2">
         <!-- Image de fond -->
         <img :src="offres1" alt=""
           class="absolute inset-0 w-full h-full object-cover opacity-100 group-hover:opacity-0 transition-opacity duration-800 ease-in-out" />
@@ -87,6 +94,7 @@
             QoS mobile /<br />Mobile QoS
           </h3>
         </div>
+        </router-link>
       </div>
 
       <!-- OFFRE 03 -->
@@ -94,6 +102,7 @@
         data-aos="fade-up"
         data-aos-delay="400"
         class="relative group overflow-hidden border-b lg:border-r border-[#D6D9F0] w-full lg:w-[488px] h-auto lg:h-[656px] pt-[30px]">
+        <router-link to="/Expertise-3">
         <!-- Image de fond -->
         <img :src="offres2" alt=""
           class="absolute inset-0 w-full h-full object-cover opacity-100 group-hover:opacity-0 transition-opacity duration-800 ease-in-out" />
@@ -126,6 +135,7 @@
             IoT appliqué /<br />Applied IoT
           </h3>
         </div>
+        </router-link>
       </div>
 
 

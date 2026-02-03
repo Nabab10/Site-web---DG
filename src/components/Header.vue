@@ -29,58 +29,49 @@
           À propos
         </router-link>
 
-        <div ref="expertiseRef">
-          <button @click="toggleExpertise"
+        <!-- NOS SERVICES -->
+        <div ref="servicesRef">
+          <button @click="toggleServices"
             class="flex items-center gap-2 text-white font-be-vietnam font-normal text-base hover:HoverA1 transition nav-link-hover">
-            Notre expertise
-            <svg class="w-4 h-4 transition-transform duration-300" :class="{ 'rotate-180': isExpertiseOpen }"
+            Nos Services
+            <svg class="w-4 h-4 transition-transform duration-300" :class="{ 'rotate-180': isServicesOpen }"
               fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
             </svg>
           </button>
-          <!-- Menu déroulant Notre expertise -->
-          <div v-if="isExpertiseOpen"
-            class="absolute top-full mt-3 w-[380px] bg-white rounded-xl shadow-lg overflow-hidden flex flex-col items-center">
-            <router-link to="/Expertise-1"
-              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]">
-              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">RNI & CEM / EMF & EM Compliance</span>
-            </router-link>
-            <router-link to="/Expertise-2"
-              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]">
-              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">QoS mobile / Mobile QoS</span>
-            </router-link>
-            <router-link to="/Expertise-3"
-              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]">
-              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">IoT appliqué / Applied IoT</span>
-            </router-link>
-          </div>
+
+          <!-- Dropdown NOS SERVICES -->
+          <!-- Dropdown NOS SERVICES -->
+<div v-if="isServicesOpen"
+  class="absolute top-full mt-3 w-[380px] bg-white rounded-xl shadow-lg overflow-hidden flex flex-col items-center">
+
+  <router-link to="/Expertise-1"
+    class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]">
+    <span class="w-[300px] h-[30px] text-center flex items-center justify-center">RNI & CEM / EMF & EM Compliance</span>
+  </router-link>
+
+  <router-link to="/Expertise-2"
+    class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]">
+    <span class="w-[300px] h-[30px] text-center flex items-center justify-center">QoS mobile / Mobile QoS</span>
+  </router-link>
+
+  <router-link to="/Expertise-3"
+    class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]">
+    <span class="w-[300px] h-[30px] text-center flex items-center justify-center">IoT appliqué / Applied IoT</span>
+  </router-link>
+
+  <!-- FORMATIONS DANS NOS SERVICES -->
+  <router-link to="/Formation"
+    class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]">
+    <span class="w-[300px] h-[30px] text-center flex items-center justify-center">Formations</span>
+  </router-link>
+</div>
+
         </div>
 
-        <!-- Bouton Formations -->
-        <div ref="formationsRef">
-          <button @click="toggleFormations"
-            class="flex items-center gap-2 text-white font-be-vietnam font-normal text-base hover:HoverA1 transition nav-link-hover">
-            Formations
-            <svg class="w-4 h-4 transition-transform duration-300" :class="{ 'rotate-180': isFormationsOpen }"
-              fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
-            </svg>
-          </button>
-          <!-- Menu déroulant Formations -->
-          <div v-if="isFormationsOpen"
-            class="absolute top-full mt-3 w-[494px] bg-white rounded-xl shadow-lg overflow-hidden flex flex-col items-center">
-            <router-link to="/Formation"
-              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]">
-              <span class="w-[450px] h-[30px] text-center flex items-center justify-center">Réseaux (Cisco NetAcad) / Networking (Cisco NetAcad)</span>
-            </router-link>
-            <router-link to="/Formation"
-              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]">
-              <span class="w-[450px] h-[30px] text-center flex items-center justify-center">Fibre optique / Fiber optics (théorie + pratique)</span>
-            </router-link>
-          </div>
-        </div>
+        <!-- SUPPRIMER LE BOUTON FORMATIONS DU MENU PRINCIPAL -->
+        <!-- <div ref="formationsRef"> ... </div> -->
 
-        
         <router-link to="/References"
           class="text-white font-be-vietnam font-normal text-base hover:HoverA1 transition nav-link-hover"
           :class="{ 'router-link-active': route.path === '/services' }">
@@ -123,33 +114,23 @@
             class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded transition-colors"
             @click="toggleMobileMenu">À propos</router-link>
 
-          <!-- Menu Notre expertise avec sous-menus -->
+          <!-- Menu NOS SERVICES avec sous-menus -->
           <div class="border-b border-gray-200 pb-2">
-            <button @click="toggleMobileExpertise" class="flex justify-between items-center w-full text-black font-be-vietnam font-normal text-base py-2 px-4 rounded">
-              <span>Notre expertise</span>
-              <svg class="w-4 h-4 transition-transform duration-300" :class="{ 'rotate-180': isMobileExpertiseOpen }" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <button @click="toggleMobileServices" class="flex justify-between items-center w-full text-black font-be-vietnam font-normal text-base py-2 px-4 rounded">
+              <span>Nos Services</span>
+              <svg class="w-4 h-4 transition-transform duration-300" :class="{ 'rotate-180': isMobileServicesOpen }" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
               </svg>
             </button>
-            <div v-if="isMobileExpertiseOpen" class="ml-4 mt-2 space-y-2">
-              <router-link to="/Expertise-1" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">RNI & CEM / EMF & EM Compliance</router-link>
-              <router-link to="/Expertise-2" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">QoS mobile / Mobile QoS</router-link>
-              <router-link to="/Expertise-3" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">IoT appliqué / Applied IoT</router-link>
-            </div>
-          </div>
+            <div v-if="isMobileServicesOpen" class="ml-4 mt-2 space-y-2">
+  <router-link to="/Expertise-1" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">RNI & CEM / EMF & EM Compliance</router-link>
+  <router-link to="/Expertise-2" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">QoS mobile / Mobile QoS</router-link>
+  <router-link to="/Expertise-3" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">IoT appliqué / Applied IoT</router-link>
 
-          <!-- Menu Formations avec sous-menus -->
-          <div class="border-b border-gray-200 pb-2">
-            <button @click="toggleMobileFormations" class="flex justify-between items-center w-full text-black font-be-vietnam font-normal text-base py-2 px-4 rounded">
-              <span>Formations</span>
-              <svg class="w-4 h-4 transition-transform duration-300" :class="{ 'rotate-180': isMobileFormationsOpen }" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
-              </svg>
-            </button>
-            <div v-if="isMobileFormationsOpen" class="ml-4 mt-2 space-y-2">
-              <router-link to="/Formation" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">Réseaux (Cisco NetAcad)</router-link>
-              <router-link to="/Formation" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">Fibre optique / Fiber optics</router-link>
-            </div>
+  <!-- FORMATIONS DANS NOS SERVICES -->
+  <router-link to="/Formation" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">Formations</router-link>
+</div>
+
           </div>
 
           <router-link to="/Ressources" 
@@ -181,47 +162,30 @@ import { useRoute } from "vue-router";
 
 const route = useRoute();
 
-const isExpertiseOpen = ref(false);
-const isFormationsOpen = ref(false);
+const isServicesOpen = ref(false);
 const isMobileMenuOpen = ref(false);
-const isMobileExpertiseOpen = ref(false);
-const isMobileFormationsOpen = ref(false);
+const isMobileServicesOpen = ref(false);
 
-function toggleExpertise() {
-  isExpertiseOpen.value = !isExpertiseOpen.value;
-  if (isExpertiseOpen.value) isFormationsOpen.value = false;
-}
-
-function toggleFormations() {
-  isFormationsOpen.value = !isFormationsOpen.value;
-  if (isFormationsOpen.value) isExpertiseOpen.value = false;
+function toggleServices() {
+  isServicesOpen.value = !isServicesOpen.value;
 }
 
 function toggleMobileMenu() {
   isMobileMenuOpen.value = !isMobileMenuOpen.value;
   if (!isMobileMenuOpen.value) {
-    isMobileExpertiseOpen.value = false;
-    isMobileFormationsOpen.value = false;
+    isMobileServicesOpen.value = false;
   }
 }
 
-function toggleMobileExpertise() {
-  isMobileExpertiseOpen.value = !isMobileExpertiseOpen.value;
+function toggleMobileServices() {
+  isMobileServicesOpen.value = !isMobileServicesOpen.value;
 }
 
-function toggleMobileFormations() {
-  isMobileFormationsOpen.value = !isMobileFormationsOpen.value;
-}
-
-const expertiseRef = ref(null);
-const formationsRef = ref(null);
+const servicesRef = ref(null);
 
 function handleClickOutside(event) {
-  if (isExpertiseOpen.value && expertiseRef.value && !expertiseRef.value.contains(event.target)) {
-    isExpertiseOpen.value = false;
-  }
-  if (isFormationsOpen.value && formationsRef.value && !formationsRef.value.contains(event.target)) {
-    isFormationsOpen.value = false;
+  if (isServicesOpen.value && servicesRef.value && !servicesRef.value.contains(event.target)) {
+    isServicesOpen.value = false;
   }
 }
 
@@ -328,4 +292,3 @@ onBeforeUnmount(() => {
   font-weight: 500;
 }
 </style>
-

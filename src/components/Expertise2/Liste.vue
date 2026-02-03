@@ -82,7 +82,7 @@
 
     <!-- Bouton Demandez un devis (version PC uniquement, FIXE EN BAS À GAUCHE) -->
     <div class="hidden lg:block">
-      <button class="flex items-center justify-center gap-[10px] rounded-[50px] bg-[#f1d93a] cursor-pointer transition-all duration-300 overflow-hidden border-none w-[200px] h-[38px] hover:w-[220px] absolute bottom-10 left-4 lg:left-[180px] group animate-pulse-slow">
+      <router-link to="/demander-devis" class="flex items-center justify-center gap-[10px] rounded-[50px] bg-[#f1d93a] cursor-pointer transition-all duration-300 overflow-hidden border-none w-[200px] h-[38px] hover:w-[220px] absolute bottom-10 left-4 lg:left-[180px] group animate-pulse-slow">
         <span class="font-sans font-normal text-[#2a2a2a] text-[14px] transition-colors duration-300 group-hover:text-[#030C5B]">
           Demandez un devis
         </span>
@@ -91,7 +91,7 @@
           alt="Arrow"
           class="w-[12px] h-[12px] opacity-0 -translate-x-1 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0"
         />
-      </button>
+      </router-link>
     </div>
   </section>
 </template>
