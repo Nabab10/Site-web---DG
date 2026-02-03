@@ -12,12 +12,14 @@
       <Ressource class="mt-10"/>
       <Partenaires class="mt-10"/>
     </Container>
+    <Faq/>
     <Footer />
   </div>
 </template>
 
 <script setup>
 import Hero from '@/components/Home/Hero.vue';
+import Faq from '@/components/Faq.vue';
 import About from '@/components/Home/About.vue';
 import Footer from '@/components/Footer.vue'
 import Offres from '@/components/Home/Offres.vue';
