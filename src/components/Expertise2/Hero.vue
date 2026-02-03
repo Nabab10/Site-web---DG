@@ -23,7 +23,7 @@
           </h1>
 
           <p class="text-lg sm:text-xl md:text-2xl text-white opacity-90">
-            Home / Expertise 2
+            Accueil / Expertise 2
           </p>
         </div>
       </div>

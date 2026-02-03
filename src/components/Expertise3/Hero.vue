@@ -21,7 +21,7 @@
           </h1>
 
           <p class="breadcrumb text-lg sm:text-xl md:text-2xl text-white opacity-90">
-            Home / Expertise 3
+            Accueil / Expertise 3
           </p>
         </div>
       </div>

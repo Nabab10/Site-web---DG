@@ -11,6 +11,8 @@ import Expertise3 from '@/views/Expertise3.vue'
 import Formation from '@/views/Formation.vue'
 import Reference from '@/views/Reference.vue'
 import Ressource from '@/views/Ressource.vue'
+import Condition from '@/views/Condition.vue'
+import Cookies from '@/views/Cookies.vue'
 
 const routes = [
   { path: '/', name: 'Home', component: Home },
@@ -25,6 +27,8 @@ const routes = [
   { path: '/Formation', name: 'Formation', component: Formation },
   { path: '/References', name: 'Reference', component: Reference },
   { path: '/Ressources', name: 'Ressource', component: Ressource },
+  { path: '/Condition', name: 'Condition', component: Condition },
+  { path: '/Cookies', name: 'Cookies', component: Cookies },
 ]
 
 const router = createRouter({

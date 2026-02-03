@@ -22,7 +22,7 @@
             {{ typedText }}
           </h1>
           <p class="text-lg sm:text-xl md:text-2xl text-white opacity-90">
-            Home / Références
+            Accueil / Références
           </p>
         </div>
       </div>

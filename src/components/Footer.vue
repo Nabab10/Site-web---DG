@@ -45,8 +45,9 @@
             <router-link to="/mention_legale" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">
               Politique de confidentialité
             </router-link>
-            <a href="#" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">Actualités et blogs</a>
-            <a href="#" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">Conditions d'utilisation</a>
+            <a href="https://delcomgroup-tech.org/" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">Actualités et blogs</a>
+            <router-link to="/Condition" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">Conditions d'utilisation</router-link>
+            <router-link to="/Cookies" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">Politique des cookies</router-link>
           </div>
         </div>
 
