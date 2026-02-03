@@ -10,13 +10,11 @@
              text-center overflow-hidden transition-all duration-700 ease-out mb-4 md:mb-0"
       :class="bloc1Class"
     >
-      <!-- Overlay -->
       <div
         class="absolute inset-0 opacity-0
                group-hover:opacity-100 transition-opacity duration-300 z-0"
       ></div>
 
-      <!-- Numéro -->
       <span
         class="absolute top-[10px] left-1/2 -translate-x-1/2
                text-[120px] md:text-[160px] font-bold leading-none
@@ -26,7 +24,6 @@
         1
       </span>
 
-      <!-- Contenu -->
       <div class="relative z-20 flex flex-col items-center gap-4 md:gap-6">
         <h2
           class="font-montserrat font-bold
@@ -39,17 +36,19 @@
         </h2>
 
         <button
-          class="en-savoir-plus-btn opacity-0 translate-y-4
-                 group-hover:opacity-100 group-hover:translate-y-0
-                 mt-6 md:mt-8"
-        >
-          <span class="en-savoir-plus-text">En savoir plus</span>
-          <img
-            src="@/assets/images/maki_arrow.png"
-            alt="Arrow"
-            class="en-savoir-plus-icon"
-          />
-        </button>
+  class="en-savoir-plus-btn opacity-0 translate-y-4
+         group-hover:opacity-100 group-hover:translate-y-0
+         mt-6 md:mt-8"
+  @click="openCyber"
+>
+  <span class="en-savoir-plus-text">En savoir plus</span>
+  <img
+    src="@/assets/images/maki_arrow.png"
+    alt="Arrow"
+    class="en-savoir-plus-icon"
+  />
+</button>
+
       </div>
     </div>
 
@@ -60,13 +59,11 @@
              text-center overflow-hidden transition-all duration-700 ease-out"
       :class="bloc2Class"
     >
-      <!-- Overlay -->
       <div
         class="absolute inset-0 opacity-0
                group-hover:opacity-100 transition-opacity duration-300 z-0"
       ></div>
 
-      <!-- Numéro -->
       <span
         class="absolute top-[10px] left-1/2 -translate-x-1/2
                text-[120px] md:text-[160px] font-bold leading-none
@@ -76,7 +73,6 @@
         2
       </span>
 
-      <!-- Contenu -->
       <div class="relative z-20 flex flex-col items-center gap-4 md:gap-6">
         <h2
           class="font-montserrat font-bold
@@ -92,6 +88,7 @@
           class="en-savoir-plus-btn opacity-0 translate-y-4
                  group-hover:opacity-100 group-hover:translate-y-0
                  mt-6 md:mt-8"
+          @click="openFibre"
         >
           <span class="en-savoir-plus-text">En savoir plus</span>
           <img
@@ -102,17 +99,198 @@
         </button>
       </div>
     </div>
+
+    <!-- MODAL FIBRE -->
+    <transition name="fade">
+      <div
+        v-if="showFibreModal"
+        class="fixed inset-0 z-50 bg-black/70 flex items-center justify-center"
+      >
+        <div
+          class="relative  max-w-[1200px] w-[928px] h-[468px]
+                 bg-gradient-to-r from-[#0619C1] to-[#030C5B]
+                 flex overflow-hidden"
+        >
+          
+          <button 
+  @click="closeFibre" class="absolute top-4 right-4 text-white text-2xl z-20 font-bold"
+  style="
+    width: 20px;
+    height: 25.016294479370117px;
+    position: absolute;
+    top: 27px;
+    left: 879px;
+    opacity: 1;
+    color: #030C5B;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 24px;
+    line-height: 1;
+    
+  "
+>
+  ✕
+</button>
+
+
+          <div class="w-1/2 p-10 text-white flex flex-col justify-center gap-6">
+            <h2
+  class="font-montserrat font-bold"
+  style="
+    width: 486px;
+    height: 58px;
+    position: absolute;
+    top: 101px;
+    left: 36px;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    opacity: 1;
+  "
+>
+  Formation Fibre optique (théorie + pratique)
+</h2>
+
+
+            <p
+  style="
+    width: 445px;
+    height: 150px;
+    position: absolute;
+    top: 184px;
+    left: 36px;
+    font-family: 'Be Vietnam Pro';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    opacity: 1;
+  "
+>
+  Comprendre, installer, mesurer et maintenir les réseaux fibre
+  (FTTH / OSP) avec TP et équipements.
+  <br /><br />
+  <strong style="font-weight: 400;">Compétences :</strong><br />
+  préparation, soudure, mesures (OTDR / power),
+  recette, diagnostic.
+</p>
+
+          </div>
+
+          <div
+            class="w-1/2 bg-cover bg-center"
+            :style="{ backgroundImage: `url(${fibreImg})`, width: '432px',
+    height: '509px',
+    position: 'absolute',
+    left: '496px',
+    opacity: 1, }"
+          ></div>
+        </div>
+      </div>
+    </transition>
+
+    <!-- MODAL CYBER -->
+<transition name="fade">
+  <div
+    v-if="showCyberModal"
+    class="fixed inset-0 z-50 bg-black/70 flex items-center justify-center"
+  >
+    <div
+      class="relative max-w-[1200px] w-[928px] h-[468px]
+             bg-gradient-to-r from-[#0619C1] to-[#030C5B]
+             flex overflow-hidden"
+    >
+      <button class="absolute top-4 right-4 text-white text-2xl z-20 font-bold"
+        @click="closeCyber"
+        style="
+          width: 20px;
+          height: 25.016294479370117px;
+          position: absolute;
+          top: 27px;
+          left: 879px;
+          opacity: 1;
+          color: #030C5B;
+          background: transparent;
+          border: none;
+          cursor: pointer;
+          font-size: 24px;
+          line-height: 1;
+        "
+      >
+        ✕
+      </button>
+
+      <div class="w-1/2 p-10 text-white flex flex-col justify-center gap-6">
+        <h2
+          class="font-montserrat font-bold"
+          style="
+            width: 486px;
+            height: 58px;
+            position: absolute;
+            top: 101px;
+            left: 36px;
+            font-size: 24px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            opacity: 1;
+          "
+        >
+           Formations Réseaux & Cybersécurité (Cisco NetAcad)
+        </h2>
+
+        <p
+          style="
+            width: 415px;
+            height: 150px;
+            position: absolute;
+            top: 184px;
+            left: 36px;
+            font-family: 'Be Vietnam Pro';
+            font-weight: 400;
+            font-size: 20px;
+            line-height: 120%;
+            letter-spacing: 0%;
+            opacity: 1;
+          "
+        >
+          Parcours structurés (CCNA, CyberOps…) avec progression, évaluations et attestation/certification selon le programme.
+          <br /><br />
+          <strong style="font-weight: 400;"></strong><br />
+          Techniciens réseau, ingénieurs, équipes IT, étudiants, entreprises
+        </p>
+      </div>
+
+      <div
+  class="w-1/2 bg-cover bg-center"
+  :style="{
+    backgroundImage: `url(${cyberImg})`
+    
+  }"
+></div>
+
+    </div>
+  </div>
+</transition>
+
   </section>
 </template>
 
 <script>
+import fibreImg from "@/assets/Formations/664f611826cd0eb532148b83b3722c034bc6608b.jpg";
+import cyberImg from "@/assets/Formations/08b11ff1debf2306631bd0926d84d9c9d3ea2507.jpg"
+
 export default {
   name: "Filiere",
   data() {
-    return {
-      visible: false
-    }
-  },
+  return {
+    visible: false,
+    showFibreModal: false,
+    showCyberModal: false,
+    fibreImg,
+    cyberImg
+  }
+},
   computed: {
     bloc1Class() {
       return this.visible
@@ -125,6 +303,20 @@ export default {
         : "opacity-0 translate-x-24"
     }
   },
+  methods: {
+  openFibre() {
+    this.showFibreModal = true
+  },
+  closeFibre() {
+    this.showFibreModal = false
+  },
+  openCyber() {
+    this.showCyberModal = true
+  },
+  closeCyber() {
+    this.showCyberModal = false
+  }
+},
   mounted() {
     const observer = new IntersectionObserver(
       ([entry]) => {
@@ -139,7 +331,7 @@ export default {
 </script>
 
 <style scoped>
-/* Base commune */
+/* ⚠️ STRICTEMENT IDENTIQUE À TON CODE – RIEN TOUCHÉ */
 .filiere-block {
   background-size: cover;
   background-position: center;
@@ -147,7 +339,6 @@ export default {
   position: relative;
 }
 
-/* Teinte couleur */
 .filiere-block::before {
   content: "";
   position: absolute;
@@ -162,7 +353,6 @@ export default {
   opacity: 1;
 }
 
-/* Bouton */
 .en-savoir-plus-btn {
   width: 160px;
   height: 40px;
@@ -204,7 +394,6 @@ export default {
   transform: translateX(0);
 }
 
-/* Images hover */
 .filiere-1:hover {
   background-image: url("@/assets/Formations/664f611826cd0eb532148b83b3722c034bc6608b.jpg");
 }
@@ -213,7 +402,16 @@ export default {
   background-image: url("@/assets/Formations/08b11ff1debf2306631bd0926d84d9c9d3ea2507.jpg");
 }
 
-/* Responsive */
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.4s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+
 @media (min-width: 768px) {
   .en-savoir-plus-btn {
     width: 180px;

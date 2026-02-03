@@ -13,7 +13,7 @@
           
           <span class="w-[200px] h-auto rotate-90 origin-center font-['Inter',sans-serif] font-bold text-lg leading-[100%] text-white whitespace-nowrap z-[2] flex items-center justify-center transition-opacity duration-300 ease-in-out group-hover:opacity-0 xl:w-[341px] xl:text-[26px]">RNI &amp; CEM / EMF &amp; EM Compliance</span>
           <span class="absolute opacity-0 z-[2] font-['Inter',sans-serif] font-bold text-2xl leading-[100%] text-center w-[180px] h-auto flex items-center justify-center transition-opacity duration-300 ease-in-out text-white -translate-y-[50px] group-hover:opacity-100 xl:w-[224px] xl:text-[32px] xl:-translate-y-[100px]">RNI &amp; CEM / EMF &amp; EM Compliance</span>
-          <a class="absolute z-[2] bottom-5 left-1/2 -translate-x-1/2 py-3 px-[30px] rounded-[40px] bg-[#f0d630] text-[#1f1f1f] no-underline font-semibold opacity-0 pointer-events-none transition-opacity duration-300 ease-in-out -translate-y-[30px] group-hover:opacity-100 group-hover:pointer-events-auto xl:py-4 xl:px-10 xl:translate-x-[-60%] xl:translate-y-[-70px]" href="#">En savoir plus</a>
+          <router-link to="/Formation" class="absolute z-[2] bottom-5 left-1/2 -translate-x-1/2 py-3 px-[30px] rounded-[40px] bg-[#f0d630] text-[#1f1f1f] no-underline font-semibold opacity-0 pointer-events-none transition-opacity duration-300 ease-in-out -translate-y-[30px] group-hover:opacity-100 group-hover:pointer-events-auto xl:py-4 xl:px-10 xl:translate-x-[-60%] xl:translate-y-[-70px]">En savoir plus</router-link>
         </div>
 
         <div class="relative flex-1 min-h-[200px] p-5 rounded-[20px] flex items-center justify-center bg-cover bg-center box-border overflow-hidden cursor-pointer transition-all duration-300 ease-in-out bg-[url('src/assets/images/58e3dd9c630c83cdc9055a32af36d68784d2b6cc.jpg')] xl:flex-[0_0_161px] xl:h-[481px] xl:py-[22px] xl:px-[65px] xl:hover:flex-[0_0_374px] xl:hover:py-[111px] xl:hover:px-[75px] group">
@@ -22,7 +22,7 @@
           
           <span class="w-[200px] h-auto rotate-90 origin-center font-['Inter',sans-serif] font-bold text-lg leading-[100%] text-white whitespace-nowrap z-[2] flex items-center justify-center transition-opacity duration-300 ease-in-out group-hover:opacity-0 xl:w-[341px] xl:text-[26px]">Fibre optique / Fiber optics</span>
           <span class="absolute opacity-0 z-[2] font-['Inter',sans-serif] font-bold text-2xl leading-[100%] text-center w-[180px] h-auto flex items-center justify-center transition-opacity duration-300 ease-in-out text-white -translate-y-[50px] group-hover:opacity-100 xl:w-[224px] xl:text-[32px] xl:-translate-y-[100px]">Fibre optique / Fiber optics</span>
-          <a class="absolute z-[2] bottom-5 left-1/2 -translate-x-1/2 py-3 px-[30px] rounded-[40px] bg-[#f0d630] text-[#1f1f1f] no-underline font-semibold opacity-0 pointer-events-none transition-opacity duration-300 ease-in-out -translate-y-[30px] group-hover:opacity-100 group-hover:pointer-events-auto xl:py-4 xl:px-10 xl:translate-x-[-60%] xl:translate-y-[-70px]" href="#">En savoir plus</a>
+          <router-link to="/Formation" class="absolute z-[2] bottom-5 left-1/2 -translate-x-1/2 py-3 px-[30px] rounded-[40px] bg-[#f0d630] text-[#1f1f1f] no-underline font-semibold opacity-0 pointer-events-none transition-opacity duration-300 ease-in-out -translate-y-[30px] group-hover:opacity-100 group-hover:pointer-events-auto xl:py-4 xl:px-10 xl:translate-x-[-60%] xl:translate-y-[-70px]">En savoir plus</router-link>
         </div>
       </div>
 
