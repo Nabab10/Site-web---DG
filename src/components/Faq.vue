@@ -1,9 +1,9 @@
 <template>
-  <section ref="sectionRef" class="max-w-[95%] sm:max-w-[90%] md:max-w-[98%] lg:max-w-5xl mx-auto px-4 sm:px-5 md:px-6 lg:px-5 py-12 sm:py-16 md:py-20 lg:py-20 ">
+  <section ref="sectionRef" class="max-w-[95%] sm:max-w-[90%] md:max-w-[98%] lg:max-w-5xl mx-auto px-4 sm:px-5 md:px-6 lg:px-5 py-5 md:py-20  lg:py-20 ">
     <!-- Title -->
     <div
       :class="[
-        'text-center mb-8 sm:mb-10 md:mb-12 lg:mb-14 group transition-all duration-700 ease-out',
+        'text-center mb-8 sm:mb-10 md:mb-12 lg:mb-14 group transition-all duration-700 ease-out ',
         isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 -translate-y-10'
       ]"
     >
@@ -29,7 +29,7 @@
       @click="toggle(index)"
       :style="{ transitionDelay: `${index * 150}ms` }"
       :class="[
-        'mx-auto cursor-pointer transition-all duration-500 ease-out flex flex-col justify-center rounded-[10px]',
+        'mx-auto cursor-pointer transition-all duration-500 ease-out flex flex-col justify-center  rounded-[10px]',
         'backdrop-blur-[25px] shadow-[0px_5px_10px_2px_#8C888840] shadow-[inset_4px_4px_4px_0px_#FEFEFE40] mb-4 sm:mb-5 md:mb-6 lg:mb-6',
         isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10',
         activeIndex === index

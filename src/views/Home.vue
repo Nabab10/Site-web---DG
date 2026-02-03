@@ -5,14 +5,15 @@
     <Hero />
     <Container class="">
       <About />
-      <Offres class="mt-[50px] mb-[150px]"/>
-      <Stats class="mt-[150px]"/>
-      <Filiere class="mt-[150px]"/>
-      <Reference class="mt-10"/>
-      <Ressource class="mt-10"/>
-      <Partenaires class="mt-10"/>
+      <Offres class="mt-[50px] mb-[150px]" />
+      <Stats class="mt-[150px]" />
+      <Filiere class="mt-[150px]" />
+      <Reference class="mt-10" />
+      <Ressource class="mt-10" />
+      <Partenaires class="mt-3 md:mt-10" />
+      <Faq/>
     </Container>
-    <Faq/>
+
     <Footer />
   </div>
 </template>
