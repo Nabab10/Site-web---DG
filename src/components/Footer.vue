@@ -21,7 +21,7 @@
         <div class="flex flex-col gap-4">
           <h3 class="text-white font-bold text-base mb-2">Liens Utiles</h3>
           <div class="flex flex-col gap-3">
-            <a href="#" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">A propos</a>
+            <a href="/a-propos" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">A propos</a>
             <a href="#" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">Contactez-nous</a>
             <a href="#" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">Notre expertise</a>
             <a href="#" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">Formations</a>
@@ -67,7 +67,7 @@
             <h3 class="text-white font-bold text-base">Suivez-nous</h3>
             <div class="flex gap-3">
               <a 
-                href="https://www.facebook.com/delcomBj/?locale=fr_FR" 
+              href="https://m.facebook.com/delcomBj/"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="w-10 h-10 bg-white/10 hover:bg-white/20 rounded flex items-center justify-center transition-all duration-300 hover:scale-110"
@@ -89,14 +89,6 @@
                 class="w-10 h-10 bg-white/10 hover:bg-white/20 rounded flex items-center justify-center transition-all duration-300 hover:scale-110"
               >
                 <img src="@/assets/images/Group (2).png" alt="LinkedIn" class="w-5 h-5" />
-              </a>
-              <a 
-                href="https://www.youtube.com/@delcomgroup2257" 
-                target="_blank"
-                rel="noopener noreferrer"
-                class="w-10 h-10 bg-white/10 hover:bg-white/20 rounded flex items-center justify-center transition-all duration-300 hover:scale-110"
-              >
-                <img src="@/assets/images/Group (3).png" alt="YouTube" class="w-5 h-5" />
               </a>
             </div>
           </div>

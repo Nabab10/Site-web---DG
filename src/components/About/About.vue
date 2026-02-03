@@ -41,6 +41,8 @@
 </template>
 
 <script>
+import { ref, onMounted, onBeforeUnmount } from 'vue';
+
 export default {
   name: "About",
   mounted() {
@@ -48,7 +50,7 @@ export default {
       ([entry]) => {
         if (entry.isIntersecting) {
           entry.target.classList.add("is-visible");
-          observer.unobserve(entry.target); // animation une seule fois
+          observer.unobserve(entry.target);
         }
       },
       {

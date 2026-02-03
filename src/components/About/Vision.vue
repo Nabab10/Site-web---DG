@@ -27,6 +27,8 @@
 </template>
 
 <script>
+import { ref, onMounted, onBeforeUnmount } from 'vue';
+
 export default {
   name: "Vision",
   mounted() {

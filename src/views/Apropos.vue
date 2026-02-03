@@ -21,7 +21,7 @@ import Vision from '@/components/About/Vision.vue';
 import Horizon from '@/components/About/Horizon.vue';
 import Organisation from '@/components/About/Organisation.vue';
 import Footer from '@/components/Footer.vue'
-import Partenaires from '@/components/Partenaires.vue'
+import Partenaires from '@/components/Home/Partenaires.vue'
 import Container from '@/components/Container.vue'
 import Meta from '@/components/Meta.vue'
 </script>

@@ -7,7 +7,7 @@
       <div class="absolute inset-0 bg-gradient-to-b from-[rgba(3,12,91,0.3)] to-[rgba(5,19,145,0.4)]"></div>
       
       <!-- Navigation -->
-      <div class="absolute top-0 left-0 right-0 z-20 flex justify-center pt-0 lg:pt-[30px] px-0 lg:px-[30px]">
+      <div class="absolute top-0 left-0 right-0 z-20 flex justify-center pt-0 lg:pt-[30px] px-0 lg:px-[30px] ">
         <Header />
       </div>
 
@@ -21,9 +21,8 @@
           >
             {{ typedText }}
           </h1>
-
-          <p class="breadcrumb text-lg sm:text-xl md:text-2xl text-white opacity-90 fade-in">
-            Accueil / A propos
+          <p class="breadcrumb text-lg sm:text-xl md:text-2xl text-white opacity-90">
+            Acceuil / A propos
           </p>
         </div>
       </div>

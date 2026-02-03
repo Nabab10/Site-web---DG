@@ -1,10 +1,14 @@
 <template>
-  <section class="relative w-full py-[50px] px-5 overflow-hidden flex justify-center">
-    <!-- Image background avec opacity 20% -->
-    <div class="absolute inset-0 bg-[url('src/assets/images/b28defaa0793ab61b1759b3dc576b333df5e305f.png')] bg-no-repeat bg-center bg-cover opacity-20 z-0"></div>
-    
-    <!-- Contenu au-dessus de l'image -->
-    <div class="relative z-[1] w-full max-w-[1440px] h-full flex flex-col box-border items-center justify-center gap-10 xl:flex-row xl:justify-between xl:items-end xl:gap-0">
+  <section class="">
+    <h2 class="text-[32px] lg:text-[48px] font-be-vietnam font-bold text-[#030C5B] mb-8 lg:mb-12 text-start lg:text-left px-4">
+      Nos formations
+    </h2>
+    <div class="relative w-full py-[50px] overflow-hidden flex justify-center">
+      <!-- Image background avec opacity 20% -->
+      <div class="absolute inset-0 bg-[url('src/assets/images/b28defaa0793ab61b1759b3dc576b333df5e305f.png')] bg-no-repeat bg-center bg-cover opacity-20 z-0"></div>
+      
+      <!-- Contenu au-dessus de l'image -->
+      <div class="relative z-[1] w-full max-w-[1440px] h-full flex flex-col box-border items-center justify-center gap-10 xl:flex-row xl:justify-between xl:items-end xl:gap-0">
       <!-- Colonnes images -->
       <div class="w-full max-w-[532px] h-auto min-h-[300px] flex flex-col gap-5 opacity-100 transition-[gap] duration-300 ease-in-out xl:flex-row xl:h-[481px] xl:gap-5">
         <div class="relative flex-1 min-h-[200px] p-5 rounded-[20px] flex items-center justify-center bg-cover bg-center box-border overflow-hidden cursor-pointer transition-all duration-300 ease-in-out bg-[url('src/assets/images/193221f69218faf2aa0058a01dcd41e7c86a2997.jpg')] xl:flex-[0_0_161px] xl:h-[481px] xl:py-[22px] xl:px-[65px] xl:hover:flex-[0_0_374px] xl:hover:py-[111px] xl:hover:px-[75px] group">
@@ -39,6 +43,7 @@
           Parcours réseaux (Cisco) et fibre optique, orientés terrain,
           avec programmes et TP.
         </p>
+      </div>
       </div>
     </div>
   </section>

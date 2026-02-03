@@ -15,7 +15,7 @@
   <!-- Fenêtre de chat -->
   <div
     v-if="isOpen"
-    class="fixed bottom-6 right-6 z-50 w-[380px] h-[600px] bg-white rounded-2xl shadow-2xl flex flex-col overflow-hidden transition-all duration-300"
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 md:left-auto md:translate-x-0 md:right-6 z-50 w-[calc(100%-2rem)] max-w-[380px] h-[600px] bg-white rounded-2xl shadow-2xl flex flex-col overflow-hidden transition-all duration-300"
     :class="{ 'animate-slide-up': isOpen }"
   >
     <!-- En-tête du chat -->
