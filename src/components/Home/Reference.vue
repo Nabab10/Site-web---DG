@@ -1,4 +1,4 @@
-<template>
+<template> 
   <section class="relative w-full min-h-[582px] lg:h-[582px] py-[43px] px-4 lg:px-8 overflow-hidden flex items-center justify-center">
     <!-- Background -->
     <div 
@@ -40,18 +40,20 @@
       <!-- Right section -->
       <div class="w-full lg:max-w-[553.5px] h-auto lg:h-[496px] flex flex-col gap-5 items-center justify-center px-5 lg:px-0">
         <div 
-          v-for="n in 6" 
-          :key="n"
+          v-for="button in buttons"
+          :key="button.id"
           class="ref-card group w-full lg:max-w-[553.5px] h-[60px] lg:h-[66px] bg-white/40 hover:bg-white rounded-[15px] px-[10px] lg:px-8 lg:py-[11px] py-[11px] flex items-center justify-start lg:justify-center gap-5 lg:gap-[30px] transition-colors duration-300 cursor-pointer"
+          @click="goTo(button.link)"
         >
           <span class="w-11 h-11 flex items-center justify-center">
             <img 
-              src="/src/assets/images/no-missile_17491387 1.png"
+              :src="button.icon"
+              :alt="button.text"
               class="ref-icon w-11 h-11 object-cover"
             />
           </span>
-          <span class="ref-text w-auto lg:w-[111px] h-[30px] font-['Be_Vietnam_Pro'] font-bold text-[20px] lg:text-[24px] leading-[100%] text-white group-hover:text-[#030C5B] flex items-center justify-center transition-colors duration-300">
-            RNI/CEM
+          <span class="ref-text w-auto lg:w-[200px] h-[30px] font-['Be_Vietnam_Pro'] font-bold text-[20px] lg:text-[24px] leading-[100%] text-white group-hover:text-[#030C5B] flex  transition-colors duration-300">
+            {{ button.text }}
           </span>
         </div>
       </div>
@@ -62,7 +64,55 @@
 <script>
 export default {
   name: "Reference",
-};
+
+  data() {
+    return {
+      buttons: [
+        {
+          id: 1,
+          text: "FIBRE OPTIQUE",
+          icon: "/src/assets/images/no-missile_17491387 1.png",
+          hoverIcon: "/src/assets/images/no-missile_17491387 1 (1).png",
+          link: "/references"
+        },
+        {
+          id: 2,
+          text: "QoS",
+          icon: "/src/assets/images/no-missile_17491387 1.png",
+          hoverIcon: "/src/assets/images/no-missile_17491387 1 (1).png",
+          link: "/references"
+        },
+        {
+          id: 3,
+          text: "CEM",
+          icon: "/src/assets/images/no-missile_17491387 1.png",
+          hoverIcon: "/src/assets/images/no-missile_17491387 1 (1).png",
+          link: "/references"
+        },
+        {
+          id: 4,
+          text: "FORMATIONS",
+          icon: "/src/assets/images/no-missile_17491387 1.png",
+          hoverIcon: "/src/assets/images/no-missile_17491387 1 (1).png",
+          link: "/references"
+        },
+        {
+          id: 5,
+          text: "RESEAUX INFORMATIQUES",
+          icon: "/src/assets/images/no-missile_17491387 1.png",
+          hoverIcon: "/src/assets/images/no-missile_17491387 1 (1).png",
+          link: "/references"
+        }
+      ]
+    }
+  },
+
+  methods: {
+    goTo(link) {
+      this.$router.push(link)
+    }
+  }
+}
 </script>
 
 <style scoped>
