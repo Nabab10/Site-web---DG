@@ -5,9 +5,6 @@
     <Hero />
     <Container>
      <Mesures />
-     
-     
-      
     </Container>
     <Liste />
     <Faq />

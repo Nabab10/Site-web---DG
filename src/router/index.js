@@ -62,13 +62,21 @@ const routes = [
   },
   {
     path: '/formation',
-    name: 'Formation',
+    name: 'formation',
     component: Formation,
-    alias: ['/Formation', '/Formations'],
     meta: {
       title: 'Formations - DELCOM Group',
       description: 'Formations pratiques aux métiers du numérique'
     }
+  },
+  // Redirections pour Formation (après la route principale)
+  {
+    path: '/Formation',
+    redirect: '/formation'
+  },
+  {
+    path: '/Formations',
+    redirect: '/formation'
   },
   {
     path: '/reference',
@@ -102,39 +110,62 @@ const routes = [
 
   {
     path: '/expertise',
-    redirect: '/expertise-1',
+    redirect: '/rni-cem',
     meta: {
       title: 'Expertises - DELCOM Group'
     }
   },
+  // Redirections des anciennes URLs vers les nouvelles
+  {
+    path: '/Expertise-1',
+    redirect: '/rni-cem'
+  },
   {
     path: '/expertise-1',
-    name: 'Expertise1',
-    component: Expertise1,
-    alias: ['/Expertise-1', '/rni-cem'],
-    meta: {
-      title: 'Expertise 1 - DELCOM Group',
-      description: 'Notre première expertise'
-    }
+    redirect: '/rni-cem'
+  },
+  {
+    path: '/Expertise-2',
+    redirect: '/qos-mobile'
   },
   {
     path: '/expertise-2',
-    name: 'Expertise2',
-    component: Expertise2,
-    alias: ['/Expertise-2', '/qos-mobile'],
-    meta: {
-      title: 'Expertise 2 - DELCOM Group',
-      description: 'Notre deuxième expertise'
-    }
+    redirect: '/qos-mobile'
+  },
+  {
+    path: '/Expertise-3',
+    redirect: '/iot'
   },
   {
     path: '/expertise-3',
-    name: 'Expertise3',
-    component: Expertise3,
-    alias: ['/Expertise-3', '/iot'],
+    redirect: '/iot'
+  },
+
+  {
+    path: '/rni-cem',
+    name: 'RNI-CEM',
+    component: Expertise1,
     meta: {
-      title: 'Expertise 3 - DELCOM Group',
-      description: 'Notre troisième expertise'
+      title: 'RNI & CEM / EMF & EM Compliance - DELCOM Group',
+      description: 'Mesures et audits des rayonnements électromagnétiques (RNI/CEM) - Rayonnements Non Ionisants et Compatibilité Électromagnétique'
+    }
+  },
+  {
+    path: '/qos-mobile',
+    name: 'QoS-Mobile',
+    component: Expertise2,
+    meta: {
+      title: 'QoS mobile / Mobile QoS - DELCOM Group',
+      description: 'Qualité de service des réseaux mobiles (2G/3G/4G/5G) - Drive tests, audits QoS/QoE et optimisation'
+    }
+  },
+  {
+    path: '/iot',
+    name: 'IoT',
+    component: Expertise3,
+    meta: {
+      title: 'IoT appliqué / Applied IoT - DELCOM Group',
+      description: 'Solutions IoT appliquées - Conception, installation et maintenance de solutions IoT : capteurs, connectivité, plateforme'
     }
   },
 

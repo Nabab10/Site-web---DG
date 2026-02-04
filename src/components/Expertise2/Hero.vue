@@ -23,7 +23,7 @@
           </h1>
 
           <p class="text-lg sm:text-xl md:text-2xl text-white opacity-90">
-            Accueil / Expertise 2
+            Accueil / (QoS Mobile (2G/3G/4G/5G) / Mobile QoS)
           </p>
         </div>
       </div>

@@ -3,7 +3,7 @@
     <!-- Background -->
     <div 
       class="absolute inset-0 bg-cover bg-center z-0"
-      :style="{ backgroundImage: 'url(/src/assets/images/57232124f1c091b139e0e94a3b656b79e77d7a60.gif)' }"
+      :style="{ backgroundImage: `url(${backgroundGif})` }"
     ></div>
     
     <!-- Overlay -->
@@ -44,12 +44,14 @@
           :key="button.id"
           class="ref-card group w-full lg:max-w-[553.5px] h-[60px] lg:h-[66px] bg-white/40 hover:bg-white rounded-[15px] px-[10px] lg:px-8 lg:py-[11px] py-[11px] flex items-center justify-start lg:justify-center gap-5 lg:gap-[30px] transition-colors duration-300 cursor-pointer"
           @click="goTo(button.link)"
+          @mouseenter="isHovered = button.id"
+          @mouseleave="isHovered = null"
         >
           <span class="w-11 h-11 flex items-center justify-center">
             <img 
-              :src="button.icon"
+              :src="isHovered === button.id ? button.hoverIcon : button.icon"
               :alt="button.text"
-              class="ref-icon w-11 h-11 object-cover"
+              class="ref-icon w-11 h-11 object-cover transition-all duration-300"
             />
           </span>
           <span class="ref-text w-auto lg:w-[200px] h-[30px] font-['Be_Vietnam_Pro'] font-bold text-[20px] lg:text-[24px] leading-[100%] text-white group-hover:text-[#030C5B] flex  transition-colors duration-300">
@@ -62,45 +64,53 @@
 </template>
 
 <script>
+import backgroundGif from '@/assets/images/57232124f1c091b139e0e94a3b656b79e77d7a60.gif'
+import iconDefault from '@/assets/images/no-missile_17491387 1.png'
+import iconHover from '@/assets/images/no-missile_17491387 1 (1).png'
+
 export default {
   name: "Reference",
 
   data() {
     return {
+      backgroundGif,
+      iconDefault,
+      iconHover,
+      isHovered: null,
       buttons: [
         {
           id: 1,
           text: "FIBRE OPTIQUE",
-          icon: "/src/assets/images/no-missile_17491387 1.png",
-          hoverIcon: "/src/assets/images/no-missile_17491387 1 (1).png",
+          icon: iconDefault,
+          hoverIcon: iconHover,
           link: "/references"
         },
         {
           id: 2,
           text: "QoS",
-          icon: "/src/assets/images/no-missile_17491387 1.png",
-          hoverIcon: "/src/assets/images/no-missile_17491387 1 (1).png",
+          icon: iconDefault,
+          hoverIcon: iconHover,
           link: "/references"
         },
         {
           id: 3,
           text: "CEM",
-          icon: "/src/assets/images/no-missile_17491387 1.png",
-          hoverIcon: "/src/assets/images/no-missile_17491387 1 (1).png",
+          icon: iconDefault,
+          hoverIcon: iconHover,
           link: "/references"
         },
         {
           id: 4,
           text: "FORMATIONS",
-          icon: "/src/assets/images/no-missile_17491387 1.png",
-          hoverIcon: "/src/assets/images/no-missile_17491387 1 (1).png",
+          icon: iconDefault,
+          hoverIcon: iconHover,
           link: "/references"
         },
         {
           id: 5,
           text: "RESEAUX INFORMATIQUES",
-          icon: "/src/assets/images/no-missile_17491387 1.png",
-          hoverIcon: "/src/assets/images/no-missile_17491387 1 (1).png",
+          icon: iconDefault,
+          hoverIcon: iconHover,
           link: "/references"
         }
       ]
@@ -117,7 +127,7 @@ export default {
 
 <style scoped>
 .ref-card:hover .ref-icon {
-  content: url("/src/assets/images/no-missile_17491387 1 (1).png");
+  /* L'image sera changée via JavaScript dans le template */
 }
 
 .savoir-btn {

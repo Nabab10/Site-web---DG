@@ -5,7 +5,7 @@
   >
     <!-- Search and Filter -->
     <div
-      class="max-w-[1440px] mx-auto flex flex-col sm:flex-row items-center gap-3 sm:gap-4 px-4 sm:px-6 py-3 sm:py-4 bg-white/80 backdrop-blur-sm rounded-lg shadow-sm mb-6 sm:mb-8"
+      class="max-w-[1440px] mx-auto flex flex-col sm:flex-row items-center gap-3 sm:gap-4 px-4 sm:px-6 py-3 sm:py-4 bg-white/80 backdrop-blur-sm rounded-lg  mb-6 sm:mb-8"
     >
       <div class="relative w-full">
         <input
@@ -59,7 +59,7 @@
           </div>
 
           <!-- Title -->
-          <h2 class="text-[14px] sm:text-[15px] font-bold mb-4 line-clamp-3 text-gray-800 group-hover:text-[#0C59C1] transition-colors min-h-[60px] sm:min-h-[70px]">
+          <h2 class="text-[20px] sm:text-[18px] font-bold mb-4 line-clamp-3 text-gray-800 group-hover:text-[#0C59C1] transition-colors min-h-[60px] sm:min-h-[70px]">
             {{ card.title }}
           </h2>
 

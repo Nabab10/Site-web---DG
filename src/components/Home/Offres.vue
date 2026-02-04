@@ -14,7 +14,7 @@
         data-aos="fade-up"
         data-aos-delay="200"
         class="relative group overflow-hidden border-b lg:border-r border-[#D6D9F0] w-full lg:w-[488px] h-auto lg:h-[656px] pt-[30px]">
-        <router-link to="/Expertise-1">
+        <router-link to="/rni-cem">
         <!-- Image de fond -->
         <img :src="offres3" alt=""
           class="absolute inset-0 w-full h-full object-cover opacity-100 group-hover:opacity-0 transition-opacity duration-800 ease-in-out" />
@@ -61,7 +61,7 @@
         data-aos="fade-up"
         data-aos-delay="300"
         class="relative group overflow-hidden border-b lg:border-r border-[#D6D9F0] w-full lg:w-[488px] h-auto lg:h-[656px] pt-[30px]">
-        <router-link to="/Expertise-2">
+        <router-link to="/qos-mobile">
         <!-- Image de fond -->
         <img :src="offres1" alt=""
           class="absolute inset-0 w-full h-full object-cover opacity-100 group-hover:opacity-0 transition-opacity duration-800 ease-in-out" />
@@ -102,7 +102,7 @@
         data-aos="fade-up"
         data-aos-delay="400"
         class="relative group overflow-hidden border-b lg:border-r border-[#D6D9F0] w-full lg:w-[488px] h-auto lg:h-[656px] pt-[30px]">
-        <router-link to="/Expertise-3">
+        <router-link to="/iot">
         <!-- Image de fond -->
         <img :src="offres2" alt=""
           class="absolute inset-0 w-full h-full object-cover opacity-100 group-hover:opacity-0 transition-opacity duration-800 ease-in-out" />

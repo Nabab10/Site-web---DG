@@ -21,7 +21,7 @@
           </h1>
 
           <p class="breadcrumb text-lg sm:text-xl md:text-2xl text-white opacity-90 fade-in">
-            Accueil / Expertise 1
+            Accueil / (RNI HF/BF) / EMF Compliance (HF/LF)
           </p>
         </div>
       </div>

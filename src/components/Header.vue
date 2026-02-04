@@ -46,40 +46,40 @@
           <div v-if="isServicesOpen"
             class="absolute top-full mt-3 w-[380px] bg-white rounded-xl shadow-lg overflow-hidden flex flex-col items-center">
 
-            <router-link to="/Expertise-1"
+            <router-link to="/rni-cem"
               class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]">
               <span class="w-[300px] h-[30px] text-center flex items-center justify-center">RNI & CEM / EMF & EM
                 Compliance</span>
             </router-link>
 
-            <router-link to="/Expertise-2"
+            <router-link to="/qos-mobile"
               class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]">
               <span class="w-[300px] h-[30px] text-center flex items-center justify-center">QoS mobile / Mobile
                 QoS</span>
             </router-link>
 
-            <router-link to="/Expertise-3"
+            <router-link to="/iot"
               class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]">
               <span class="w-[300px] h-[30px] text-center flex items-center justify-center">IoT appliqué / Applied
                 IoT</span>
             </router-link>
 
             <!-- FORMATIONS DANS NOS SERVICES -->
-            <router-link to="/Formation"
+            <router-link to="/formation"
               class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]">
               <span class="w-[300px] h-[30px] text-center flex items-center justify-center">Formations</span>
             </router-link>
           </div>
         </div>
 
-        <router-link to="/references"
+        <router-link to="/reference"
           class="text-white font-be-vietnam font-normal text-base hover:HoverA1 transition nav-link-hover"
-          :class="{ 'router-link-active': route.path === '/services' }">
+          :class="{ 'router-link-active': route.path === '/reference' || route.path === '/references' || route.path === '/References' }">
           Références
         </router-link>
-        <router-link to="/ressources"
+        <router-link to="/ressource"
           class="text-white font-be-vietnam font-normal text-base hover:HoverA1 transition nav-link-hover"
-          :class="{ 'router-link-active': route.path === '/blogs' }">
+          :class="{ 'router-link-active': route.path === '/ressource' || route.path === '/ressources' || route.path === '/Ressources' || route.path === '/Ressource' }">
           Ressources
         </router-link>
       </div>
@@ -126,31 +126,31 @@
                 </svg>
               </button>
               <div v-if="isMobileServicesOpen" class="ml-4 mt-2 space-y-2">
-                <router-link to="/Expertise-1"
+                <router-link to="/rni-cem"
                   class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded"
-                  @click="toggleMobileMenu">RNI & CEM / EMF & EM Compliance</router-link>
-                <router-link to="/Expertise-2"
+                  @click="handleMobileNav">RNI & CEM / EMF & EM Compliance</router-link>
+                <router-link to="/qos-mobile"
                   class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded"
-                  @click="toggleMobileMenu">QoS mobile / Mobile QoS</router-link>
-                <router-link to="/Expertise-3"
+                  @click="handleMobileNav">QoS mobile / Mobile QoS</router-link>
+                <router-link to="/iot"
                   class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded"
-                  @click="toggleMobileMenu">IoT appliqué / Applied IoT</router-link>
+                  @click="handleMobileNav">IoT appliqué / Applied IoT</router-link>
 
                 <!-- FORMATIONS DANS NOS SERVICES -->
-                <router-link to="/Formation"
+                <router-link to="/formation"
                   class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded"
-                  @click="toggleMobileMenu">Formations</router-link>
+                  @click="handleMobileNav">Formations</router-link>
               </div>
 
             </div>
 
-            <router-link to="/ressources"
+            <router-link to="/ressource"
               class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded transition-colors"
-              :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/blogs' }"
+              :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/ressource' || route.path === '/ressources' || route.path === '/Ressources' || route.path === '/Ressource' }"
               @click="toggleMobileMenu">Ressources</router-link>
-            <router-link to="/References"
+            <router-link to="/reference"
               class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded transition-colors"
-              :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/services' }"
+              :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/reference' || route.path === '/references' || route.path === '/References' }"
               @click="toggleMobileMenu">Références</router-link>
 
             <!-- Bouton Demander un devis dans le menu -->
@@ -193,6 +193,14 @@ function toggleMobileMenu() {
 
 function toggleMobileServices() {
   isMobileServicesOpen.value = !isMobileServicesOpen.value;
+}
+
+function handleMobileNav() {
+  // Fermer le menu après un court délai pour permettre la navigation
+  setTimeout(() => {
+    isMobileMenuOpen.value = false;
+    isMobileServicesOpen.value = false;
+  }, 100);
 }
 
 const servicesRef = ref(null);

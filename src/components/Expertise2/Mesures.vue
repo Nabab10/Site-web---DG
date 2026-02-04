@@ -3,7 +3,7 @@
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-6 md:gap-8 lg:gap-[22px]">
       <!-- Bloc texte -->
       <div
-        class="flex flex-col text-white rounded-[20px] p-4 sm:p-5 md:p-6 lg:p-[33px] w-full lg:w-[529px] h-auto lg:h-[542px] bg-gradient-to-r from-[#0619C1] to-[#030C5B]"
+        class="flex flex-col text-white rounded-[20px] p-4 sm:p-5 md:p-6 lg:p-[33px] w-full lg:w-[529px] h-auto lg:h-[542px] bg-gradient-to-r from-[#0C59C1] to-[#0619C1]"
         data-aos="fade-right"
       >
         <h2

@@ -5,13 +5,13 @@
     </h2>
     <div class="relative w-full py-[50px] overflow-hidden flex justify-center">
       <!-- Image background avec opacity 20% -->
-      <div class="absolute inset-0 bg-[url('src/assets/images/b28defaa0793ab61b1759b3dc576b333df5e305f.png')] bg-no-repeat bg-center bg-cover opacity-20 z-0"></div>
+      <div class="absolute inset-0 bg-no-repeat bg-center bg-cover opacity-20 z-0" :style="{ backgroundImage: `url(${backgroundImage})` }"></div>
       
       <!-- Contenu au-dessus de l'image -->
       <div class="relative z-[1] w-full max-w-[1440px] h-full flex flex-col box-border items-center justify-center gap-10 xl:flex-row xl:justify-between xl:items-end xl:gap-0">
       <!-- Colonnes images -->
       <div class="w-full max-w-[532px] h-auto min-h-[300px] flex flex-col gap-5 opacity-100 transition-[gap] duration-300 ease-in-out xl:flex-row xl:h-[481px] xl:gap-5">
-        <div class="relative flex-1 min-h-[200px] p-5 rounded-[20px] flex items-center justify-center bg-cover bg-center box-border overflow-hidden cursor-pointer transition-all duration-300 ease-in-out bg-[url('src/assets/images/193221f69218faf2aa0058a01dcd41e7c86a2997.jpg')] xl:flex-[0_0_161px] xl:h-[481px] xl:py-[22px] xl:px-[65px] xl:hover:flex-[0_0_374px] xl:hover:py-[111px] xl:hover:px-[75px] group">
+        <div class="relative flex-1 min-h-[200px] p-5 rounded-[20px] flex items-center justify-center bg-cover bg-center box-border overflow-hidden cursor-pointer transition-all duration-300 ease-in-out xl:flex-[0_0_161px] xl:h-[481px] xl:py-[22px] xl:px-[65px] xl:hover:flex-[0_0_374px] xl:hover:py-[111px] xl:hover:px-[75px] group" :style="{ backgroundImage: `url(${image1})` }">
           <!-- Overlay couleur légère -->
           <div class="absolute inset-0 bg-[#030c5b] opacity-[0.22] rounded-[20px] z-[1] transition-opacity duration-300 ease-in-out group-hover:opacity-[0.22] group-hover:bg-[#030c5b]"></div>
           
@@ -20,7 +20,7 @@
           <router-link to="/formation" class="absolute z-[2] bottom-5 left-1/2 -translate-x-1/2 py-3 px-[30px] rounded-[40px] bg-[#f0d630] text-[#1f1f1f] no-underline font-semibold opacity-0 pointer-events-none transition-opacity duration-300 ease-in-out -translate-y-[30px] group-hover:opacity-100 group-hover:pointer-events-auto xl:py-4 xl:px-10 xl:translate-x-[-60%] xl:translate-y-[-70px]">En savoir plus</router-link>
         </div>
 
-        <div class="relative flex-1 min-h-[200px] p-5 rounded-[20px] flex items-center justify-center bg-cover bg-center box-border overflow-hidden cursor-pointer transition-all duration-300 ease-in-out bg-[url('src/assets/images/58e3dd9c630c83cdc9055a32af36d68784d2b6cc.jpg')] xl:flex-[0_0_161px] xl:h-[481px] xl:py-[22px] xl:px-[65px] xl:hover:flex-[0_0_374px] xl:hover:py-[111px] xl:hover:px-[75px] group">
+        <div class="relative flex-1 min-h-[200px] p-5 rounded-[20px] flex items-center justify-center bg-cover bg-center box-border overflow-hidden cursor-pointer transition-all duration-300 ease-in-out xl:flex-[0_0_161px] xl:h-[481px] xl:py-[22px] xl:px-[65px] xl:hover:flex-[0_0_374px] xl:hover:py-[111px] xl:hover:px-[75px] group" :style="{ backgroundImage: `url(${image2})` }">
           <!-- Overlay couleur légère -->
           <div class="absolute inset-0 bg-[#030c5b] opacity-[0.22] rounded-[20px] z-[1] transition-opacity duration-300 ease-in-out group-hover:opacity-[0.22] group-hover:bg-[#030c5b]"></div>
           
@@ -50,7 +50,18 @@
 </template>
 
 <script>
+import backgroundImage from '@/assets/images/b28defaa0793ab61b1759b3dc576b333df5e305f.png'
+import image1 from '@/assets/images/193221f69218faf2aa0058a01dcd41e7c86a2997.jpg'
+import image2 from '@/assets/images/58e3dd9c630c83cdc9055a32af36d68784d2b6cc.jpg'
+
 export default {
   name: "Filiere",
+  data() {
+    return {
+      backgroundImage,
+      image1,
+      image2
+    }
+  }
 };
 </script>

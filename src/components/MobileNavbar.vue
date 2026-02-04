@@ -34,9 +34,9 @@
               </svg>
             </button>
             <div v-if="isMobileExpertiseOpen" class="ml-4 mt-2 space-y-2">
-              <router-link to="/Expertise-1" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">RNI & CEM / EMF & EM Compliance</router-link>
-              <router-link to="/Expertise-2" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">QoS mobile / Mobile QoS</router-link>
-              <router-link to="/Expertise-3" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">IoT appliqué / Applied IoT</router-link>
+              <router-link to="/rni-cem" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">RNI & CEM / EMF & EM Compliance</router-link>
+              <router-link to="/qos-mobile" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">QoS mobile / Mobile QoS</router-link>
+              <router-link to="/iot" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">IoT appliqué / Applied IoT</router-link>
             </div>
           </div>
 
@@ -49,13 +49,13 @@
               </svg>
             </button>
             <div v-if="isMobileFormationsOpen" class="ml-4 mt-2 space-y-2">
-              <router-link to="/Formations" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">Réseaux (Cisco NetAcad)</router-link>
+              <router-link to="/formation" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">Réseaux (Cisco NetAcad)</router-link>
               <router-link to="/fibre" class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded" @click="toggleMobileMenu">Fibre optique / Fiber optics</router-link>
             </div>
           </div>
 
-          <router-link to="/Ressources" class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded" @click="toggleMobileMenu">Ressources</router-link>
-          <router-link to="/References" class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded" @click="toggleMobileMenu">Références</router-link>
+          <router-link to="/ressource" class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded" @click="toggleMobileMenu">Ressources</router-link>
+          <router-link to="/reference" class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded" @click="toggleMobileMenu">Références</router-link>
           
           <!-- Bouton Demander un devis dans le menu -->
           <div class="pt-4 border-t border-gray-200">

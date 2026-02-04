@@ -9,7 +9,7 @@
       <!-- Bloc texte -->
       <div
         ref="textBlock"
-        class="text-block flex flex-col justify-between text-white rounded-[20px] p-4 lg:p-[33px] w-full lg:w-[529px] h-auto lg:h-[610px] bg-gradient-to-r from-[#0619C1] to-[#030C5B]"
+        class="text-block flex flex-col justify-between text-white rounded-[20px] p-4 lg:p-[33px] w-full lg:w-[529px] h-auto lg:h-[610px] bg-gradient-to-r from-[#0C59C1] to-[#0619C1]"
       >
         <div>
           <h2

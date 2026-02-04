@@ -116,8 +116,8 @@ export default {
     return {
       activeTab: "problemes",
       isVisible: false,
-      bgImg,      // <-- IMPORTANT
-      arrowImg,   // <-- IMPORTANT
+      bgImg,     
+      arrowImg, 
       contents: {
         problemes: [
           "Interférences radio",
