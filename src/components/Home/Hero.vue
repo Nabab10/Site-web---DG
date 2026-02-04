@@ -19,10 +19,10 @@
             <span class="font-bold">DELCOM Group</span> est une entreprise spécialisée dans les mesures et audits des rayonnements électromagnétiques non ionisants, réseaux informatiques et de télécommunications, le déploiement de la fibre optique, ainsi que la formation pratique aux métiers du numérique.
           </p>
           <div v-if="showButton" class="hero-button pt-2 md:pt-0">
-            <button class="savoir-btn flex items-center justify-center gap-[10px] w-[140px] sm:w-[160px] lg:w-auto h-[40px] sm:h-[45px]">
+            <router-link to="/a-propos" class="savoir-btn flex items-center justify-center gap-[10px] w-[140px] sm:w-[160px] lg:w-auto h-[40px] sm:h-[45px]">
               <span class="savoir-text text-[13px] sm:text-[14px] lg:text-base">En savoir plus</span>
               <img src="@/assets/images/maki_arrow.png" alt="Arrow" class="savoir-icon w-[11px] h-[11px] sm:w-[12px] sm:h-[12px] lg:w-auto lg:h-auto" />
-            </button>
+            </router-link>
           </div>
         </div>
       </div>

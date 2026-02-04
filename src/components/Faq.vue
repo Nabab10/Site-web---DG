@@ -1,5 +1,5 @@
 <template>
-  <section ref="sectionRef" class="max-w-[95%] sm:max-w-[90%] md:max-w-[98%] lg:max-w-5xl mx-auto px-4 sm:px-5 md:px-6 lg:px-5 py-5 md:py-20  lg:py-20 ">
+  <section id="faq" ref="sectionRef" class="max-w-[95%] sm:max-w-[90%] md:max-w-[98%] lg:max-w-5xl mx-auto px-4 sm:px-5 md:px-6 lg:px-5 py-5 md:py-20  lg:py-20 ">
     <!-- Title -->
     <div
       :class="[

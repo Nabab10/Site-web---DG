@@ -24,10 +24,16 @@
             références documentées)
           </p>
 
-          <p class="font-['Inter'] font-normal text-[18px] lg:text-[20px] leading-[160%] m-0 text-center lg:text-left">
-            Des missions réalisées, des résultats mesurables (36<br />
-            références documentées)
-          </p>
+          <!-- Bouton Voir plus -->
+          <div class="mt-4 lg:mt-6 flex justify-center lg:justify-start">
+            <router-link 
+              to="/references"
+              class="savoir-btn flex items-center justify-center gap-[10px] w-[140px] sm:w-[160px] lg:w-auto h-[40px] sm:h-[45px]"
+            >
+              <span class="savoir-text text-[13px] sm:text-[14px] lg:text-base">Voir plus</span>
+              <img src="@/assets/images/maki_arrow.png" alt="Arrow" class="savoir-icon w-[11px] h-[11px] sm:w-[12px] sm:h-[12px] lg:w-auto lg:h-auto" />
+            </router-link>
+          </div>
         </div>
       </div>
 
@@ -62,5 +68,48 @@ export default {
 <style scoped>
 .ref-card:hover .ref-icon {
   content: url("/src/assets/images/no-missile_17491387 1 (1).png");
+}
+
+.savoir-btn {
+  width: 160px;
+  height: 45px;
+  padding: 8px 15px;
+  border-radius: 50px;
+  background-color: #F2DA46;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+.savoir-text {
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  color: #030C5B;
+  transition: color 0.3s ease;
+}
+
+.savoir-icon {
+  width: 12px;
+  height: 12px;
+  opacity: 0;
+  transform: translateX(-5px);
+  transition: all 0.3s ease;
+}
+
+.savoir-btn:hover {
+  width: 180px;
+  background-color: #F2DA46;
+}
+
+.savoir-btn:hover .savoir-text {
+  color: #030C5B;
+}
+
+.savoir-btn:hover .savoir-icon {
+  opacity: 1;
+  transform: translateX(0);
 }
 </style>
