@@ -110,16 +110,10 @@
 
       <!-- Ligne de séparation -->
       <hr class="border-t border-white/20 my-6" />
-
       <!-- Section copyright -->
       <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-white/70">
         <div class="text-center md:text-left">
           <p>Copyright © 2024 DELCOM. Tous droits réservés.</p>
-        </div>
-        <div class="flex flex-wrap items-center gap-2 text-center md:text-right">
-          <router-link to="/mention_legale" class="hover:text-white transition-colors duration-300">
-            Mentions légales
-          </router-link>
         </div>
       </div>
     </div>
@@ -165,11 +159,7 @@ const handleSubmit = async () => {
   submitMessage.value = null
 
   try {
-    // Ici vous pouvez ajouter votre logique d'envoi (API, email, etc.)
-    // Pour l'instant, on simule un envoi
     await new Promise(resolve => setTimeout(resolve, 1500))
-
-    // Réinitialiser le formulaire
     formData.value = {
       nomPrenom: '',
       email: '',

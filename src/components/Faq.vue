@@ -1,92 +1,120 @@
 <template>
-  <section id="faq" ref="sectionRef" class="max-w-[95%] sm:max-w-[90%] md:max-w-[98%] lg:max-w-5xl mx-auto px-4 sm:px-5 md:px-6 lg:px-5 py-5 md:py-20  lg:py-20 ">
+  <section id="faq" ref="sectionRef" class="max-w-[95%] sm:max-w-[90%] md:max-w-[98%] lg:max-w-5xl mx-auto px-4 sm:px-5 md:px-6 lg:px-5 py-8 md:py-16 lg:py-20">
     <!-- Title -->
     <div
       :class="[
-        'text-center mb-8 sm:mb-10 md:mb-12 lg:mb-14 group transition-all duration-700 ease-out ',
+        'text-center mb-10 sm:mb-12 md:mb-14 lg:mb-16 group transition-all duration-700 ease-out',
         isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 -translate-y-10'
       ]"
     >
       <h2
-        class="font-montserrat font-bold text-[24px] sm:text-[28px] md:text-[30px] lg:text-[32px] leading-[100%] tracking-[0%] text-center
-               bg-gradient-to-r from-[#0C59C1] to-[#1C448A]
-               bg-clip-text text-transparent"
+        class="font-montserrat font-bold text-[28px] sm:text-[32px] md:text-[36px] lg:text-[40px] leading-[120%] tracking-tight text-center
+               bg-gradient-to-r from-[#0C59C1] via-[#1C448A] to-[#0C59C1]
+               bg-clip-text text-transparent bg-[length:200%_auto] animate-gradient"
       >
-        FAQ
+        Questions Fréquentes
       </h2>
 
       <div
-        class="w-[100px] sm:w-[120px] md:w-[140px] lg:w-[150px] h-[4px] sm:h-[5px] md:h-[5px] lg:h-[6px] bg-[#FFB700] rounded-[12px] mx-auto mt-2 sm:mt-2.5 md:mt-3 lg:mt-3
-               transition-all duration-300 ease-out
+        class="w-[100px] sm:w-[120px] md:w-[140px] lg:w-[150px] h-[5px] sm:h-[6px] md:h-[7px] lg:h-[8px] bg-gradient-to-r from-[#F2DA46] via-[#FFD700] to-[#F2DA46] rounded-full mx-auto mt-3 sm:mt-4 md:mt-4 lg:mt-5
+               transition-all duration-500 ease-out shadow-lg shadow-[#F2DA46]/50
                group-hover:w-[180px] sm:group-hover:w-[220px] md:group-hover:w-[260px] lg:group-hover:w-[300px]"
       ></div>
     </div>
 
     <!-- FAQ items -->
-    <div
-      v-for="(item, index) in faqs"
-      :key="index"
-      @click="toggle(index)"
-      :style="{ transitionDelay: `${index * 150}ms` }"
-      :class="[
-        'mx-auto cursor-pointer transition-all duration-500 ease-out flex flex-col justify-center  rounded-[10px]',
-        'backdrop-blur-[25px] shadow-[0px_5px_10px_2px_#8C888840] shadow-[inset_4px_4px_4px_0px_#FEFEFE40] mb-4 sm:mb-5 md:mb-6 lg:mb-6',
-        isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10',
-        activeIndex === index
-          ? 'w-[95%] sm:w-[90%] md:w-[92%] lg:w-[980px] h-auto sm:h-[220px] md:h-[250px] lg:h-[290px] px-4 sm:px-5 md:px-6 lg:px-[40px] py-4 sm:py-5 md:py-6 lg:py-[35px] gap-3 sm:gap-4 md:gap-5 lg:gap-[20px] bg-gradient-to-r from-[#0619C1] to-[#030C5B]'
-          : 'w-[95%] sm:w-[90%] md:w-[92%] lg:w-[980px] h-[60px] sm:h-[65px] md:h-[68px] lg:h-[70px] px-4 sm:px-5 md:px-6 lg:px-[40px] py-3 sm:py-3.5 md:py-4 lg:py-[15px] gap-4 sm:gap-5 md:gap-6 lg:gap-[60px] bg-gradient-to-l from-[#0619C1] to-[#030C5B]'
-      ]"
-    >
-      <!-- Question + icon -->
-      <div class="flex items-center justify-between">
-        <span
-          class="w-[85%] sm:w-[88%] md:w-[90%] lg:w-[800px] text-[18px] sm:text-[20px] md:text-[24px] lg:text-[28px] leading-[100%] tracking-[0%]
-                 font-bevietnam font-medium text-white"
-        >
-          {{ item.question }}
-        </span>
-
-        <img
-          :src="activeIndex === index ? minusIcon : plusIcon"
-          alt="toggle faq"
-          class="w-[18px] sm:w-[20px] md:w-[22px] lg:w-[23px] h-[18px] sm:h-[20px] md:h-[22px] lg:h-[23px] transition-transform duration-300"
-          :class="activeIndex === index ? 'rotate-180' : 'rotate-0'"
-        />
-      </div>
-
-      <!-- Answer -->
-      <transition
-        enter-active-class="transition-all duration-300 ease-out"
-        leave-active-class="transition-all duration-300 ease-in"
-        enter-from-class="opacity-0 max-h-0"
-        enter-to-class="opacity-100 max-h-40"
-        leave-from-class="opacity-100 max-h-40"
-        leave-to-class="opacity-0 max-h-0"
+    <div class="space-y-4 sm:space-y-5 md:space-y-6">
+      <div
+        v-for="(item, index) in faqs"
+        :key="index"
+        @click="toggle(index)"
+        :style="{ transitionDelay: isVisible ? `${index * 100}ms` : '0ms' }"
+        :class="[
+          'mx-auto cursor-pointer transition-all duration-300 ease-out flex flex-col rounded-xl overflow-hidden relative',
+          'bg-white shadow-md hover:shadow-xl border-2',
+          'mb-0',
+          isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10',
+          activeIndex === index
+            ? 'border-[#F2DA46] ring-2 ring-[#F2DA46] ring-opacity-40 shadow-lg shadow-[#F2DA46]/20'
+            : 'border-gray-200 hover:border-[#F2DA46]/50'
+        ]"
       >
-        <p
-          v-if="activeIndex === index"
-          class="mt-2 w-[90%] sm:w-[92%] md:w-[94%] lg:w-[910px] text-[16px] sm:text-[18px] md:text-[20px] lg:text-[22px] leading-[100%] tracking-[0%]
-                 font-bevietnam font-medium text-white"
+        <!-- Question Header -->
+        <div
+          :class="[
+            'flex items-center justify-between px-5 sm:px-6 md:px-8 py-4 sm:py-5 md:py-6 relative',
+            'bg-gray-400 transition-all duration-300',
+            activeIndex === index ? 'bg-gray-500' : ''
+          ]"
         >
-          {{ item.answer }}
-        </p>
-      </transition>
+          <!-- Barre jaune accent -->
+          <div
+            v-if="activeIndex === index"
+            class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#F2DA46] via-[#FFD700] to-[#F2DA46]"
+          ></div>
+          <span
+            class="flex-1 pr-4 text-[16px] sm:text-[18px] md:text-[20px] lg:text-[22px] leading-[140%] tracking-tight
+                   font-bevietnam font-semibold text-white"
+          >
+            {{ item.question }}
+          </span>
+
+          <div
+            :class="[
+              'flex-shrink-0 w-8 h-8 sm:w-9 sm:h-9 md:w-10 md:h-10 rounded-full flex items-center justify-center transition-all duration-300',
+              activeIndex === index 
+                ? 'bg-[#F2DA46] hover:bg-[#FFD700] shadow-lg shadow-[#F2DA46]/40 rotate-180' 
+                : 'bg-white/20 hover:bg-white/30 rotate-0'
+            ]"
+          >
+            <svg
+              class="w-5 h-5 sm:w-6 sm:h-6 transition-transform duration-300"
+              :class="activeIndex === index ? 'text-[#030C5B] rotate-180' : 'text-white rotate-0'"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Answer -->
+        <transition
+          name="expand"
+          @enter="enter"
+          @after-enter="afterEnter"
+          @leave="leave"
+          @after-leave="afterLeave"
+        >
+          <div
+            v-if="activeIndex === index"
+            class="overflow-hidden"
+          >
+            <div class="px-5 sm:px-6 md:px-8 py-4 sm:py-5 md:py-6 bg-gradient-to-br from-gray-50 to-[#F2DA46]/5 relative">
+              <!-- Ligne jaune décorative à gauche -->
+              <div class="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-[#F2DA46] to-[#FFD700]"></div>
+              <p
+                class="text-[14px] sm:text-[15px] md:text-[16px] lg:text-[17px] leading-[160%] tracking-wide
+                       font-bevietnam font-normal text-gray-700 pl-2"
+              >
+                {{ item.answer }}
+              </p>
+            </div>
+          </div>
+        </transition>
+      </div>
     </div>
   </section>
 </template>
 
 <script>
-import plusIcon from '/src/assets/images/ic_round-add.png'
-import minusIcon from '/src/assets/images/line-md_minus.png'
-
 export default {
   name: 'Faq',
   data() {
     return {
       activeIndex: null,
       isVisible: false,
-      plusIcon,
-      minusIcon,
       faqs: [
         {
           question: "Quels services propose DELCOM Group ?",
@@ -117,6 +145,10 @@ export default {
     }
   },
   mounted() {
+    // Afficher immédiatement le contenu
+    this.isVisible = true
+    
+    // Optionnel : animation au scroll
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
@@ -124,15 +156,65 @@ export default {
           observer.unobserve(this.$refs.sectionRef)
         }
       },
-      { threshold: 0.25 }
+      { threshold: 0.1 }
     )
 
-    observer.observe(this.$refs.sectionRef)
+    if (this.$refs.sectionRef) {
+      observer.observe(this.$refs.sectionRef)
+    }
   },
   methods: {
     toggle(index) {
       this.activeIndex = this.activeIndex === index ? null : index
+    },
+    // Animations pour l'expansion/réduction
+    enter(el) {
+      el.style.height = '0'
+      el.style.opacity = '0'
+    },
+    afterEnter(el) {
+      el.style.height = el.scrollHeight + 'px'
+      el.style.opacity = '1'
+    },
+    leave(el) {
+      el.style.height = el.scrollHeight + 'px'
+      el.style.opacity = '1'
+      // Force reflow
+      el.offsetHeight
+      el.style.height = '0'
+      el.style.opacity = '0'
+    },
+    afterLeave(el) {
+      el.style.height = ''
+      el.style.opacity = ''
     }
   }
 }
 </script>
+
+<style scoped>
+.expand-enter-active,
+.expand-leave-active {
+  transition: height 0.3s ease, opacity 0.3s ease;
+  overflow: hidden;
+}
+
+.expand-enter-from,
+.expand-leave-to {
+  height: 0;
+  opacity: 0;
+}
+
+@keyframes gradient {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-gradient {
+  animation: gradient 3s ease infinite;
+}
+</style>
