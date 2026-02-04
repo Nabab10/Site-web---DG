@@ -4,7 +4,7 @@
     class="about-section flex flex-col lg:flex-row items-start lg:items-stretch justify-between gap-8 lg:gap-[50px] px-4 sm:px-6 lg:px-8 sm:py-12"
   >
     <!-- Texte -->
-    <div class="text-content w-full lg:w-[467px] lg:mt-[120px] order-1">
+    <div class="text-content mt-5 w-full lg:w-[467px] lg:mt-[120px] order-1">
       <h2
         class="font-['Albert_Sans'] font-bold text-[28px] sm:text-[32px] lg:text-[40px] leading-[110%] tracking-[0.5px] text-[#0a1b6c] mb-6 lg:mb-[30px]"
       >
