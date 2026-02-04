@@ -26,12 +26,16 @@ import mapcom from '@/assets/images/partenaires/mapcom.png'
 import isocel from '@/assets/images/partenaires/isocel.png'
 import urphoran from '@/assets/images/partenaires/urphoran.png'
 import euphorbia from '@/assets/images/partenaires/euphorbia.png'
+import uac from '@/assets/images/partenaires/uac.png'
+// import mdn from '@/assets/images/partenaires/mdn.png'
 
 const logos = [
   { src: mapcom, alt: 'Mapcom' },
   { src: isocel, alt: 'Isocel' },
   { src: urphoran, alt: 'Urphoran' },
-  { src: euphorbia, alt: 'Euphorbia' }
+  { src: euphorbia, alt: 'Euphorbia' },
+  { src: uac, alt: 'UAC' },
+  // { src: mdn, alt: 'MDN' }
 ]
 </script>
 

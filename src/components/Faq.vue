@@ -89,29 +89,29 @@ export default {
       minusIcon,
       faqs: [
         {
-          question: "Qu'est-ce que la formation en CCNA ?",
+          question: "Quels services propose DELCOM Group ?",
           answer:
-            "La formation CCNA (Cisco Certified Network Associate) est une certification reconnue internationalement..."
+            "DELCOM Group propose plusieurs services spécialisés : mesures et audits des rayonnements électromagnétiques (RNI/CEM), réseaux informatiques et télécommunications, déploiement de la fibre optique, et formation pratique aux métiers du numérique. Nous sommes agréés ARCEP et MTFP, garantissant la qualité et la conformité de nos prestations."
         },
         {
-          question: "Qu'est-ce que la formation en CyberOps ?",
+          question: "Qu'est-ce qu'un audit RNI/CEM ?",
           answer:
-            "La formation CyberOps (Cisco Certified CyberOps Associate)..."
+            "Un audit RNI/CEM (Rayonnements Non Ionisants / Compatibilité Électromagnétique) consiste à mesurer et analyser les niveaux d'exposition aux champs électromagnétiques dans un environnement donné. Cet audit permet d'évaluer la conformité réglementaire et d'identifier les éventuels risques pour la santé et l'environnement."
         },
         {
-          question: "Quel est le niveau requis pour suivre cette formation ?",
+          question: "Pourquoi choisir DELCOM Group pour le déploiement de la fibre optique ?",
           answer:
-            "Les formations CCNA et CyberOps sont accessibles à tous les niveaux..."
+            "DELCOM Group dispose de l'agrément ARCEP, ce qui garantit notre expertise et notre conformité aux normes en vigueur. Notre équipe expérimentée assure un déploiement de qualité, respectant les délais et les contraintes techniques. Nous intervenons sur tout type de projets, du raccordement individuel aux infrastructures collectives."
         },
         {
-          question: "Combien de temps dure la formation ?",
+          question: "Quelles formations proposez-vous ?",
           answer:
-            "Pour la formation CCNA, la formation complète dure 210h..."
+            "Nous proposons des formations pratiques aux métiers du numérique, couvrant notamment les réseaux informatiques, les télécommunications, et les technologies de l'information. Nos formations sont conçues pour répondre aux besoins du marché et permettent d'acquérir des compétences directement applicables en entreprise."
         },
         {
-          question: "La certification est-elle incluse dans la formation ?",
+          question: "Comment obtenir un devis pour vos services ?",
           answer:
-            "Non, la certification professionnelle n'est pas incluse..."
+            "Pour obtenir un devis personnalisé, vous pouvez remplir le formulaire de demande de devis disponible sur notre site web ou nous contacter directement via nos coordonnées. Notre équipe analysera vos besoins et vous proposera une solution adaptée avec un devis détaillé dans les plus brefs délais."
         }
       ]
     }

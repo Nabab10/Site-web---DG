@@ -127,7 +127,7 @@
             <!-- Bouton Voir plus -->
             <div class="mt-auto pt-4 border-t border-gray-100">
               <a 
-                href="https://delcomgroup-tech.org/post/infrastructure-it-fondations-de-la-transformation-digitale"
+                href="https://delcomgroup-tech.org"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="flex items-center gap-2 text-[#F2DA46] font-['Poppins'] font-medium text-base hover:text-[#e6c93d] transition-colors duration-200 group"
