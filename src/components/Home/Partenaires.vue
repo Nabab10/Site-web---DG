@@ -23,11 +23,15 @@
 
 <script setup>
 import mapcom from '@/assets/images/partenaires/mapcom.png'
+import mtfp from '@/assets/images/partenaires/MTFP.png'
 import isocel from '@/assets/images/partenaires/isocel.png'
 import urphoran from '@/assets/images/partenaires/urphoran.png'
 import euphorbia from '@/assets/images/partenaires/euphorbia.png'
 import uac from '@/assets/images/partenaires/uac.png'
-// import mdn from '@/assets/images/partenaires/mdn.png'
+import esa from '@/assets/images/partenaires/ESA.png'
+import arcep from '@/assets/images/partenaires/ARCEP-LOGOTYPE-INSTITUTIONEL-scaled-675x339.jpg'
+import moov from '@/assets/images/partenaires/moov.png'
+import mdn from '@/assets/images/partenaires/mdn.jpg'
 
 const logos = [
   { src: mapcom, alt: 'Mapcom' },
@@ -35,7 +39,11 @@ const logos = [
   { src: urphoran, alt: 'Urphoran' },
   { src: euphorbia, alt: 'Euphorbia' },
   { src: uac, alt: 'UAC' },
-  // { src: mdn, alt: 'MDN' }
+  { src: mtfp, alt: 'MTFP' },
+  { src: esa, alt: 'ESA' },
+  { src: arcep, alt: 'ARCEP' },
+  { src: moov, alt: 'MOOV' },
+  { src: mdn, alt: 'MDN' }
 ]
 </script>
 
