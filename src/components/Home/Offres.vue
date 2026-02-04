@@ -1,148 +1,197 @@
 <template>
-  <section class="">
+  <section class="py-8 lg:py-16 px-4 lg:px-8">
     <h1 
       data-aos="fade-up" 
       data-aos-delay="100"
-      class="text-[32px] lg:text-[48px] font-be-vietnam font-bold text-[#030C5B] mb-8 lg:mb-12 text-start lg:text-left px-4">
+      class="text-[32px] lg:text-[48px] font-be-vietnam font-bold text-[#030C5B] mb-8 lg:mb-12 text-start lg:text-left">
       Nos services
     </h1>
-    <div class="w-full flex flex-col lg:flex-row border 0">
-
-      <!-- OFFRE 01 -->
+    
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8 max-w-7xl mx-auto">
       
-      <div
+      <!-- OFFRE 01 -->
+      <router-link 
+        to="/rni-cem"
         data-aos="fade-up"
         data-aos-delay="200"
-        class="relative group overflow-hidden border-b lg:border-r border-[#D6D9F0] w-full lg:w-[488px] h-auto lg:h-[656px] pt-[30px]">
-        <router-link to="/rni-cem">
-        <!-- Image de fond -->
-        <img :src="offres3" alt=""
-          class="absolute inset-0 w-full h-full object-cover opacity-100 group-hover:opacity-0 transition-opacity duration-800 ease-in-out" />
-
-        <!-- Overlay sombre par défaut -->
-        <div class="absolute inset-0 bg-black/40 group-hover:opacity-0 transition-opacity duration-800 ease-in-out z-[1]">
+        class="group relative overflow-hidden  bg-white  transition-all duration-500 ease-out transform hover:-translate-y-2"
+      >
+        <!-- Image de fond avec effet zoom -->
+        <div class="relative h-[280px] lg:h-[320px] overflow-hidden">
+          <img 
+            :src="offres3" 
+            alt="RNI & CEM"
+            class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
+          />
+          <!-- Overlay gradient au hover -->
+          <div class="absolute inset-0 bg-gradient-to-t from-[#030C5B]/90 via-[#030C5B]/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          
+          <!-- Badge numéro -->
+          <div class="absolute top-4 left-4 w-12 h-12 bg-[#F2DA46] rounded-full flex items-center justify-center shadow-lg transform group-hover:scale-110 transition-transform duration-300">
+            <span class="text-[#030C5B] font-bebas font-bold text-xl">01</span>
+          </div>
         </div>
 
-        <!-- Overlay de survol blanc -->
-        <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-800 ease-in-out bg-white z-[2]">
-        </div>
+        <!-- Contenu de la carte -->
+        <div class="p-6 lg:p-8">
+          <!-- Badge catégorie -->
+          <div class="mb-3">
+            <span class="inline-block px-3 py-1 bg-[#F2DA46]/20 text-[#030C5B] text-xs font-semibold rounded-full">
+              EXPERTISE
+            </span>
+          </div>
 
-        <!-- Conteneur avec hover effect -->
-        <div class="relative z-[3] w-[348px] h-[280px] group">
-          <!-- Numéro décoratif -->
-          <span
-            class="absolute top-0 left-0 w-[348px] h-[208px] flex justify-center font-bebas font-normal text-[200px] leading-[100%] tracking-[0%] text-[#030C5B4A] opacity-60 pointer-events-none select-none bg-transparent group-hover:text-[#030C5B] group-hover:opacity-100 transition-all duration-500 ease-in-out">
-            01
-          </span>
-
-          <!-- Texte secondaire -->
-          <p
-            class="absolute bottom-[110px] left-[70px] text-[24px] font-be-vietnam font-normal leading-[100%] tracking-[0%] opacity-100 text-white group-hover:text-[#030C5B] transition-colors duration-500 ease-in-out">
-            OFFRE DELCOM GROUP
-          </p>
-
-          <!-- Titre principal -->
-          <h3
-            class="absolute bottom-[-80px] left-[70px] text-[40px] font-be-vietnam font-bold leading-[100%] tracking-[0%] opacity-100 text-white group-hover:text-[#030C5B] transition-colors duration-500 ease-in-out">
+          <!-- Titre -->
+          <h3 class="text-[24px] lg:text-[28px] font-be-vietnam font-bold text-[#030C5B] mb-4 leading-tight group-hover:text-[#0619C1] transition-colors duration-300">
             RNI & CEM / EMF<br />& EM Compliance
           </h3>
+
+          <!-- Description -->
+          <p class="text-gray-600 text-sm lg:text-base leading-relaxed mb-6 line-clamp-3">
+            Mesures et audits des rayonnements électromagnétiques pour protéger les personnes et sécuriser vos installations.
+          </p>
+
+          <!-- Bouton avec flèche -->
+          <div class="flex items-center text-[#030C5B] font-semibold group-hover:text-[#0619C1] transition-colors duration-300">
+            <span class="text-sm lg:text-base">En savoir plus</span>
+            <svg 
+              class="w-5 h-5 ml-2 transform group-hover:translate-x-2 transition-transform duration-300" 
+              fill="none" 
+              stroke="currentColor" 
+              viewBox="0 0 24 24"
+            >
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </div>
         </div>
-        </router-link>
 
-      </div>
-      
-
-
-
+        <!-- Ligne décorative en bas -->
+        <div class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-[#F2DA46] to-[#FFD700] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+      </router-link>
 
       <!-- OFFRE 02 -->
-
-      <div
+      <router-link 
+        to="/qos-mobile"
         data-aos="fade-up"
         data-aos-delay="300"
-        class="relative group overflow-hidden border-b lg:border-r border-[#D6D9F0] w-full lg:w-[488px] h-auto lg:h-[656px] pt-[30px]">
-        <router-link to="/qos-mobile">
-        <!-- Image de fond -->
-        <img :src="offres1" alt=""
-          class="absolute inset-0 w-full h-full object-cover opacity-100 group-hover:opacity-0 transition-opacity duration-800 ease-in-out" />
-
-        <!-- Overlay sombre par défaut -->
-        <div class="absolute inset-0 bg-black/40 group-hover:opacity-0 transition-opacity duration-800 ease-in-out z-[1]">
+        class="group relative overflow-hidden  bg-white  transition-all duration-500 ease-out transform hover:-translate-y-2"
+      >
+        <!-- Image de fond avec effet zoom -->
+        <div class="relative h-[280px] lg:h-[320px] overflow-hidden">
+          <img 
+            :src="offres1" 
+            alt="QoS Mobile"
+            class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
+          />
+          <!-- Overlay gradient au hover -->
+          <div class="absolute inset-0 bg-gradient-to-t from-[#030C5B]/90 via-[#030C5B]/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          
+          <!-- Badge numéro -->
+          <div class="absolute top-4 left-4 w-12 h-12 bg-[#F2DA46] rounded-full flex items-center justify-center shadow-lg transform group-hover:scale-110 transition-transform duration-300">
+            <span class="text-[#030C5B] font-bebas font-bold text-xl">02</span>
+          </div>
         </div>
 
-        <!-- Overlay de survol blanc -->
-        <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-800 ease-in-out bg-white z-[2]">
-        </div>
+        <!-- Contenu de la carte -->
+        <div class="p-6 lg:p-8">
+          <!-- Badge catégorie -->
+          <div class="mb-3">
+            <span class="inline-block px-3 py-1 bg-[#F2DA46]/20 text-[#030C5B] text-xs font-semibold rounded-full">
+              EXPERTISE
+            </span>
+          </div>
 
-        <!-- Contenu -->
-        <div class="relative z-[3] w-[348px] h-[280px]">
-          <!-- Numéro décoratif -->
-          <span
-            class="absolute top-0 left-0 w-[348px] h-[208px] flex justify-center font-bebas font-normal text-[200px] leading-[100%] tracking-[0%] text-[#030C5B4A] opacity-60 pointer-events-none select-none bg-transparent group-hover:text-[#030C5B] group-hover:opacity-100 transition-all duration-500 ease-in-out">
-            02
-          </span>
-
-          <!-- Texte secondaire -->
-          <p
-            class="absolute bottom-[110px] left-[70px] text-[24px] font-be-vietnam font-normal leading-[100%] tracking-[0%] opacity-100 text-white group-hover:text-[#030C5B] transition-colors duration-500 ease-in-out">
-            OFFRE DELCOM GROUP
-          </p>
-
-          <!-- Titre principal -->
-          <h3
-            class="absolute bottom-[-0px] left-[70px] text-[40px] font-be-vietnam font-bold leading-[100%] tracking-[0%] opacity-100 text-white group-hover:text-[#030C5B] transition-colors duration-500 ease-in-out">
+          <!-- Titre -->
+          <h3 class="text-[24px] lg:text-[28px] font-be-vietnam font-bold text-[#030C5B] mb-4 leading-tight group-hover:text-[#0619C1] transition-colors duration-300">
             QoS mobile /<br />Mobile QoS
           </h3>
-        </div>
-        </router-link>
-      </div>
 
-      <!-- OFFRE 03 -->
-      <div
-        data-aos="fade-up"
-        data-aos-delay="400"
-        class="relative group overflow-hidden border-b lg:border-r border-[#D6D9F0] w-full lg:w-[488px] h-auto lg:h-[656px] pt-[30px]">
-        <router-link to="/iot">
-        <!-- Image de fond -->
-        <img :src="offres2" alt=""
-          class="absolute inset-0 w-full h-full object-cover opacity-100 group-hover:opacity-0 transition-opacity duration-800 ease-in-out" />
-
-        <!-- Overlay sombre par défaut -->
-        <div class="absolute inset-0 bg-black/40 group-hover:opacity-0 transition-opacity duration-800 ease-in-out z-[1]">
-        </div>
-
-        <!-- Overlay de survol blanc -->
-        <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-800 ease-in-out bg-white z-[2]">
-        </div>
-
-        <!-- Contenu -->
-        <div class="relative z-[3] w-[348px] h-[280px]">
-          <!-- Numéro décoratif -->
-          <span
-            class="absolute top-0 left-0 w-[348px] h-[208px] flex justify-center font-bebas font-normal text-[200px] leading-[100%] tracking-[0%] text-[#030C5B4A] opacity-60 pointer-events-none select-none bg-transparent group-hover:text-[#030C5B] group-hover:opacity-100 transition-all duration-500 ease-in-out">
-            03
-          </span>
-
-          <!-- Texte secondaire -->
-          <p
-            class="absolute bottom-[110px] left-[70px] text-[24px] font-be-vietnam font-normal leading-[100%] tracking-[0%] opacity-100 text-white group-hover:text-[#030C5B] transition-colors duration-500 ease-in-out">
-            OFFRE DELCOM GROUP
+          <!-- Description -->
+          <p class="text-gray-600 text-sm lg:text-base leading-relaxed mb-6 line-clamp-3">
+            Qualité de service des réseaux mobiles (2G/3G/4G/5G) avec drive tests, audits QoS/QoE et optimisation.
           </p>
 
-          <!-- Titre principal -->
-          <h3
-            class="absolute bottom-[-0px] left-[70px] text-[40px] font-be-vietnam font-bold leading-[100%] tracking-[0%] opacity-100 text-white group-hover:text-[#030C5B] transition-colors duration-500 ease-in-out">
+          <!-- Bouton avec flèche -->
+          <div class="flex items-center text-[#030C5B] font-semibold group-hover:text-[#0619C1] transition-colors duration-300">
+            <span class="text-sm lg:text-base">En savoir plus</span>
+            <svg 
+              class="w-5 h-5 ml-2 transform group-hover:translate-x-2 transition-transform duration-300" 
+              fill="none" 
+              stroke="currentColor" 
+              viewBox="0 0 24 24"
+            >
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Ligne décorative en bas -->
+        <div class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-[#F2DA46] to-[#FFD700] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+      </router-link>
+
+      <!-- OFFRE 03 -->
+      <router-link 
+        to="/iot"
+        data-aos="fade-up"
+        data-aos-delay="400"
+        class="group relative overflow-hidden  bg-white  transition-all duration-500 ease-out transform hover:-translate-y-2"
+      >
+        <!-- Image de fond avec effet zoom -->
+        <div class="relative h-[280px] lg:h-[320px] overflow-hidden">
+          <img 
+            :src="offres2" 
+            alt="IoT Appliqué"
+            class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
+          />
+          <!-- Overlay gradient au hover -->
+          <div class="absolute inset-0 bg-gradient-to-t from-[#030C5B]/90 via-[#030C5B]/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          
+          <!-- Badge numéro -->
+          <div class="absolute top-4 left-4 w-12 h-12 bg-[#F2DA46] rounded-full flex items-center justify-center shadow-lg transform group-hover:scale-110 transition-transform duration-300">
+            <span class="text-[#030C5B] font-bebas font-bold text-xl">03</span>
+          </div>
+        </div>
+
+        <!-- Contenu de la carte -->
+        <div class="p-6 lg:p-8">
+          <!-- Badge catégorie -->
+          <div class="mb-3">
+            <span class="inline-block px-3 py-1 bg-[#F2DA46]/20 text-[#030C5B] text-xs font-semibold rounded-full">
+              EXPERTISE
+            </span>
+          </div>
+
+          <!-- Titre -->
+          <h3 class="text-[24px] lg:text-[28px] font-be-vietnam font-bold text-[#030C5B] mb-4 leading-tight group-hover:text-[#0619C1] transition-colors duration-300">
             IoT appliqué /<br />Applied IoT
           </h3>
-        </div>
-        </router-link>
-      </div>
 
+          <!-- Description -->
+          <p class="text-gray-600 text-sm lg:text-base leading-relaxed mb-6 line-clamp-3">
+            Solutions IoT appliquées : conception, installation et maintenance de solutions IoT avec capteurs, connectivité et plateforme.
+          </p>
+
+          <!-- Bouton avec flèche -->
+          <div class="flex items-center text-[#030C5B] font-semibold group-hover:text-[#0619C1] transition-colors duration-300">
+            <span class="text-sm lg:text-base">En savoir plus</span>
+            <svg 
+              class="w-5 h-5 ml-2 transform group-hover:translate-x-2 transition-transform duration-300" 
+              fill="none" 
+              stroke="currentColor" 
+              viewBox="0 0 24 24"
+            >
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Ligne décorative en bas -->
+        <div class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-[#F2DA46] to-[#FFD700] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+      </router-link>
 
     </div>
   </section>
 </template>
-
 
 <script setup>
 import { onMounted } from 'vue'
@@ -157,5 +206,12 @@ onMounted(() => {
 </script>
 
 <style scoped>
-/* Ajustements supplémentaires si nécessaire */
+/* Animation pour line-clamp */
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
 </style>
