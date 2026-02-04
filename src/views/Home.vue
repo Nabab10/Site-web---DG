@@ -29,7 +29,6 @@ import Stats from '@/components/Home/Stats.vue';
 import Filiere from '@/components/Home/Filiere.vue';
 import Meta from '@/components/Meta.vue'
 import Reference from '@/components/Home/Reference.vue'
-import Realisation from '@/components/Home/Realisation.vue'
 import Ressource from '@/components/Home/Ressource.vue'
 import Partenaires from '@/components/Home/Partenaires.vue'
 import Container from '@/components/Container.vue'

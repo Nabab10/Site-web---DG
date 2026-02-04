@@ -1,21 +1,18 @@
 <template>
   <section
     ref="sectionRef"
-    class="w-full px-4 sm:px-6 py-6 sm:py-8 bg-white/60"
+    class="w-full px-4 sm:px-6 py-6 sm:py-8 "
   >
-    <!-- Search -->
+    <!-- Search and Filter -->
     <div
-      :class="[
-        'max-w-[1440px] mx-auto flex flex-col sm:flex-row items-center gap-3 sm:gap-4 px-4 sm:px-6 py-3 sm:py-4 rounded-[10px] bg-white/60 mb-6 sm:mb-8',
-        isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-      ]"
+      class="max-w-[1440px] mx-auto flex flex-col sm:flex-row items-center gap-3 sm:gap-4 px-4 sm:px-6 py-3 sm:py-4 bg-white/80 backdrop-blur-sm rounded-lg shadow-sm mb-6 sm:mb-8"
     >
       <div class="relative w-full">
         <input
           v-model="search"
           type="text"
-          placeholder="Rechercher"
-          class="w-full h-[40px] sm:h-[44px] pl-10 pr-4 rounded-[10px] border border-gray-300 focus:outline-none text-sm sm:text-base"
+          placeholder="Rechercher par titre, attestation, zone, autorité..."
+          class="w-full h-[40px] sm:h-[44px] pl-10 pr-4 rounded-[10px] border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#0C59C1] focus:border-transparent text-sm sm:text-base transition-all"
         />
         <div class="absolute top-2.5 sm:top-3 left-3">
           <svg class="w-4 h-4 sm:w-5 sm:h-5 text-[#1C448A]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -25,53 +22,82 @@
       </div>
 
       <select
-        class="w-[90px] sm:w-[100px] h-[40px] sm:h-[44px] rounded-[6px] bg-gradient-to-r from-[#0C59C1] to-[#1C448A] text-white text-xs sm:text-sm"
+        v-model="selectedDomain"
+        class="w-full sm:w-[200px] h-[40px] sm:h-[44px] rounded-[10px] bg-gradient-to-r from-[#0C59C1] to-[#1C448A]  text-xs sm:text-sm font-medium px-3 focus:outline-none focus:ring-2 focus:ring-[#F2DA46] cursor-pointer transition-all"
       >
-        <option>Type</option>
+        <option value="">Tous les domaines</option>
+        <option v-for="domain in uniqueDomains" :key="domain" :value="domain">{{ domain }}</option>
       </select>
     </div>
 
     <!-- Cards -->
     <div
-      class="max-w-[1440px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 px-4 sm:px-6 pb-10 sm:pb-12"
+      class="max-w-[1440px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6 px-4 sm:px-6 pb-10 sm:pb-12"
     >
       <div
         v-for="(card, index) in paginatedCards"
         :key="card.id"
         :style="{ transitionDelay: `${index * 80}ms` }"
-        :class="[
-          'bg-white rounded-[10px] shadow-md p-4 flex flex-col h-auto min-h-[400px] sm:min-h-[450px]',
-          isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-        ]"
+        class="bg-white rounded-xl transition-all duration-300 p-5 sm:p-6 flex flex-col h-full group border border-gray-100 border-[#0C59C1]/30"
       >
         <div class="flex flex-col h-full">
-          <img
-            :src="card.image"
-            alt="illustration"
-            class="w-full h-[100px] sm:h-[120px] object-contain mb-3 sm:mb-4"
-          />
+          <!-- Image Container -->
+          <div class="w-full h-[120px] sm:h-[140px] mb-4 bg-gray-50 rounded-lg flex items-center justify-center overflow-hidden group-hover:bg-gray-100 transition-colors">
+            <img
+              :src="card.image"
+              alt="illustration"
+              class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-300"
+            />
+          </div>
 
-          <h2 class="text-[13px] sm:text-[14px] font-bold mb-2 sm:mb-3 line-clamp-3 min-h-[70px] sm:min-h-[80px]">
+          <!-- Badge Domaine -->
+          <div class="mb-3">
+            <span class="inline-block px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-semibold"
+                  :class="getDomainBadgeClass(card.domaine)">
+              {{ card.domaine }}
+            </span>
+          </div>
+
+          <!-- Title -->
+          <h2 class="text-[14px] sm:text-[15px] font-bold mb-4 line-clamp-3 text-gray-800 group-hover:text-[#0C59C1] transition-colors min-h-[60px] sm:min-h-[70px]">
             {{ card.title }}
           </h2>
 
-          <hr class="my-2 sm:my-3" />
+          <!-- Separator -->
+          <hr class="my-3 border-gray-200" />
 
-          <div class="text-[11px] sm:text-[12px] space-y-1 flex-grow">
-            <div class="mb-1">
-              <strong>Attestation :</strong>
-              <p class="text-[11px] sm:text-[12px]">{{ card.attestation }}</p>
+          <!-- Details -->
+          <div class="text-[11px] sm:text-[12px] space-y-2 flex-grow">
+            <div class="flex flex-col">
+              <span class="font-semibold text-gray-700 mb-1">Attestation :</span>
+              <p class="text-gray-600 leading-relaxed line-clamp-2">{{ card.attestation }}</p>
             </div>
-            <p class="mb-1"><strong>Zone :</strong> {{ card.zone }}</p>
-            <div class="mb-1">
-              <strong>Autorité :</strong>
-              <p class="text-[11px] sm:text-[12px]">{{ card.autorite }}</p>
+            
+            <div class="flex items-center gap-2">
+              <span class="font-semibold text-gray-700 min-w-[50px]">Zone :</span>
+              <span class="text-gray-600">{{ card.zone }}</span>
             </div>
-            <p class="mb-1"><strong>Domaine :</strong> {{ card.domaine }}</p>
-            <p><strong>Année :</strong> {{ card.annee }}</p>
+            
+            <div class="flex flex-col">
+              <span class="font-semibold text-gray-700 mb-1">Autorité :</span>
+              <p class="text-gray-600 leading-relaxed line-clamp-2">{{ card.autorite }}</p>
+            </div>
+            
+            <div class="flex items-center gap-2">
+              <span class="font-semibold text-gray-700 min-w-[70px]">Année :</span>
+              <span class="text-gray-600 font-medium">{{ card.annee }}</span>
+            </div>
           </div>
         </div>
       </div>
+    </div>
+
+    <!-- No results message -->
+    <div
+      v-if="filteredCards.length === 0"
+      class="max-w-[1440px] mx-auto px-4 sm:px-6 py-12 text-center"
+    >
+      <p class="text-gray-500 text-base sm:text-lg">Aucun résultat trouvé pour votre recherche.</p>
     </div>
 
     <!-- Pagination -->
@@ -106,7 +132,7 @@
 </template>
 
 <script setup>
-import { ref, computed, onMounted } from 'vue'
+import { ref, computed, onMounted, watch } from 'vue'
 import logo from '@/assets/References/a727b9d5ed45da62d90e9e5147106250ddff568b.jpg'
 
 /* Animation */
@@ -114,13 +140,20 @@ const isVisible = ref(false)
 const sectionRef = ref(null)
 
 onMounted(() => {
+  // Afficher immédiatement le contenu, puis ajouter l'animation si nécessaire
+  isVisible.value = true
+  
+  // Optionnel : animation au scroll pour un effet plus fluide
   const observer = new IntersectionObserver(([entry]) => {
     if (entry.isIntersecting) {
       isVisible.value = true
       observer.unobserve(sectionRef.value)
     }
-  }, { threshold: 0.25 })
-  observer.observe(sectionRef.value)
+  }, { threshold: 0.1 })
+  
+  if (sectionRef.value) {
+    observer.observe(sectionRef.value)
+  }
 })
 
 /* =========================
@@ -489,19 +522,67 @@ const cards = ref([
   }
 ])
 
-/* Recherche */
+/* Recherche et Filtre */
 const search = ref('')
+const selectedDomain = ref('')
 
-const filteredCards = computed(() =>
-  cards.value.filter(card =>
-    card.title.toLowerCase().includes(search.value.toLowerCase()) ||
-    card.attestation.toLowerCase().includes(search.value.toLowerCase()) ||
-    card.zone.toLowerCase().includes(search.value.toLowerCase()) ||
-    card.autorite.toLowerCase().includes(search.value.toLowerCase()) ||
-    card.domaine.toLowerCase().includes(search.value.toLowerCase()) ||
-    card.annee.toLowerCase().includes(search.value.toLowerCase())
-  )
-)
+// Récupérer tous les domaines uniques
+const uniqueDomains = computed(() => {
+  const domains = [...new Set(cards.value.map(card => card.domaine))]
+  return domains.sort()
+})
+
+// Fonction pour obtenir la classe CSS du badge selon le domaine
+const getDomainBadgeClass = (domaine) => {
+  const domainClasses = {
+    'FIBRE OPTIQUE': 'bg-blue-100 text-blue-800',
+    'QoS': 'bg-green-100 text-green-800',
+    'CEM': 'bg-purple-100 text-purple-800',
+    'FORMATIONS': 'bg-yellow-100 text-yellow-800',
+    'RESEAUX INFORMATIQUES': 'bg-indigo-100 text-indigo-800'
+  }
+  return domainClasses[domaine] || 'bg-gray-100 text-gray-800'
+}
+
+// Fonction pour extraire l'année la plus récente d'une chaîne d'année
+const getLatestYear = (anneeStr) => {
+  // Extraire tous les nombres de 4 chiffres (années)
+  const years = anneeStr.match(/\d{4}/g)
+  if (!years || years.length === 0) return 0
+  // Retourner l'année la plus récente
+  return Math.max(...years.map(y => parseInt(y)))
+}
+
+const filteredCards = computed(() => {
+  let result = cards.value
+
+  // Filtre par domaine
+  if (selectedDomain.value) {
+    result = result.filter(card => card.domaine === selectedDomain.value)
+  }
+
+  // Filtre par recherche
+  if (search.value) {
+    const searchLower = search.value.toLowerCase()
+    result = result.filter(card =>
+      card.title.toLowerCase().includes(searchLower) ||
+      card.attestation.toLowerCase().includes(searchLower) ||
+      card.zone.toLowerCase().includes(searchLower) ||
+      card.autorite.toLowerCase().includes(searchLower) ||
+      card.domaine.toLowerCase().includes(searchLower) ||
+      card.annee.toLowerCase().includes(searchLower)
+    )
+  }
+
+  // Trier par année décroissante (les plus récents en premier)
+  result = [...result].sort((a, b) => {
+    const yearA = getLatestYear(a.annee)
+    const yearB = getLatestYear(b.annee)
+    return yearB - yearA // Décroissant
+  })
+
+  return result
+})
 
 /* Pagination */
 const currentPage = ref(1)
@@ -516,9 +597,28 @@ const paginatedCards = computed(() => {
   return filteredCards.value.slice(start, start + itemsPerPage.value)
 })
 
-const goToPage = (page) => currentPage.value = page
-const prevPage = () => currentPage.value > 1 && currentPage.value--
-const nextPage = () => currentPage.value < totalPages.value && currentPage.value++
+const goToPage = (page) => {
+  currentPage.value = page
+  // Scroll vers le haut de la section au changement de page
+  sectionRef.value?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+}
+const prevPage = () => {
+  if (currentPage.value > 1) {
+    currentPage.value--
+    sectionRef.value?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  }
+}
+const nextPage = () => {
+  if (currentPage.value < totalPages.value) {
+    currentPage.value++
+    sectionRef.value?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  }
+}
+
+// Réinitialiser la page quand on change de filtre ou de recherche
+watch([search, selectedDomain], () => {
+  currentPage.value = 1
+})
 
 // Adaptation du nombre de cartes par page selon la taille de l'écran
 const updateItemsPerPage = () => {
