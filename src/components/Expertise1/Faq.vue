@@ -6,65 +6,105 @@
     <!-- Title -->
     <div
       :class="[
-        'text-center mb-6 sm:mb-8 md:mb-10 lg:mb-14 group transition-all duration-800 ease-out',
+        'text-center mb-10 sm:mb-12 md:mb-14 lg:mb-16 group transition-all duration-700 ease-out',
         isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 -translate-y-10'
       ]"
     >
       <h2
-        class="font-montserrat font-bold text-xl sm:text-2xl md:text-2xl lg:text-[32px] leading-[100%] tracking-[0%]
-               bg-gradient-to-r from-[#0C59C1] to-[#1C448A] bg-clip-text text-transparent"
+        class="font-montserrat font-bold text-[28px] sm:text-[32px] md:text-[36px] lg:text-[40px] leading-[120%] tracking-tight text-center
+               bg-gradient-to-r from-[#0C59C1] via-[#1C448A] to-[#0C59C1]
+               bg-clip-text text-transparent bg-[length:200%_auto] animate-gradient"
       >
         FAQ
       </h2>
 
       <div
-        class="w-[80px] sm:w-[100px] md:w-[120px] lg:w-[150px] h-[3px] sm:h-[4px] md:h-[5px] lg:h-[6px] bg-[#FFB700] rounded-[12px] mx-auto mt-2 sm:mt-2 md:mt-2 lg:mt-3
-               transition-all duration-300 ease-out group-hover:w-[140px] sm:group-hover:w-[160px] md:group-hover:w-[200px] lg:group-hover:w-[260px]"
+        class="w-[100px] sm:w-[120px] md:w-[140px] lg:w-[150px] h-[5px] sm:h-[6px] md:h-[7px] lg:h-[8px] bg-gradient-to-r from-[#F2DA46] via-[#FFD700] to-[#F2DA46] rounded-full mx-auto mt-3 sm:mt-4 md:mt-4 lg:mt-5
+               transition-all duration-500 ease-out shadow-lg shadow-[#F2DA46]/50
+               group-hover:w-[180px] sm:group-hover:w-[220px] md:group-hover:w-[260px] lg:group-hover:w-[300px]"
       ></div>
     </div>
 
     <!-- FAQ items -->
-    <div class="max-w-5xl mx-auto space-y-3 sm:space-y-4 md:space-y-5 lg:space-y-6">
+    <div class="max-w-5xl mx-auto space-y-4 sm:space-y-5 md:space-y-6">
       <div
         v-for="(item, index) in faqs"
         :key="index"
         @click="toggle(index)"
-        class="w-full max-w-[980px] mx-auto p-4 sm:p-5 rounded-lg flex flex-col gap-2 bg-gradient-to-l from-[#0619C1] to-[#030C5B] backdrop-blur-[25px] shadow-[0px_5px_10px_2px_rgba(140,136,136,0.25)] shadow-inner-[inset_4px_4px_4px_0px_rgba(254,254,254,0.25)] cursor-pointer transition-all duration-300 ease-out"
+        :style="{ transitionDelay: isVisible ? `${index * 100}ms` : '0ms' }"
         :class="[
+          'mx-auto cursor-pointer transition-all duration-300 ease-out flex flex-col rounded-xl overflow-hidden relative',
+          'bg-white shadow-md hover:shadow-xl border-2',
+          'mb-0',
           isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10',
-          activeIndex === index ? 'bg-gradient-to-r from-[#0619C1] to-[#030C5B] p-9 sm:p-10' : ''
+          activeIndex === index
+            ? 'border-[#F2DA46] ring-2 ring-[#F2DA46] ring-opacity-40 shadow-lg shadow-[#F2DA46]/20'
+            : 'border-gray-200 hover:border-[#F2DA46]/50'
         ]"
-        :style="{ transitionDelay: `${index * 150}ms` }"
       >
-        <!-- Question + icon -->
-        <div class="flex items-center justify-between">
-          <span class="w-full font-[Be_Vietnam_Pro] font-medium text-white text-[18px] lg:text-[28px]">
+        <!-- Question Header -->
+        <div
+          :class="[
+            'flex items-center justify-between px-5 sm:px-6 md:px-8 py-4 sm:py-5 md:py-6 relative',
+            'bg-gray-400 transition-all duration-300',
+            activeIndex === index ? 'bg-gradient-to-r bg-gray-400' : ''
+          ]"
+        >
+          <!-- Barre jaune accent -->
+          <div
+            v-if="activeIndex === index"
+            class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#F2DA46] via-[#FFD700] to-[#F2DA46]"
+          ></div>
+          <span
+            class="flex-1 pr-4 text-[16px] sm:text-[18px] md:text-[20px] lg:text-[22px] leading-[140%] tracking-tight
+                   font-bevietnam font-semibold text-white"
+          >
             {{ item.question }}
           </span>
 
-          <img
-            :src="activeIndex === index ? minusIcon : plusIcon"
-            alt="toggle faq"
-            class="w-6 h-6 transition-transform duration-300 ease-out"
-            :class="activeIndex === index ? 'rotate-180' : ''"
-          />
+          <div
+            :class="[
+              'flex-shrink-0 w-8 h-8 sm:w-9 sm:h-9 md:w-10 md:h-10 rounded-full flex items-center justify-center transition-all duration-300',
+              activeIndex === index 
+                ? 'bg-[#F2DA46] hover:bg-[#FFD700] shadow-lg shadow-[#F2DA46]/40 rotate-180' 
+                : 'bg-white/20 hover:bg-white/30 rotate-0'
+            ]"
+          >
+            <svg
+              class="w-5 h-5 sm:w-6 sm:h-6 transition-transform duration-300"
+              :class="activeIndex === index ? 'text-[#030C5B] rotate-180' : 'text-white rotate-0'"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
+            </svg>
+          </div>
         </div>
 
         <!-- Answer -->
         <transition
-          enter-active-class="transition-all duration-300 ease-out"
-          leave-active-class="transition-all duration-300 ease-in"
-          enter-from-class="opacity-0 max-h-0"
-          enter-to-class="opacity-100 max-h-40"
-          leave-from-class="opacity-100 max-h-40"
-          leave-to-class="opacity-0 max-h-0"
+          name="expand"
+          @enter="enter"
+          @after-enter="afterEnter"
+          @leave="leave"
+          @after-leave="afterLeave"
         >
-          <p
+          <div
             v-if="activeIndex === index"
-            class="mt-2 font-[Be_Vietnam_Pro] font-medium text-white text-[18px] lg:text-[22px] leading-tight"
+            class="overflow-hidden"
           >
-            {{ item.answer }}
-          </p>
+            <div class="px-5 sm:px-6 md:px-8 py-4 sm:py-5 md:py-6 bg-gradient-to-br from-gray-50 to-[#F2DA46]/5 relative">
+              <!-- Ligne jaune décorative à gauche -->
+              <div class="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-[#F2DA46] to-[#FFD700]"></div>
+              <p
+                class="text-[14px] sm:text-[15px] md:text-[16px] lg:text-[17px] leading-[160%] tracking-wide
+                       font-bevietnam font-normal text-gray-700 pl-2"
+              >
+                {{ item.answer }}
+              </p>
+            </div>
+          </div>
         </transition>
       </div>
     </div>
@@ -72,17 +112,12 @@
 </template>
 
 <script>
-import plusIcon from '/src/assets/images/ic_round-add.png'
-import minusIcon from '/src/assets/images/line-md_minus.png'
-
 export default {
   name: 'Faq',
   data() {
     return {
       activeIndex: null,
       isVisible: false,
-      plusIcon,
-      minusIcon,
       faqs: [
         {
           question: 'Sur quels types de sites intervenez-vous ?',
@@ -103,31 +138,76 @@ export default {
     }
   },
   mounted() {
+    // Afficher immédiatement le contenu
+    this.isVisible = true
+    
+    // Optionnel : animation au scroll
     const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            this.isVisible = true
-            observer.unobserve(this.$refs.sectionRef)
-          }
-        })
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          this.isVisible = true
+          observer.unobserve(this.$refs.sectionRef)
+        }
       },
-      { threshold: 0.25 }
+      { threshold: 0.1 }
     )
 
-    observer.observe(this.$refs.sectionRef)
+    if (this.$refs.sectionRef) {
+      observer.observe(this.$refs.sectionRef)
+    }
   },
   methods: {
     toggle(index) {
       this.activeIndex = this.activeIndex === index ? null : index
+    },
+    // Animations pour l'expansion/réduction
+    enter(el) {
+      el.style.height = '0'
+      el.style.opacity = '0'
+    },
+    afterEnter(el) {
+      el.style.height = el.scrollHeight + 'px'
+      el.style.opacity = '1'
+    },
+    leave(el) {
+      el.style.height = el.scrollHeight + 'px'
+      el.style.opacity = '1'
+      // Force reflow
+      el.offsetHeight
+      el.style.height = '0'
+      el.style.opacity = '0'
+    },
+    afterLeave(el) {
+      el.style.height = ''
+      el.style.opacity = ''
     }
   }
 }
 </script>
 
 <style scoped>
-/* Juste pour éviter de refaire un CSS complet, ici c'est min-max height pour l'animation */
-.faq-answer {
-  max-height: 10rem;
+.expand-enter-active,
+.expand-leave-active {
+  transition: height 0.3s ease, opacity 0.3s ease;
+  overflow: hidden;
+}
+
+.expand-enter-from,
+.expand-leave-to {
+  height: 0;
+  opacity: 0;
+}
+
+@keyframes gradient {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-gradient {
+  animation: gradient 3s ease infinite;
 }
 </style>

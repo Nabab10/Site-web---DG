@@ -16,3 +16,28 @@
   }
 }
 
+/* Styles personnalisés pour vue-toastification */
+.Vue-Toastification__toast {
+  font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+.Vue-Toastification__toast--success {
+  background-color: #10b981;
+  border-left: 4px solid #F2DA46;
+}
+
+.Vue-Toastification__toast--error {
+  background-color: #ef4444;
+  border-left: 4px solid #dc2626;
+}
+
+.Vue-Toastification__toast--info {
+  background-color: #030C5B;
+  border-left: 4px solid #F2DA46;
+}
+
+.Vue-Toastification__toast--warning {
+  background-color: #f59e0b;
+  border-left: 4px solid #F2DA46;
+}
+

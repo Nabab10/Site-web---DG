@@ -1,9 +1,6 @@
 import apiClient from '@/api/axios'
 
-/**
- * Service de base pour les appels API
- * Tous les services API doivent étendre cette classe
- */
+
 class ApiService {
   constructor(endpoint) {
     this.endpoint = endpoint

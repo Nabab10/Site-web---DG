@@ -70,13 +70,7 @@
         <div class="flex flex-col gap-4">
           <h3 class="text-white font-bold text-base mb-2">Communauté</h3>
           <div class="flex flex-col gap-3">
-            <router-link to="#" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">Documents</router-link>
-            <router-link to="#" class="text-white/90 hover:text-white transition-colors duration-300 text-sm flex items-center gap-1">
-              Supports
-              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-              </svg>
-            </router-link>
+            <router-link to="/ressource" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">Ressources</router-link>
             <span @click="scrollToFaq" class="text-white/90 hover:text-white transition-colors duration-300 text-sm cursor-pointer">FAQs</span>
             <a href="https://delcomgroup-tech.org/" target="_blank" rel="noopener noreferrer" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">Actualités et blogs</a>
             <router-link to="/condition" class="text-white/90 hover:text-white transition-colors duration-300 text-sm">Conditions d'utilisation</router-link>
@@ -94,7 +88,7 @@
                 id="nomPrenom"
                 v-model="formData.nomPrenom"
                 type="text"
-                required
+                
                 class="w-full px-3 py-2 bg-white/10 border border-white/20 rounded-lg text-white text-sm placeholder-white/50 focus:outline-none focus:ring-2 focus:ring-[#F2DA46] focus:border-[#F2DA46] transition-all"
                 placeholder="Votre nom et prénom"
               />
@@ -105,7 +99,7 @@
                 id="email"
                 v-model="formData.email"
                 type="email"
-                required
+                
                 class="w-full px-3 py-2 bg-white/10 border border-white/20 rounded-lg text-white text-sm placeholder-white/50 focus:outline-none focus:ring-2 focus:ring-[#F2DA46] focus:border-[#F2DA46] transition-all"
                 placeholder="votre.email@exemple.com"
               />
@@ -115,7 +109,6 @@
               <textarea
                 id="description"
                 v-model="formData.description"
-                required
                 rows="3"
                 class="w-full px-3 py-2 bg-white/10 border border-white/20 rounded-lg text-white text-sm placeholder-white/50 focus:outline-none focus:ring-2 focus:ring-[#F2DA46] focus:border-[#F2DA46] transition-all resize-none"
                 placeholder="Votre message..."
@@ -135,11 +128,6 @@
                 Envoi...
               </span>
             </button>
-            <div v-if="submitMessage" class="mt-1">
-              <p :class="submitMessage.type === 'success' ? 'text-green-400' : 'text-red-400'" class="text-xs text-center">
-                {{ submitMessage.text }}
-              </p>
-            </div>
           </form>
         </div>
       </div>
@@ -157,23 +145,22 @@
 </template>
 
 <script setup>
-import { ref, computed } from 'vue'
+import { computed, watch } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
+import { useContactStore } from '@/stores/contact.store'
 
 const router = useRouter()
 const route = useRoute()
 
+// Store de contact
+const contactStore = useContactStore()
+
 // Année actuelle dynamique
 const currentYear = computed(() => new Date().getFullYear())
 
-const formData = ref({
-  nomPrenom: '',
-  email: '',
-  description: ''
-})
-
-const isSubmitting = ref(false)
-const submitMessage = ref(null)
+// Accès direct aux données réactives du store (Pinia les rend déjà réactives)
+const formData = contactStore.formData
+const isSubmitting = computed(() => contactStore.isSubmitting)
 
 const scrollToFaq = () => {
   if (route.path !== '/') {
@@ -194,35 +181,19 @@ const scrollToFaq = () => {
 }
 
 const handleSubmit = async () => {
-  isSubmitting.value = true
-  submitMessage.value = null
-
   try {
-    await new Promise(resolve => setTimeout(resolve, 1500))
-    formData.value = {
-      nomPrenom: '',
-      email: '',
-      description: ''
-    }
-
-    submitMessage.value = {
-      type: 'success',
-      text: 'Votre message a été envoyé avec succès ! Nous vous répondrons dans les plus brefs délais.'
-    }
-
-    // Masquer le message après 5 secondes
-    setTimeout(() => {
-      submitMessage.value = null
-    }, 5000)
+    await contactStore.submitContactForm()
   } catch (error) {
-    submitMessage.value = {
-      type: 'error',
-      text: 'Une erreur est survenue lors de l\'envoi. Veuillez réessayer.'
-    }
-  } finally {
-    isSubmitting.value = false
+    console.error('Erreur lors de l\'envoi du formulaire:', error)
   }
 }
+
+// Watcher pour scroller en haut de la page après navigation
+watch(() => route.path, () => {
+  setTimeout(() => {
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }, 100)
+})
 </script>
 
 <style scoped>
