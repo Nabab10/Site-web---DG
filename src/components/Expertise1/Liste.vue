@@ -1,7 +1,7 @@
 <template>
   <section
     ref="sectionRef"
-    class="w-full relative overflow-hidden bg-site py-12 px-4 md:px-12 lg:px-48 xl:px-[180px]"
+    class="w-full relative overflow-hidden bg-site   px-5 md:px-0"
   >
     <!-- Background image -->
     <img
@@ -12,7 +12,6 @@
 
     <!-- Conteneur principal -->
     <div class="w-full h-full flex flex-col lg:flex-row justify-start items-start gap-4 lg:gap-[70px] relative z-10">
-
       <!-- LEFT (boutons) -->
       <div
         class="w-full lg:w-[619px] h-auto lg:h-[394px] flex flex-col gap-4 lg:gap-6"
@@ -61,7 +60,7 @@
 
       <!-- RIGHT (contenu dynamique) -->
       <div
-        class="w-full lg:w-[391px] h-auto lg:h-[330px] flex items-end"
+        class="w-full  h-auto lg:h-[330px] flex items-end"
         :class="isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10 transition-all duration-700 ease-out'"
       >
         <ul class="list-disc pl-4 lg:pl-0 text-lg lg:text-[25px] leading-tight lg:leading-[100%] tracking-[0%] text-[#000000] mt-auto" style="font-weight: 400">
@@ -88,20 +87,6 @@
           />
         </button>
       </div>
-    </div>
-
-    <!-- Bouton Demandez un devis (PC - FIXE EN BAS À GAUCHE) -->
-    <div class="hidden lg:block">
-      <router-link to="/demander-devis" class="flex items-center justify-center gap-[10px] rounded-[50px] bg-[#f1d93a] cursor-pointer transition-all duration-300 overflow-hidden border-none w-[200px] h-[38px] hover:w-[220px] absolute bottom-10 left-4 lg:left-[180px] group animate-pulse-slow">
-        <span class="font-sans font-normal text-[#2a2a2a] text-[14px] transition-colors duration-300 group-hover:text-[#030C5B]">
-          Demandez un devis
-        </span>
-        <img
-          :src="arrowImg"
-          alt="Arrow"
-          class="w-[12px] h-[12px] opacity-0 -translate-x-1 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0"
-        />
-      </router-link>
     </div>
   </section>
 </template>

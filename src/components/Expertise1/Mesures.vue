@@ -4,7 +4,7 @@
     class="mx-auto bg-site w-full h-[810px] lg:h-[810px]"
   >
     <div
-      class="grid h-full grid-cols-1 lg:grid-cols-2 gap-4 lg:gap-[22px] px-4 lg:px-[80px] py-8 lg:py-[80px]"
+      class="grid h-full grid-cols-1 lg:grid-cols-2 gap-4 lg:gap-[22px] px-4  py-8 lg:py-[80px]"
     >
       <!-- Bloc texte -->
       <div
@@ -33,12 +33,6 @@
             </p>
           </div>
         </div>
-
-        <!-- Bouton avec effet hover + icône -->
-        <button class="audit-btn mt-6 lg:mt-0">
-          <span class="audit-text">Planifier un audit</span>
-          <img src="@/assets/images/maki_arrow.png" alt="Arrow" class="audit-icon" />
-        </button>
       </div>
 
       <!-- Bloc image -->
