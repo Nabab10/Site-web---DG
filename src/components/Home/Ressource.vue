@@ -34,7 +34,7 @@
                 <!-- Bouton Voir plus -->
                 <div class="mt-auto pt-4 border-t border-gray-100">
                   <a 
-                    href="https://delcomgroup-tech.org/post/infrastructure-it-fondations-de-la-transformation-digitale"
+                    href="https://delcomgroup-tech.org/"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="flex items-center gap-2 text-[#F2DA46] font-['Poppins'] font-medium text-sm hover:text-[#e6c93d] transition-colors duration-200 group"
@@ -74,7 +74,7 @@
                 <!-- Bouton Voir plus -->
                 <div class="mt-auto pt-4 border-t border-gray-100">
                   <a 
-                    href="https://delcomgroup-tech.org/post/infrastructure-it-fondations-de-la-transformation-digitale"
+                    href="https://delcomgroup-tech.org/"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="flex items-center gap-2 text-[#F2DA46] font-['Poppins'] font-medium text-sm hover:text-[#e6c93d] transition-colors duration-200 group"
@@ -146,8 +146,9 @@
 </template>
 
 <script>
-import blog1 from '@/assets/images/blogs/blog1.jpg'
-import blog2 from '@/assets/images/blogs/blog2.jpg'
+import blog1 from '@/assets/images/blogs/2t9f4k9kmVVwJAWauZmTt0qQaQSQuLLjv3j80bE6.jpg'
+import blog2 from '@/assets/images/blogs/9DTVj1kyuxYNdBD8mJIDdn3AjHoZWrMjW6KbOjYE.png'
+import blog3 from '@/assets/images/blogs/kAhZZJM2DgOg3bneUdqYdRniscfXcci3BcbxMdi3.png'
 
 export default {
   name: "Ressource",
@@ -159,23 +160,23 @@ export default {
         {
           image: blog1,
           date: "04 Janvier 2026",
-          title: "La fibre optique représente l'avenir des réseaux de télécommunication haut débit.",
+          title: "Pourquoi les réseaux sont au cœur du numérique moderne",
           description:
-            "La fibre optique représente l'avenir des réseaux de télécommunication haut débit. Elle offre des performances supérieures aux technologies traditionnelles comme le câble coaxial ou le DSL, permettant des vitesses de transfert de données beaucoup plus élevées."
+            "Quand tout fonctionne, on n’y pense pas. Mais dès qu’un problème réseau survient, tout s’arrête : réunions annulées, paiements bloqués, applications lentes, supervision indisponible, production impactée…"
         },
         {
           image: blog2,
           date: "04 Janvier 2026",
-          title: "Les avantages de la fibre optique pour les entreprises",
+          title: "Cuivre vs Fibre optique vs Faisceau Hertzien : comment choisir la bonne technologie ?",
           description:
-            "La fibre optique offre de nombreux avantages pour les entreprises. Elle permet de transférer des données à des vitesses beaucoup plus élevées, ce qui est essentiel pour les entreprises qui ont besoin de transférer des données rapidement."
+            "Dans les réseaux télécoms et IT, trois technologies reviennent très souvent lorsqu’il s’agit de relier des équipements ou d’interconnecter des sites : le câble de cuivre, la fibre optique et le faisceau hertzien (FH)."
         },
         {
-          image: blog2,
+          image: blog3,
           date: "04 Janvier 2026",
-          title: "Les inconvénients de la fibre optique",
+          title: "Qu’est-ce que la fibre optique ? Définition, fonctionnement et principes",
           description:
-            "La fibre optique a également des inconvénients. Elle est plus chère à installer que les technologies traditionnelles, et elle est plus fragile. Elle est également plus sensible aux perturbations électromagnétiques."
+            "La fibre optique est un fil extrêmement fin, en verre ou en plastique, capable de transporter des informations sous forme de signaux lumineux. Contrairement aux câbles en cuivre, elle utilise la lumière pour transmettre les..."
         },
       ]
     };
