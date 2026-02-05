@@ -82,6 +82,11 @@
           :class="{ 'router-link-active': route.path === '/ressource' || route.path === '/ressources' || route.path === '/Ressources' || route.path === '/Ressource' }">
           Ressources
         </router-link>
+        <router-link to="/certification"
+          class="text-white font-be-vietnam font-normal text-base hover:HoverA1 transition nav-link-hover"
+          :class="{ 'router-link-active': route.path === '/certification' || route.path === '/certification' || route.path === '/Certification' || route.path === '/Certification' }">
+            Certification
+        </router-link>
       </div>
 
       <router-link to="/demander-devis"
@@ -152,6 +157,10 @@
               class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded transition-colors"
               :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/reference' || route.path === '/references' || route.path === '/References' }"
               @click="toggleMobileMenu">Références</router-link>
+              <router-link to="/certification"
+              class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded transition-colors"
+              :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/certification' || route.path === '/certification' || route.path === '/Certification' }"
+              @click="toggleMobileMenu">Certification</router-link>
 
             <!-- Bouton Demander un devis dans le menu -->
             <div class="pt-4 border-t border-gray-200">

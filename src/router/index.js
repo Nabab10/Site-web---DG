@@ -9,6 +9,7 @@ import Formation from '@/views/Formation.vue'
 import Reference from '@/views/Reference.vue'
 import Ressource from '@/views/Ressource.vue'
 import Blogs from '@/views/Blogs.vue'
+import Certification from '@/views/Certification.vue'
 
 
 import Expertise1 from '@/views/Expertise1.vue'
@@ -67,6 +68,15 @@ const routes = [
     meta: {
       title: 'Formations - DELCOM Group',
       description: 'Formations pratiques aux métiers du numérique'
+    }
+  },
+  {
+    path: '/certification',
+    name: 'certification',
+    component: Certification,
+    meta: {
+      title: 'Certification - DELCOM Group',
+      description: 'Certification de Delcom Group'
     }
   },
   // Redirections pour Formation (après la route principale)
