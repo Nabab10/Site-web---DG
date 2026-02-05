@@ -10,19 +10,26 @@
       </div>
 
       <!-- Contenu texte overlay -->
-      <div class="  absolute inset-0 z-10 flex flex-col items-start justify-start pt-[130px] md:pt-[90px] lg:pt-[150px] pb-8 md:pb-12 lg:pb-0 px-4 lg:px-8 ">
+      <div class="absolute inset-0 z-10 flex flex-col items-start justify-start pt-[130px] md:pt-[90px] lg:pt-[150px] pb-8 md:pb-12 lg:pb-0 px-4 lg:px-8">
         <div class="flex flex-col items-start text-left w-full max-w-full md:max-w-[90%] lg:max-w-[1230px] mx-auto space-y-3 md:space-y-4 lg:space-y-6">
           <h1 class="hero-title text-[30px] sm:text-[24px] md:text-[32px] lg:text-[55px] leading-[26px] sm:leading-[30px] md:leading-[38px] lg:leading-[60px] font-langar font-normal text-white w-full lg:w-[815px] opacity-100">
             <span v-html="displayedText"></span><span v-if="showCursor" class="typewriter-cursor">|</span>
           </h1>
-          <p v-if="showDescription" class=" hero-description text-[15px] sm:text-[16px] md:text-[16px] lg:text-[20px] leading-[18px] sm:leading-[20px] md:leading-[22px] lg:leading-[24px] font-be-vietnam font-normal text-white w-full lg:w-[597px] opacity-100">
+
+          <p v-if="showDescription" class="hero-description text-[15px] sm:text-[16px] md:text-[16px] lg:text-[20px] leading-[18px] sm:leading-[20px] md:leading-[22px] lg:leading-[24px] font-be-vietnam font-normal text-white w-full lg:w-[597px] opacity-100">
             <span class="font-bold">DELCOM Group</span> est une entreprise spécialisée dans les mesures et audits des rayonnements électromagnétiques non ionisants, réseaux informatiques et de télécommunications, le déploiement de la fibre optique, ainsi que la formation pratique aux métiers du numérique.
           </p>
-          <div v-if="showButton" class="hero-button pt-2 md:pt-0">
-            <router-link to="/a-propos" class="savoir-btn flex items-center justify-center gap-[10px] w-[140px] sm:w-[160px] lg:w-auto h-[40px] sm:h-[45px]">
-              <span class="savoir-text text-[13px] sm:text-[14px] lg:text-base">En savoir plus</span>
-              <img src="@/assets/images/maki_arrow.png" alt="Arrow" class="savoir-icon w-[11px] h-[11px] sm:w-[12px] sm:h-[12px] lg:w-auto lg:h-auto" />
+
+          <div v-if="showButton" class="hero-button pt-2 md:pt-0 flex gap-4">
+            <router-link to="/a-propos" class="btn btn-yellow">
+              <span class="btn-text">En savoir plus</span>
+              <img src="@/assets/images/maki_arrow.png" alt="Arrow" class="btn-icon" />
             </router-link>
+
+            <a href="#contact" class="btn btn-white">
+              <span class="btn-text">Nous contacter</span>
+              <img src="@/assets/images/maki_arrow.png" alt="Arrow" class="btn-icon" />
+            </a>
           </div>
         </div>
       </div>
@@ -161,6 +168,67 @@ onBeforeUnmount(() => {
   font-style: normal;
 }
 
+/* -------------------- */
+/* Styles communs boutons */
+/* -------------------- */
+.btn {
+  width: 160px;
+  height: 45px;
+  padding: 8px 15px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+.btn-text {
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  transition: color 0.3s ease;
+  color: #030C5B;
+}
+
+.btn-icon {
+  width: 12px;
+  height: 12px;
+  opacity: 0;
+  transform: translateX(-5px);
+  transition: all 0.3s ease;
+}
+
+/* Jaune */
+.btn-yellow {
+  background-color: #F2DA46;
+}
+.btn-yellow:hover {
+  width: 180px;
+  background-color: #F2DA46;
+}
+.btn-yellow:hover .btn-icon {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Blanc */
+.btn-white {
+  background-color: #FFFFFF;
+}
+.btn-white:hover {
+  width: 180px;
+  background-color: #FFFFFF;
+}
+.btn-white:hover .btn-icon {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* -------------------- */
+/* Reste du style */
+/* -------------------- */
+
 .navbar-glass {
   box-shadow:
     inset 2px 2px 2px rgba(3, 12, 91, 0.12),
@@ -189,89 +257,9 @@ onBeforeUnmount(() => {
   width: 100%;
 }
 
-.contact-btn {
-  padding: 8px 15px;
-  gap: 10px;
-  border-radius: 50px;
-  opacity: 1;
-}
-
-.contact-btn:hover {
-  width: 180px;
-  height: 38px;
-  background-color: #F2DA46;
-}
-
-.contact-text {
-  font-family: 'Be Vietnam Pro', sans-serif;
-  font-weight: 400;
-  font-size: 12px;
-  line-height: 100%;
-  color: #030C5B;
-  text-align: center;
-}
-
-.contact-btn:hover .contact-text {
-  color: #030C5B;
-}
-
-.contact-icon {
-  width: 12px;
-  height: 12px;
-  opacity: 0;
-  transition: opacity 0.3s ease;
-}
-
-.contact-btn:hover .contact-icon {
-  opacity: 1;
-}
-
 .bg-site {
   background-color: #F6F7FF;
   opacity: 1;
-}
-
-.savoir-btn {
-  width: 160px;
-  height: 45px;
-  padding: 8px 15px;
-  border-radius: 50px;
-  background-color: #F2DA46;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  transition: all 0.3s ease;
-}
-
-.savoir-text {
-  font-family: 'Be Vietnam Pro', sans-serif;
-  font-weight: 400;
-  font-size: 14px;
-  color: #030C5B;
-  transition: color 0.3s ease;
-}
-
-.savoir-icon {
-  width: 12px;
-  height: 12px;
-  opacity: 0;
-  transform: translateX(-5px);
-  transition: all 0.3s ease;
-}
-
-.savoir-btn:hover {
-  width: 180px;
-  background-color: #F2DA46;
-}
-
-.savoir-btn:hover .savoir-text {
-  color: #030C5B;
-}
-
-.savoir-btn:hover .savoir-icon {
-  opacity: 1;
-  transform: translateX(0);
 }
 
 .hero-title {
@@ -295,15 +283,6 @@ onBeforeUnmount(() => {
   }
 }
 
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-
 .hero-description {
   animation: fadeInDown 0.8s ease-out;
   animation-fill-mode: both;
@@ -312,17 +291,6 @@ onBeforeUnmount(() => {
 .hero-button {
   animation: fadeInDown 0.8s ease-out;
   animation-fill-mode: both;
-}
-
-@keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
 }
 
 @keyframes fadeInDown {

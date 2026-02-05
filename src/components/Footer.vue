@@ -1,5 +1,5 @@
 <template>
-  <footer class="w-full text-white bg-gradient-to-b from-[#1a3db8] to-[#0d1f5f] font-['Be_Vietnam_Pro']">
+  <footer id="contact" class="w-full text-white bg-gradient-to-b from-[#1a3db8] to-[#0d1f5f] font-['Be_Vietnam_Pro']">
     <div class="w-full max-w-[1490px] mx-auto px-5 md:px-10 lg:px-20 py-12 md:py-16">
       <!-- 4 colonnes principales -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-6 lg:gap-8 mb-8">
