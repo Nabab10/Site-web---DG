@@ -19,7 +19,7 @@
         <img
           :src="article.image"
           alt="Article"
-          class="w-full h-[220px] object-cover"
+          class="w-full h-[220px] object-cover "
         />
 
         <!-- CONTENU -->
