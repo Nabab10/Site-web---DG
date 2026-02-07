@@ -68,10 +68,7 @@
 
           <!-- Details -->
           <div class="text-[11px] sm:text-[12px] space-y-2 flex-grow">
-            <div class="flex flex-col">
-              <span class="font-semibold text-gray-700 mb-1">Attestation :</span>
-              <p class="text-gray-600 leading-relaxed line-clamp-2">{{ card.attestation }}</p>
-            </div>
+            
             
             <div class="flex items-center gap-2">
               <span class="font-semibold text-gray-700 min-w-[50px]">Zone :</span>
@@ -164,7 +161,7 @@ const cards = ref([
     id: 1,
     image: logo,
     title: 'Mission d’expertise sur la fibre optique reliant l’Hémicycle et le Secrétariat Administratif au profit de l’Assemblée Nationale du Bénin',
-    attestation: 'Attestation N°02/04/2016/EUPHORBIA/DAJF/DG',
+    
     zone: 'SUD',
     autorite: 'Euphorbia Sarl',
     domaine: 'FIBRE OPTIQUE',
@@ -174,7 +171,7 @@ const cards = ref([
     id: 2,
     image: logo,
     title: 'Test de continuité et redirection des paires de fibre (PROJET PRSCG)',
-    attestation: 'Attestation N° 0152AA/0220/AF',
+    
     zone: 'SUD',
     autorite: 'Mapcom Technologies Sarl',
     domaine: 'FIBRE OPTIQUE',
@@ -184,8 +181,7 @@ const cards = ref([
     id: 3,
     image: logo,
     title: 'Test de continuité, soudure et redirection des liaisons à fibre (PROJET PRSCG)',
-    attestation: 'Attestation N° 0153AA/0220/AF',
-    zone: 'SUD',
+    
     autorite: 'Mapcom Technologies Sarl',
     domaine: 'FIBRE OPTIQUE',
     annee: '2019'
@@ -194,7 +190,7 @@ const cards = ref([
     id: 4,
     image: logo,
     title: 'Travaux d’audit, de tests de continuité et de soudures des liaisons de fibre optique de 15 différents sites (PROJET PRSCG)',
-    attestation: 'Attestation du 30 décembre 2019',
+    
     zone: 'SUD',
     autorite: 'Mapcom Group',
     domaine: 'FIBRE OPTIQUE',
@@ -204,7 +200,7 @@ const cards = ref([
     id: 5,
     image: logo,
     title: 'Campagne de mesures de la qualité de service des réseaux mobiles au profit de l’Université d’Abomey-Calavi (UAC)',
-    attestation: 'Attestation N°00220240804-SPTIC',
+    
     zone: 'SUD',
     autorite: 'Service de la Promotion des Technologies de l’Information et de la Communication de l’Université d’Abomey-Calavi',
     domaine: 'QoS',
@@ -214,7 +210,7 @@ const cards = ref([
     id: 6,
     image: logo,
     title: 'Campagne de mesures de la qualité de service des réseaux mobiles pour quelques structures du Ministère de la Défense Nationale (MDN) du BENIN',
-    attestation: 'Attestation N°2024/159/MDN/SG/DSI/SIS/SEC',
+    
     zone: 'SUD',
     autorite: 'Ministère de la Défense Nationale (MDN)',
     domaine: 'QoS',
@@ -224,8 +220,7 @@ const cards = ref([
     id: 7,
     image: logo,
     title: 'Réalisation de mesures de contrôles de la couverture et de la qualité de service de réseaux mobiles (30 arrondissements et 10 axes routiers)',
-    attestation: "Bon de commande PV de réception Attestation 0103/01/2026/DG/DT/DAF Fiche d'évaluation",
-    zone: 'TOUT LE BENIN',
+    
     autorite: 'MOOV AFRICA BENIN SA',
     domaine: 'QoS',
     annee: '2025'
@@ -234,7 +229,7 @@ const cards = ref([
     id: 8,
     image: logo,
     title: 'Réalisation de mesures de contrôles de la couverture et de la qualité de service de réseaux mobiles (52 arrondissements)',
-    attestation: 'Bon de commande En cours',
+    
     zone: 'TOUT LE BENIN',
     autorite: 'MOOV AFRICA BENIN SA',
     domaine: 'QoS',
@@ -244,7 +239,7 @@ const cards = ref([
     id: 9,
     image: logo,
     title: 'Campagne de mesures des niveaux d’émission des sites radioélectriques des opérateurs mobiles situés aux alentours de l’Université d’Abomey-Calavi',
-    attestation: 'Attestation du 12 juillet 2021',
+    
     zone: 'SUD',
     autorite: 'URPHORAN UAC',
     domaine: 'CEM',
@@ -254,7 +249,7 @@ const cards = ref([
     id: 10,
     image: logo,
     title: 'Agrément ARCEP Cabinet de Contrôle de conformité des installations radioélectriques',
-    attestation: 'Décision N°2022-254/ARCEP/PT/SE/DJPC/DAR/DCT/GU du 09 août 2022',
+   
     zone: 'TOUT LE BENIN',
     autorite: 'Autorité de Régulation des Communications Electroniques et de la Poste (ARCEP BENIN)',
     domaine: 'CEM',
@@ -264,7 +259,7 @@ const cards = ref([
     id: 11,
     image: logo,
     title: 'Réalisation des contrôles de conformité électromagnétique de 101 sites GSM',
-    attestation: "Bon de commande N° SIEGEBC22110032 - Procès-verbal de réception N° SIEGEBC22110032",
+   
     zone: 'TOUT LE BENIN',
     autorite: 'MOOV AFRICA BENIN SA',
     domaine: 'CEM',
@@ -274,7 +269,7 @@ const cards = ref([
     id: 12,
     image: logo,
     title: 'Réalisation des contrôles de conformité électromagnétique de 395 sites GSM (12 départements)',
-    attestation: "Bon de commande N° SIEGEBC23010026 - Procès-verbal de réception N° SIEGEBC23010026",
+    
     zone: 'TOUT LE BENIN',
     autorite: 'MOOV AFRICA BENIN SA',
     domaine: 'CEM',
@@ -284,7 +279,7 @@ const cards = ref([
     id: 13,
     image: logo,
     title: 'Contrôle de conformité de périmètre de sécurité de 385 sites GSM (12 départements)',
-    attestation: "Bon de commande N° SIEGEBC23050017 - Procès-verbal de réception N° SIEGEBC23050017 - Attestation N°3722/06/2024/DG/DAF",
+    
     zone: 'TOUT LE BENIN',
     autorite: 'MOOV AFRICA BENIN SA',
     domaine: 'CEM',
@@ -294,7 +289,7 @@ const cards = ref([
     id: 14,
     image: logo,
     title: 'Réalisation des contrôles de conformité électromagnétique de 495 sites GSM',
-    attestation: "Bon de commande N° SIEGEBC23080012 - Procès-verbal de réception N° SIEGEBC23080012 - Courrier 2024-03-13 ARCEP BENIN_Validation",
+    
     zone: 'TOUT LE BENIN',
     autorite: 'MOOV AFRICA BENIN SA',
     domaine: 'CEM',
@@ -304,7 +299,7 @@ const cards = ref([
     id: 15,
     image: logo,
     title: 'Réalisation des contrôles de conformité électromagnétique de 44 sites GSM',
-    attestation: 'Attestation N°032/ARCEP/SE/DAF/SML/2024',
+    
     zone: 'NORD',
     autorite: 'ARCEP BENIN',
     domaine: 'CEM',
@@ -314,7 +309,7 @@ const cards = ref([
     id: 16,
     image: logo,
     title: 'Réalisation des contrôles de conformité électromagnétique de 22 sites GSM',
-    attestation: 'Courrier de notification de la mission',
+    
     zone: 'NORD',
     autorite: 'ARCEP BENIN',
     domaine: 'CEM',
@@ -324,7 +319,7 @@ const cards = ref([
     id: 17,
     image: logo,
     title: 'Réalisation des contrôles de conformité électromagnétique de 114 sites GSM',
-    attestation: 'Courrier de notification de la mission',
+    
     zone: 'NORD',
     autorite: 'ARCEP BENIN',
     domaine: 'CEM',
@@ -334,7 +329,7 @@ const cards = ref([
     id: 18,
     image: logo,
     title: 'Mise à jour et intégration de modules sur une plateforme de formation et de gestion pédagogique',
-    attestation: 'Attestation N° 158-2018 / PHORAN / EPAC / UAC',
+    
     zone: 'SUD',
     autorite: 'EPAC / UAC',
     domaine: 'FORMATIONS',
@@ -344,7 +339,7 @@ const cards = ref([
     id: 19,
     image: logo,
     title: 'Mise à jour et intégration de modules sur une plateforme de formation et de gestion pédagogique',
-    attestation: 'Attestation N° 166-2019 / PHORAN / EPAC / UAC',
+    
     zone: 'SUD',
     autorite: 'EPAC / UAC',
     domaine: 'FORMATIONS',
@@ -354,7 +349,7 @@ const cards = ref([
     id: 20,
     image: logo,
     title: 'Agrément Centre de Formation Professionnelle Continue',
-    attestation: 'Décision N° 2019 129/MTPF/DC/SGM/DGRCE/DPAEMA/SEIR/SA du 28 juin 2019',
+    
     zone: 'TOUT LE BENIN',
     autorite: 'Ministère du Travail et de la Fonction Publique (MTFP)',
     domaine: 'FORMATIONS',
@@ -364,7 +359,7 @@ const cards = ref([
     id: 21,
     image: logo,
     title: 'Agrément Centre de Formation Professionnelle Continue',
-    attestation: 'Décision N° 2021 005/MTFP/DC/SGM/DGRCE/DPAEAESP/SEIRH/SA du 26 mars 2021',
+    
     zone: 'TOUT LE BENIN',
     autorite: 'Ministère du Travail et de la Fonction Publique (MTFP)',
     domaine: 'FORMATIONS',
@@ -374,7 +369,7 @@ const cards = ref([
     id: 22,
     image: logo,
     title: 'Formation sur les techniques de soudure de la fibre optique, les tests et mesures dans le domaine des technologies de la fibre optique ainsi que sur la cybersécurité aux profits des étudiants de l’Ecole Supérieure des Affaires (ESA, Lomé).',
-    attestation: 'Attestation du 25 octobre 2023',
+    
     zone: 'SUD',
     autorite: 'UAC/Ecole Supérieure des Affaires (ESA, Lomé)',
     domaine: 'FORMATIONS',
@@ -384,7 +379,7 @@ const cards = ref([
     id: 23,
     image: logo,
     title: 'Agrément Centre de Formation Professionnelle Continue',
-    attestation: 'Décision N° 2025 038/MTFP/DC/SGM/DGRCE/DGARCE/DPAEAESP/SEIRH/SA',
+    
     zone: 'TOUT LE BENIN',
     autorite: 'Ministère du Travail et de la Fonction Publique (MTFP)',
     domaine: 'FORMATIONS',
@@ -394,7 +389,7 @@ const cards = ref([
     id: 24,
     image: logo,
     title: 'Installations FTTH',
-    attestation: 'Attestations du 22 janvier 2020',
+   
     zone: 'SUD',
     autorite: 'ISOCEL SA',
     domaine: 'FIBRE OPTIQUE',
@@ -404,7 +399,7 @@ const cards = ref([
     id: 25,
     image: logo,
     title: 'Travaux de tirage, soudure et réflectométrie',
-    attestation: 'Bon de commande',
+    
     zone: 'SUD',
     autorite: 'MAPCOM Technologies Sarl',
     domaine: 'FIBRE OPTIQUE',
@@ -414,7 +409,7 @@ const cards = ref([
     id: 26,
     image: logo,
     title: 'Travaux de fouille, pose de tuyaux et aiguillage dans une zone marécageuse',
-    attestation: 'Bon de commande',
+    
     zone: 'SUD',
     autorite: 'ISOCEL SA',
     domaine: 'FIBRE OPTIQUE',
@@ -424,7 +419,7 @@ const cards = ref([
     id: 27,
     image: logo,
     title: 'Interconnexion par fibre optique de 2 bâtiments du MCTIC',
-    attestation: 'Attestation N°03/04/2016/EUPHORBIA/DAJF/DG',
+    
     zone: 'SUD',
     autorite: 'Euphorbia Sarl',
     domaine: 'FIBRE OPTIQUE',
@@ -434,7 +429,7 @@ const cards = ref([
     id: 28,
     image: logo,
     title: 'Interconnexion par fibre optique de l’Hémicycle et du Secrétariat Administratif au profit de l’Assemblée Nationale du Bénin',
-    attestation: 'Attestation N°01/04/2016/EUPHORBIA/DAJF/DG',
+  
     zone: 'SUD',
     autorite: 'Euphorbia Sarl',
     domaine: 'FIBRE OPTIQUE',
@@ -444,7 +439,7 @@ const cards = ref([
     id: 29,
     image: logo,
     title: 'Fourniture d’accessoires et soudure de fibre optique',
-    attestation: 'Attestation du 24 décembre 2020',
+   
     zone: 'SUD',
     autorite: 'Euphorbia Sarl',
     domaine: 'FIBRE OPTIQUE',
@@ -454,7 +449,7 @@ const cards = ref([
     id: 30,
     image: logo,
     title: 'Fourniture d’accessoires, soudure de fibre optique et réalisation de test de réflectométrie',
-    attestation: 'Attestation du 28 juin 2021',
+ 
     zone: 'SUD',
     autorite: 'Euphorbia Sarl',
     domaine: 'FIBRE OPTIQUE',
@@ -464,7 +459,7 @@ const cards = ref([
     id: 31,
     image: logo,
     title: 'Livraison de matériels informatiques',
-    attestation: 'Attestation N° 612-17 / PHORAN / EPAC / UAC',
+   
     zone: 'SUD',
     autorite: 'PHORAN / UAC',
     domaine: 'RESEAUX INFORMATIQUES',
@@ -474,7 +469,7 @@ const cards = ref([
     id: 32,
     image: logo,
     title: 'Installation et maintenance d’un réseau informatique',
-    attestation: 'Attestation N° 751-17 / PHORAN / EPAC / UAC',
+    
     zone: 'SUD',
     autorite: 'PHORAN / UAC',
     domaine: 'RESEAUX INFORMATIQUES',
@@ -484,7 +479,7 @@ const cards = ref([
     id: 33,
     image: logo,
     title: 'Fournitures et maintenance d’équipements informatiques',
-    attestation: 'Attestation N°135-18 / PHORAN / EPAC / UAC',
+
     zone: 'SUD',
     autorite: 'PHORAN / UAC',
     domaine: 'RESEAUX INFORMATIQUES',
@@ -494,7 +489,7 @@ const cards = ref([
     id: 34,
     image: logo,
     title: 'Formation sur les techniques de soudure de la fibre optique, les tests et mesures dans le domaine des technologies de la fibre optique au profit de plus de 150 individus intéressés.',
-    attestation: 'Néant',
+
     zone: 'SUD',
     autorite: 'Personnes intéressées',
     domaine: 'FORMATIONS',
@@ -504,7 +499,7 @@ const cards = ref([
     id: 35,
     image: logo,
     title: 'Formation CCNA au profit de 50 étudiants',
-    attestation: 'Néant',
+   
     zone: 'SUD',
     autorite: 'Personnes intéressées',
     domaine: 'FORMATIONS',
@@ -514,7 +509,7 @@ const cards = ref([
     id: 36,
     image: logo,
     title: 'Formation CyberOps au profit de 15 personnes',
-    attestation: 'Néant',
+  
     zone: 'SUD',
     autorite: 'Personnes intéressées',
     domaine: 'FORMATIONS',
