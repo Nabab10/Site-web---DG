@@ -30,9 +30,9 @@
 
       <!-- Text -->
       <div class="w-full lg:w-1/2 text-center lg:text-left">
-        <p class="text-xl text-black mb-5 font-bold">
+        <!-- <p class="text-xl text-black mb-5 font-bold">
           Certification 3
-        </p>
+        </p> -->
 
         <h2
           class="text-[28px] sm:text-[40px] lg:text-[35px] leading-tight text-[#1f5fa9]"

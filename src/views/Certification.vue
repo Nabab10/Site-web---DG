@@ -21,7 +21,6 @@ import Cert2 from '@/components/Certification/Cert2.vue';
 import Cert3 from '@/components/Certification/Cert3.vue';
 import Cert4 from '@/components/Certification/Cert4.vue';
 import Footer from '@/components/Footer.vue'
-import Partenaires from '@/components/Home/Partenaires.vue'
 import Container from '@/components/Container.vue'
 import Meta from '@/components/Meta.vue'
 </script>
