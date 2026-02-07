@@ -43,7 +43,7 @@
 
           <!-- Titre -->
           <h3 class="text-[24px] lg:text-[28px] font-be-vietnam font-bold text-[#030C5B] mb-4 leading-tight group-hover:text-[#0619C1] transition-colors duration-300">
-            RNI & CEM / EMF<br />& EM Compliance
+            Conformité électromagnétique<br />/ EMF Compliance
           </h3>
 
           <!-- Description -->
@@ -103,7 +103,7 @@
 
           <!-- Titre -->
           <h3 class="text-[24px] lg:text-[28px] font-be-vietnam font-bold text-[#030C5B] mb-4 leading-tight group-hover:text-[#0619C1] transition-colors duration-300">
-            QoS mobile /<br />Mobile QoS
+            QoS / QoE & optimisation<br />réseau
           </h3>
 
           <!-- Description -->
@@ -163,7 +163,7 @@
 
           <!-- Titre -->
           <h3 class="text-[24px] lg:text-[28px] font-be-vietnam font-bold text-[#030C5B] mb-4 leading-tight group-hover:text-[#0619C1] transition-colors duration-300">
-            IoT appliqué /<br />Applied IoT
+            IoT & solutions data
           </h3>
 
           <!-- Description -->
@@ -188,6 +188,149 @@
         <!-- Ligne décorative en bas -->
         <div class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-[#F2DA46] to-[#FFD700] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
       </router-link>
+
+    </div>
+
+    <!-- NOUVEAUX SERVICES (NON PRÊTS) -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8 max-w-7xl mx-auto mt-8 lg:mt-12">
+      
+      <!-- OFFRE 04 - Compatibilité électromagnétique -->
+      <div 
+        data-aos="fade-up"
+        data-aos-delay="500"
+        class="group relative overflow-hidden bg-white transition-all duration-500 ease-out opacity-60 cursor-not-allowed"
+      >
+        <!-- Image de fond avec effet zoom -->
+        <div class="relative h-[280px] lg:h-[320px] overflow-hidden">
+          <img 
+            :src="offres1" 
+            alt="Compatibilité électromagnétique"
+            class="w-full h-full object-cover grayscale"
+          />
+          
+          <!-- Badge numéro -->
+          <div class="absolute top-4 left-4 w-12 h-12 bg-gray-400 rounded-full flex items-center justify-center shadow-lg">
+            <span class="text-white font-bebas font-bold text-xl">04</span>
+          </div>
+        </div>
+
+        <!-- Contenu de la carte -->
+        <div class="p-6 lg:p-8">
+          <!-- Badge catégorie -->
+          <div class="mb-3">
+            <span class="inline-block px-3 py-1 bg-gray-200 text-gray-500 text-xs font-semibold rounded-full">
+              EXPERTISE
+            </span>
+          </div>
+
+          <!-- Titre -->
+          <h3 class="text-[24px] lg:text-[28px] font-be-vietnam font-bold text-gray-500 mb-4 leading-tight">
+            Compatibilité<br />électromagnétique
+          </h3>
+
+          <!-- Description -->
+          <p class="text-gray-400 text-sm lg:text-base leading-relaxed mb-6 line-clamp-3">
+            Service en cours de développement. Bientôt disponible.
+          </p>
+
+          <!-- Bouton désactivé -->
+          <div class="flex items-center text-gray-400">
+            <span class="text-sm lg:text-base">Bientôt disponible</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- OFFRE 05 - Fibre optique -->
+      <div 
+        data-aos="fade-up"
+        data-aos-delay="600"
+        class="group relative overflow-hidden bg-white transition-all duration-500 ease-out opacity-60 cursor-not-allowed"
+      >
+        <!-- Image de fond avec effet zoom -->
+        <div class="relative h-[280px] lg:h-[320px] overflow-hidden">
+          <img 
+            :src="offres2" 
+            alt="Fibre optique"
+            class="w-full h-full object-cover grayscale"
+          />
+          
+          <!-- Badge numéro -->
+          <div class="absolute top-4 left-4 w-12 h-12 bg-gray-400 rounded-full flex items-center justify-center shadow-lg">
+            <span class="text-white font-bebas font-bold text-xl">05</span>
+          </div>
+        </div>
+
+        <!-- Contenu de la carte -->
+        <div class="p-6 lg:p-8">
+          <!-- Badge catégorie -->
+          <div class="mb-3">
+            <span class="inline-block px-3 py-1 bg-gray-200 text-gray-500 text-xs font-semibold rounded-full">
+              EXPERTISE
+            </span>
+          </div>
+
+          <!-- Titre -->
+          <h3 class="text-[24px] lg:text-[28px] font-be-vietnam font-bold text-gray-500 mb-4 leading-tight">
+            Fibre optique
+          </h3>
+
+          <!-- Description -->
+          <p class="text-gray-400 text-sm lg:text-base leading-relaxed mb-6 line-clamp-3">
+            Service en cours de développement. Bientôt disponible.
+          </p>
+
+          <!-- Bouton désactivé -->
+          <div class="flex items-center text-gray-400">
+            <span class="text-sm lg:text-base">Bientôt disponible</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- OFFRE 06 - Audit & conseil -->
+      <div 
+        data-aos="fade-up"
+        data-aos-delay="700"
+        class="group relative overflow-hidden bg-white transition-all duration-500 ease-out opacity-60 cursor-not-allowed"
+      >
+        <!-- Image de fond avec effet zoom -->
+        <div class="relative h-[280px] lg:h-[320px] overflow-hidden">
+          <img 
+            :src="offres3" 
+            alt="Audit & conseil"
+            class="w-full h-full object-cover grayscale"
+          />
+          
+          <!-- Badge numéro -->
+          <div class="absolute top-4 left-4 w-12 h-12 bg-gray-400 rounded-full flex items-center justify-center shadow-lg">
+            <span class="text-white font-bebas font-bold text-xl">06</span>
+          </div>
+        </div>
+
+        <!-- Contenu de la carte -->
+        <div class="p-6 lg:p-8">
+          <!-- Badge catégorie -->
+          <div class="mb-3">
+            <span class="inline-block px-3 py-1 bg-gray-200 text-gray-500 text-xs font-semibold rounded-full">
+              EXPERTISE
+            </span>
+          </div>
+
+          <!-- Titre -->
+          <h3 class="text-[24px] lg:text-[28px] font-be-vietnam font-bold text-gray-500 mb-4 leading-tight">
+            Audit & conseil
+          </h3>
+
+          <!-- Description -->
+          <p class="text-gray-400 text-sm lg:text-base leading-relaxed mb-6 line-clamp-3">
+            Service en cours de développement. Bientôt disponible.
+          </p>
+
+          <!-- Bouton désactivé -->
+          <div class="flex items-center text-gray-400">
+            <span class="text-sm lg:text-base">Bientôt disponible</span>
+          </div>
+        </div>
+      </div>
 
     </div>
   </section>

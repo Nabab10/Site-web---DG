@@ -4,7 +4,7 @@ import { createRouter, createWebHistory } from 'vue-router'
 import Home from '@/views/Home.vue'
 import Apropos from '@/views/Apropos.vue'
 import Services from '@/views/Services.vue'
-import Devis from '@/views/Devis.vue'
+import Contact from '@/views/Contact.vue'
 import Formation from '@/views/Formation.vue'
 import Reference from '@/views/Reference.vue'
 import Ressource from '@/views/Ressource.vue'
@@ -52,14 +52,22 @@ const routes = [
     }
   },
   {
-    path: '/demander-devis',
-    name: 'Devis',
-    component: Devis,
-    alias: ['/devis'],
+    path: '/contact',
+    name: 'Contact',
+    component: Contact,
     meta: {
-      title: 'Demander un devis - DELCOM Group',
-      description: 'Demandez un devis personnalisé pour nos services'
+      title: 'Nous contacter - DELCOM Group',
+      description: 'Contactez DELCOM Group pour vos besoins en réseaux informatiques, télécommunications et solutions IoT'
     }
+  },
+  // Redirections pour compatibilité avec les anciennes URLs
+  {
+    path: '/demander-devis',
+    redirect: '/contact'
+  },
+  {
+    path: '/devis',
+    redirect: '/contact'
   },
   {
     path: '/formation',

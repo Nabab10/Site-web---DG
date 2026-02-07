@@ -14,16 +14,13 @@
       <p
         class="font-['Albert_Sans'] font-medium text-[18px] sm:text-[20px] lg:text-[24px] leading-[130%] tracking-[0.2px] text-[#111111] mb-6 lg:mb-[35px]"
       >
-        Cabinet d’expertise télécom et centre de formation agréé. Nous accompagnons les institutions,
-        opérateurs et entreprises avec une approche terrain et des livrables exploitables.
+      Delcom Group est une entreprise d'ingénierie et de services technologiques spécialisée dans les réseaux télécoms, la qualité de service (QoS/QoE), le contrôle de conformité électromagnétique (CEM) et les infrastructures numériques (fibre optique, IoT, audits).
       </p>
 
       <p
         class="font-['Albert_Sans'] font-medium text-[18px] sm:text-[20px] lg:text-[24px] leading-[130%] tracking-[0.2px] text-[#111111]"
       >
-        Depuis 2020, <strong>DELCOM Group</strong> s’active dans le domaine des mesures des rayonnements
-        non ionisants. Plus qu’un prestataire de service, nous nous attachons à tisser une relation de
-        confiance avec nos clients.
+      Nous accompagnons les régulateurs, les opérateurs, les entreprises et les institutions dans l'amélioration de la performance, de la conformité et de la fiabilité de leurs réseaux.
       </p>
     </div>
 

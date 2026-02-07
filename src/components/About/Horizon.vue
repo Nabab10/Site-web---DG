@@ -10,18 +10,23 @@
       <h1
         class="text-[#0a1a62] font-['Be_Vietnam_Pro'] font-bold text-[28px] sm:text-[32px] lg:text-[40px] leading-[2.3] mb-5 lg:mb-[20px]"
       >
-        À l'horizon 2030 :
+        Notre approche
       </h1>
 
       <ul
         class="list-disc pl-6 lg:pl-[30px] text-black font-['Be_Vietnam_Pro'] font-normal text-[18px] sm:text-[20px] lg:text-[24px] leading-[1.4] space-y-3 lg:space-y-4 lg:w-[450px]"
       >
         <li>
-          Afficher les agréments ARCEP et MTFP sur le site web de DELCOM GROUP,
-          et les pages LinkedIn/Facebook/Instagram pour plus de visibilité.
+          <strong>Terrain + analyse :</strong> collecte rigoureuse et exploitation des données.
         </li>
         <li>
-          Créer une médiathèque avec Flickr pour DELCOM GROUP.
+          <strong>Méthodologie :</strong> processus, checklists qualité, livrables structurés.
+        </li>
+        <li>
+          <strong>Indépendance :</strong> recommandations basées sur les faits et les standards.
+        </li>
+        <li>
+          <strong>Transfert de compétences :</strong> formation et montée en compétence des équipes.
         </li>
       </ul>
     </div>

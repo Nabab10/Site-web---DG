@@ -1,26 +1,19 @@
 <template>
-  <section
-    ref="section"
+  <section ref="section"
     class="vision-section w-full h-[356px] bg-center bg-cover bg-no-repeat relative flex items-center justify-center px-[179px] py-[80px]"
-    style="background-image: url('/src/assets/images/b214b5b64726a34df1f9374b644b3b89c8ee5697.jpg');"
-  >
+    style="background-image: url('/src/assets/images/b214b5b64726a34df1f9374b644b3b89c8ee5697.jpg');">
     <!-- Overlay -->
     <div class="absolute inset-0 bg-[#030C5B] opacity-80 z-10"></div>
 
     <!-- Contenu -->
     <div class="relative z-20 text-center flex flex-col gap-[20px] max-w-full w-full">
       <h2
-        class="vision-title text-[#F2DA46] font-['Be_Vietnam_Pro'] font-black text-[40px] leading-none tracking-tight"
-      >
-        Vision 2026–2030
+        class="vision-title text-[#F2DA46] font-['Be_Vietnam_Pro'] font-black text-[40px] leading-none tracking-tight">
+        Vision
       </h2>
 
-      <p
-        class="vision-text text-white font-['Be_Vietnam_Pro'] font-semibold text-[36px] leading-[1.28] m-0"
-      >
-        Construire Une Autorité Reconnue Sur RNI/CEM, QoS, IoT Et Formations,
-        Au Bénin Et Dans La Sous-Région
-        <br class="hidden lg:block" />
+      <p class="vision-text text-white font-['Be_Vietnam_Pro'] font-semibold text-[36px] leading-[1.28] m-0">
+        Contribuer à un écosystème numérique africain plus performant, plus sûr et plus inclusif, grâce à l'expertise, à la donnée terrain et à l'innovation.
       </p>
     </div>
   </section>

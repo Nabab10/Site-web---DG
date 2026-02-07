@@ -47,26 +47,50 @@
             class="absolute top-full mt-3 w-[380px] bg-white rounded-xl shadow-lg overflow-hidden flex flex-col items-center">
 
             <router-link to="/rni-cem"
-              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]">
-              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">RNI & CEM / EMF & EM
-                Compliance</span>
+              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 font-[600] font-be-vietnam text-[16px] leading-[30px] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]"
+              :class="route.path === '/rni-cem' ? 'bg-[#FFF3A7] text-[#030C5B]' : 'bg-white text-[#0B1B5C]'">
+              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">Conformité électromagnétique
+                / EMF Compliance</span>
             </router-link>
 
             <router-link to="/qos-mobile"
-              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]">
-              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">QoS mobile / Mobile
-                QoS</span>
+              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 font-[600] font-be-vietnam text-[16px] leading-[30px] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]"
+              :class="route.path === '/qos-mobile' ? 'bg-[#FFF3A7] text-[#030C5B]' : 'bg-white text-[#0B1B5C]'">
+              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">QoS / QoE & optimisation
+                réseau</span>
             </router-link>
+            
+            <!-- Compatibilité électromagnétique - Page non prête -->
+            <div
+              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center opacity-60 cursor-not-allowed">
+              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">Compatibilité
+                électromagnétique</span>
+            </div>
 
             <router-link to="/iot"
-              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]">
-              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">IoT appliqué / Applied
-                IoT</span>
+              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 font-[600] font-be-vietnam text-[16px] leading-[30px] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]"
+              :class="route.path === '/iot' ? 'bg-[#FFF3A7] text-[#030C5B]' : 'bg-white text-[#0B1B5C]'">
+              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">IoT & solutions data</span>
             </router-link>
+
+            <!-- Fibre optique - Page non prête -->
+            <div
+              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center opacity-60 cursor-not-allowed">
+              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">Fibre optique
+              </span>
+            </div>
+            
+            <!-- Audit & conseil - Page non prête -->
+            <div
+              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center opacity-60 cursor-not-allowed">
+              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">Audit & conseil
+              </span>
+            </div>
 
             <!-- FORMATIONS DANS NOS SERVICES -->
             <router-link to="/formation"
-              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]">
+              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 font-[600] font-be-vietnam text-[16px] leading-[30px] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]"
+              :class="route.path === '/formation' ? 'bg-[#FFF3A7] text-[#030C5B]' : 'bg-white text-[#0B1B5C]'">
               <span class="w-[300px] h-[30px] text-center flex items-center justify-center">Formations</span>
             </router-link>
           </div>
@@ -85,13 +109,13 @@
         <router-link to="/certification"
           class="text-white font-be-vietnam font-normal text-base hover:HoverA1 transition nav-link-hover"
           :class="{ 'router-link-active': route.path === '/certification' || route.path === '/certification' || route.path === '/Certification' || route.path === '/Certification' }">
-            Certification
+          Certification
         </router-link>
       </div>
 
-      <router-link to="/demander-devis"
+      <router-link to="/contact"
         class="contact-btn w-[175px] h-[38px] flex items-center justify-center rounded-[50px] bg-white transition-all duration-300 gap-[10px]">
-        <span class="contact-text">Demandez un devis</span>
+        <span class="contact-text">Nous contacter</span>
         <img src="@/assets/images/maki_arrow.png" alt="Arrow" class="contact-icon" />
       </router-link>
     </nav>
@@ -132,18 +156,38 @@
               </button>
               <div v-if="isMobileServicesOpen" class="ml-4 mt-2 space-y-2">
                 <router-link to="/rni-cem"
-                  class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded"
+                  class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded transition-colors"
+                  :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/rni-cem' }"
                   @click="handleMobileNav">RNI & CEM / EMF & EM Compliance</router-link>
                 <router-link to="/qos-mobile"
-                  class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded"
+                  class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded transition-colors"
+                  :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/qos-mobile' }"
                   @click="handleMobileNav">QoS mobile / Mobile QoS</router-link>
+                
+                <!-- Compatibilité électromagnétique - Page non prête -->
+                <div class="block text-gray-400 font-be-vietnam text-sm py-1 px-2 rounded opacity-60 cursor-not-allowed">
+                  Compatibilité électromagnétique
+                </div>
+                
                 <router-link to="/iot"
-                  class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded"
+                  class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded transition-colors"
+                  :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/iot' }"
                   @click="handleMobileNav">IoT appliqué / Applied IoT</router-link>
+
+                <!-- Fibre optique - Page non prête -->
+                <div class="block text-gray-400 font-be-vietnam text-sm py-1 px-2 rounded opacity-60 cursor-not-allowed">
+                  Fibre optique
+                </div>
+                
+                <!-- Audit & conseil - Page non prête -->
+                <div class="block text-gray-400 font-be-vietnam text-sm py-1 px-2 rounded opacity-60 cursor-not-allowed">
+                  Audit & conseil
+                </div>
 
                 <!-- FORMATIONS DANS NOS SERVICES -->
                 <router-link to="/formation"
-                  class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded"
+                  class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded transition-colors"
+                  :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/formation' }"
                   @click="handleMobileNav">Formations</router-link>
               </div>
 
@@ -157,18 +201,18 @@
               class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded transition-colors"
               :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/reference' || route.path === '/references' || route.path === '/References' }"
               @click="toggleMobileMenu">Références</router-link>
-              <router-link to="/certification"
+            <router-link to="/certification"
               class="text-black font-be-vietnam font-normal text-base py-2 hover:bg-gray-200 px-4 rounded transition-colors"
               :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/certification' || route.path === '/certification' || route.path === '/Certification' }"
               @click="toggleMobileMenu">Certification</router-link>
 
-            <!-- Bouton Demander un devis dans le menu -->
+            <!-- Bouton Nous contacter dans le menu -->
             <div class="pt-4 border-t border-gray-200">
-              <router-link to="/demander-devis"
+              <router-link to="/contact"
                 class="contact-btn-mobile w-full flex items-center justify-center rounded-[50px] bg-[#F2DA46] transition-all duration-300 gap-[10px] py-3 px-4"
-                @click="toggleMobileMenu">
-                <span class="contact-text-mobile text-[14px] font-be-vietnam font-normal text-[#030C5B]">Demandez un
-                  devis</span>
+                @click="handleMobileNav">
+                <span class="contact-text-mobile text-[14px] font-be-vietnam font-normal text-[#030C5B]">Nous
+                  contacter</span>
                 <img src="@/assets/images/maki_arrow.png" alt="Arrow" class="w-[12px] h-[12px]" />
               </router-link>
             </div>
