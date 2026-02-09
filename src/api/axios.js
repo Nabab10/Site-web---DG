@@ -1,14 +1,32 @@
 import axios from 'axios'
 
+const getApiBaseURL = () => {
+  const envUrl = import.meta.env.VITE_API_BASE_URL
+  
+  if (envUrl) {
+    let url = envUrl.trim().replace(/\/$/, '')
+    if (!url.endsWith('/api')) {
+      url = url + '/api'
+    }
+    
+    return url
+  }
+  return 'http://localhost:8001/api'
+}
+
 // Configuration de base d'Axios
 const apiClient = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE_URL || 'http://localhost:8001/api',
+  baseURL: getApiBaseURL(),
   timeout: 10000,
   headers: {
     'Content-Type': 'application/json',
     'Accept': 'application/json'
   }
 })
+
+if (import.meta.env.DEV) {
+  console.log('🔗 API Base URL:', getApiBaseURL())
+}
 
 // Intercepteur de requête
 apiClient.interceptors.request.use(
