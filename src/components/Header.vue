@@ -61,11 +61,12 @@
             </router-link>
             
             <!-- Compatibilité électromagnétique - Page non prête -->
-            <div
-              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center opacity-60 cursor-not-allowed">
-              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">Compatibilité
-                électromagnétique</span>
-            </div>
+            
+            <router-link to="/com-electro"
+              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 font-[600] font-be-vietnam text-[16px] leading-[30px] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]"
+              :class="route.path === '/com-electro' ? 'bg-[#FFF3A7] text-[#030C5B]' : 'bg-white text-[#0B1B5C]'">
+              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">Compatibilité électromagnétique</span>
+            </router-link>
 
             <router-link to="/iot"
               class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 font-[600] font-be-vietnam text-[16px] leading-[30px] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]"
@@ -74,18 +75,20 @@
             </router-link>
 
             <!-- Fibre optique - Page non prête -->
-            <div
-              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center opacity-60 cursor-not-allowed">
-              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">Fibre optique
-              </span>
-            </div>
+            
+            <router-link to="/fibre-optique"
+              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 font-[600] font-be-vietnam text-[16px] leading-[30px] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]"
+              :class="route.path === '/fibre-optique' ? 'bg-[#FFF3A7] text-[#030C5B]' : 'bg-white text-[#0B1B5C]'">
+              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">Fibre optique</span>
+            </router-link>
             
             <!-- Audit & conseil - Page non prête -->
-            <div
-              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 bg-white font-[600] font-be-vietnam text-[16px] leading-[30px] text-[#0B1B5C] text-center opacity-60 cursor-not-allowed">
-              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">Audit & conseil
-              </span>
-            </div>
+            
+            <router-link to="/audit-conseil"
+              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 font-[600] font-be-vietnam text-[16px] leading-[30px] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]"
+              :class="route.path === '/audit-conseil' ? 'bg-[#FFF3A7] text-[#030C5B]' : 'bg-white text-[#0B1B5C]'">
+              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">Audit & conseil</span>
+            </router-link>
 
             <!-- FORMATIONS DANS NOS SERVICES -->
             <router-link to="/formation"
@@ -165,24 +168,26 @@
                   @click="handleMobileNav">QoS mobile / Mobile QoS</router-link>
                 
                 <!-- Compatibilité électromagnétique - Page non prête -->
-                <div class="block text-gray-400 font-be-vietnam text-sm py-1 px-2 rounded opacity-60 cursor-not-allowed">
-                  Compatibilité électromagnétique
-                </div>
+                
+                <router-link to="/com-electro"
+                  class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded transition-colors"
+                  :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/com-electro' }"
+                  @click="handleMobileNav">Compatibilité électromagnétique</router-link>
                 
                 <router-link to="/iot"
                   class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded transition-colors"
                   :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/iot' }"
                   @click="handleMobileNav">IoT appliqué / Applied IoT</router-link>
 
-                <!-- Fibre optique - Page non prête -->
-                <div class="block text-gray-400 font-be-vietnam text-sm py-1 px-2 rounded opacity-60 cursor-not-allowed">
-                  Fibre optique
-                </div>
-                
-                <!-- Audit & conseil - Page non prête -->
-                <div class="block text-gray-400 font-be-vietnam text-sm py-1 px-2 rounded opacity-60 cursor-not-allowed">
-                  Audit & conseil
-                </div>
+                  <router-link to="/fibre-optique"
+                  class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded transition-colors"
+                  :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/fibre-optique' }"
+                  @click="handleMobileNav">Fibre optique</router-link>
+
+                  <router-link to="/audit-conseil"
+                  class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded transition-colors"
+                  :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/audit-conseil' }"
+                  @click="handleMobileNav">Audit & Conseil</router-link>
 
                 <!-- FORMATIONS DANS NOS SERVICES -->
                 <router-link to="/formation"

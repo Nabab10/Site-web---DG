@@ -1,6 +1,6 @@
 import { createRouter, createWebHistory } from 'vue-router'
 
-
+/* Pages principales */
 import Home from '@/views/Home.vue'
 import Apropos from '@/views/Apropos.vue'
 import Services from '@/views/Services.vue'
@@ -11,21 +11,23 @@ import Ressource from '@/views/Ressource.vue'
 import Blogs from '@/views/Blogs.vue'
 import Certification from '@/views/Certification.vue'
 
+/* Expertises */
+import Expertise1 from '@/views/Expertise1.vue' // RNI / CEM
+import Expertise2 from '@/views/Expertise2.vue' // QoS Mobile
+import Expertise3 from '@/views/Expertise3.vue' // IoT
+import Expertise4 from '@/views/Expertise4.vue' // CEM
+import Expertise5 from '@/views/Expertise5.vue' // Audit & Conseil
+import Expertise6 from '@/views/Expertise6.vue' // Fibre optique
 
-import Expertise1 from '@/views/Expertise1.vue'
-import Expertise2 from '@/views/Expertise2.vue'
-import Expertise3 from '@/views/Expertise3.vue'
-
-
-import Mention_Legale from '@/views/Mention_Legale.vue'
+/* Légal */
+import MentionLegale from '@/views/Mention_Legale.vue'
 import Condition from '@/views/Condition.vue'
 import Cookies from '@/views/Cookies.vue'
-
 
 const routes = [
   {
     path: '/',
-    name: 'Home',
+    name: 'home',
     component: Home,
     meta: {
       title: 'Accueil - DELCOM Group',
@@ -34,7 +36,7 @@ const routes = [
   },
   {
     path: '/a-propos',
-    name: 'Apropos',
+    name: 'a-propos',
     component: Apropos,
     alias: ['/apropos'],
     meta: {
@@ -44,203 +46,133 @@ const routes = [
   },
   {
     path: '/services',
-    name: 'Services',
-    component: Services,
-    meta: {
-      title: 'Nos Services - DELCOM Group',
-      description: 'Découvrez nos services en réseaux informatiques, télécommunications et fibre optique'
-    }
+    name: 'services',
+    component: Services
   },
   {
     path: '/contact',
-    name: 'Contact',
-    component: Contact,
-    meta: {
-      title: 'Nous contacter - DELCOM Group',
-      description: 'Contactez DELCOM Group pour vos besoins en réseaux informatiques, télécommunications et solutions IoT'
-    }
+    name: 'contact',
+    component: Contact
   },
-  // Redirections pour compatibilité avec les anciennes URLs
-  {
-    path: '/demander-devis',
-    redirect: '/contact'
-  },
-  {
-    path: '/devis',
-    redirect: '/contact'
-  },
+
+  /* Redirections devis */
+  { path: '/demander-devis', redirect: '/contact' },
+  { path: '/devis', redirect: '/contact' },
+
   {
     path: '/formation',
     name: 'formation',
-    component: Formation,
-    meta: {
-      title: 'Formations - DELCOM Group',
-      description: 'Formations pratiques aux métiers du numérique'
-    }
+    component: Formation
   },
   {
     path: '/certification',
     name: 'certification',
-    component: Certification,
-    meta: {
-      title: 'Certification - DELCOM Group',
-      description: 'Certification de Delcom Group'
-    }
+    component: Certification
   },
-  // Redirections pour Formation (après la route principale)
-  {
-    path: '/Formation',
-    redirect: '/formation'
-  },
-  {
-    path: '/Formations',
-    redirect: '/formation'
-  },
+
+  /* Redirections Formation legacy */
+  { path: '/Formation', redirect: '/formation' },
+  { path: '/Formations', redirect: '/formation' },
+
   {
     path: '/reference',
-    name: 'Reference',
+    name: 'reference',
     component: Reference,
-    alias: ['/references', '/References'],
-    meta: {
-      title: 'Références - DELCOM Group',
-      description: 'Découvrez nos réalisations et références'
-    }
+    alias: ['/references', '/References']
   },
   {
     path: '/ressource',
-    name: 'Ressource',
+    name: 'ressource',
     component: Ressource,
-    alias: ['/ressources', '/Ressources', '/Ressource'],
-    meta: {
-      title: 'Ressources - DELCOM Group',
-      description: 'Ressources et actualités DELCOM Group'
-    }
+    alias: ['/ressources', '/Ressources', '/Ressource']
   },
   {
     path: '/blogs',
-    name: 'Blogs',
-    component: Blogs,
-    meta: {
-      title: 'Blogs - DELCOM Group',
-      description: 'Actualités et articles de blog DELCOM Group'
-    }
+    name: 'blogs',
+    component: Blogs
   },
 
-  {
-    path: '/expertise',
-    redirect: '/rni-cem',
-    meta: {
-      title: 'Expertises - DELCOM Group'
-    }
-  },
-  // Redirections des anciennes URLs vers les nouvelles
-  {
-    path: '/Expertise-1',
-    redirect: '/rni-cem'
-  },
-  {
-    path: '/expertise-1',
-    redirect: '/rni-cem'
-  },
-  {
-    path: '/Expertise-2',
-    redirect: '/qos-mobile'
-  },
-  {
-    path: '/expertise-2',
-    redirect: '/qos-mobile'
-  },
-  {
-    path: '/Expertise-3',
-    redirect: '/iot'
-  },
-  {
-    path: '/expertise-3',
-    redirect: '/iot'
-  },
-
+  /* Expertises */
   {
     path: '/rni-cem',
-    name: 'RNI-CEM',
-    component: Expertise1,
-    meta: {
-      title: 'RNI & CEM / EMF & EM Compliance - DELCOM Group',
-      description: 'Mesures et audits des rayonnements électromagnétiques (RNI/CEM) - Rayonnements Non Ionisants et Compatibilité Électromagnétique'
-    }
+    name: 'rni-cem',
+    component: Expertise1
   },
   {
     path: '/qos-mobile',
-    name: 'QoS-Mobile',
-    component: Expertise2,
-    meta: {
-      title: 'QoS mobile / Mobile QoS - DELCOM Group',
-      description: 'Qualité de service des réseaux mobiles (2G/3G/4G/5G) - Drive tests, audits QoS/QoE et optimisation'
-    }
+    name: 'qos-mobile',
+    component: Expertise2
   },
   {
     path: '/iot',
-    name: 'IoT',
-    component: Expertise3,
-    meta: {
-      title: 'IoT appliqué / Applied IoT - DELCOM Group',
-      description: 'Solutions IoT appliquées - Conception, installation et maintenance de solutions IoT : capteurs, connectivité, plateforme'
-    }
+    name: 'iot',
+    component: Expertise3
+  },
+  {
+    path: '/com-electro',
+    name: 'com-electro',
+    component: Expertise4
+  },
+  {
+    path: '/audit-conseil',
+    name: 'audit-conseil',
+    component: Expertise6
+  },
+  {
+    path: '/fibre-optique',
+    name: 'fibre-optique',
+    component: Expertise5
   },
 
+  /* Redirections expertises legacy */
+  { path: '/expertise', redirect: '/rni-cem' },
+  { path: '/Expertise-1', redirect: '/rni-cem' },
+  { path: '/expertise-1', redirect: '/rni-cem' },
+  { path: '/Expertise-2', redirect: '/qos-mobile' },
+  { path: '/expertise-2', redirect: '/qos-mobile' },
+  { path: '/Expertise-3', redirect: '/iot' },
+  { path: '/expertise-3', redirect: '/iot' },
+  { path: '/expertise-4', redirect: '/com-electro' },
+  { path: '/expertise-5', redirect: '/fibre-optique' },
+  { path: '/expertise-6', redirect: '/audit-conseil' },
+
+  /* Légal */
   {
-    path: '/mention_legale',
-    name: 'Mention_Legale',
-    component: Mention_Legale,
-    meta: {
-      title: 'Mentions légales - DELCOM Group',
-      description: 'Mentions légales et informations légales'
-    }
+    path: '/mention-legale',
+    name: 'mention-legale',
+    component: MentionLegale
   },
   {
     path: '/condition',
-    name: 'Condition',
-    component: Condition,
-    meta: {
-      title: 'Conditions d\'utilisation - DELCOM Group',
-      description: 'Conditions d\'utilisation du site'
-    }
+    name: 'condition',
+    component: Condition
   },
   {
     path: '/cookies',
-    name: 'Cookies',
-    component: Cookies,
-    meta: {
-      title: 'Politique des cookies - DELCOM Group',
-      description: 'Politique de gestion des cookies'
-    }
+    name: 'cookies',
+    component: Cookies
   },
 
+  /* 404 */
   {
     path: '/:pathMatch(.*)*',
-    name: 'NotFound',
-    redirect: '/',
-    meta: {
-      title: 'Page non trouvée - DELCOM Group'
-    }
+    name: 'not-found',
+    redirect: '/'
   }
 ]
+
 const router = createRouter({
   history: createWebHistory(),
   routes,
-  scrollBehavior(to, from, savedPosition) {
-    if (savedPosition) {
-      return savedPosition
-    } else {
-      return { top: 0, behavior: 'smooth' }
-    }
+  scrollBehavior(_, __, savedPosition) {
+    return savedPosition || { top: 0 }
   }
 })
 
-
-router.beforeEach((to, from, next) => {
-  if (to.meta.title) {
+router.beforeEach((to) => {
+  if (to.meta?.title) {
     document.title = to.meta.title
   }
-  next()
 })
+
 export default router
