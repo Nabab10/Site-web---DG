@@ -151,14 +151,8 @@ import { useContactStore } from '@/stores/contact.store'
 
 const router = useRouter()
 const route = useRoute()
-
-// Store de contact
 const contactStore = useContactStore()
-
-// Année actuelle dynamique
 const currentYear = computed(() => new Date().getFullYear())
-
-// Accès direct aux données réactives du store (Pinia les rend déjà réactives)
 const formData = contactStore.formData
 const isSubmitting = computed(() => contactStore.isSubmitting)
 
