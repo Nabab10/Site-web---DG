@@ -146,9 +146,9 @@
 </template>
 
 <script>
-import blog1 from '@/assets/images/blogs/2t9f4k9kmVVwJAWauZmTt0qQaQSQuLLjv3j80bE6.jpg'
-import blog2 from '@/assets/images/blogs/9DTVj1kyuxYNdBD8mJIDdn3AjHoZWrMjW6KbOjYE.png'
-import blog3 from '@/assets/images/blogs/kAhZZJM2DgOg3bneUdqYdRniscfXcci3BcbxMdi3.png'
+import blog1 from '@/assets/images/blogs/2t9f4k9kmVVwJAWauZmTt0qQaQSQuLLjv3j80bE6.webp'
+import blog2 from '@/assets/images/blogs/9DTVj1kyuxYNdBD8mJIDdn3AjHoZWrMjW6KbOjYE.webp'
+import blog3 from '@/assets/images/blogs/kAhZZJM2DgOg3bneUdqYdRniscfXcci3BcbxMdi3.webp'
 
 export default {
   name: "Ressource",

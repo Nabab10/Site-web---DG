@@ -2,7 +2,7 @@
   <section class="relative flex justify-center items-start overflow-hidden bg-site">
     <div class="relative w-full h-[350px] lg:h-[636px] overflow-hidden">
       <!-- Image de fond -->
-      <img src="/src/assets/images/f81b9ab24f6be0a24c6e6ca8118b1f0585b04874.jpg" alt="À propos - fond" class="w-full h-full object-cover" />
+      <img src="/src/assets/images/A-Propos/f81b9ab24f6be0a24c6e6ca8118b1f0585b04874.webp" alt="À propos - fond" class="w-full h-full object-cover" />
       <div class="absolute inset-0 bg-black/50"></div>
       <div class="absolute inset-0 bg-gradient-to-b from-[rgba(3,12,91,0.3)] to-[rgba(5,19,145,0.4)]"></div>
       

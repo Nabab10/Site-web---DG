@@ -205,8 +205,8 @@
 </template>
 
 <script>
-import fibreImg from "@/assets/Formations/664f611826cd0eb532148b83b3722c034bc6608b.jpg";
-import cyberImg from "@/assets/Formations/08b11ff1debf2306631bd0926d84d9c9d3ea2507.jpg";
+import fibreImg from "@/assets/Formations/08b11ff1debf2306631bd0926d84d9c9d3ea2507.webp";
+import cyberImg from "@/assets/Formations/c3dfb46e11be2d9ef77f4819accd9cece4bd390d (1).webp";
 
 export default {
   name: "Filiere",

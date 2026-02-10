@@ -41,7 +41,7 @@
         class="img-block w-full lg:w-[529px] h-[300px] lg:h-[610px] rounded-[20px] overflow-hidden"
       >
         <img
-          src="/src/assets/images/640308da05eb6a6900a98e767c98e2764dabefaa.jpg"
+          src="/src/assets/images/Expertise/640308da05eb6a6900a98e767c98e2764dabefaa.webp"
           alt="Mesures et conformité électromagnétique"
           class="w-full h-full object-cover rounded-[20px]"
         />

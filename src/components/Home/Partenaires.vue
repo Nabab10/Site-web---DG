@@ -22,16 +22,16 @@
 </template>
 
 <script setup>
-import mapcom from '@/assets/images/partenaires/mapcom.png'
-import mtfp from '@/assets/images/partenaires/MTFP.png'
-import isocel from '@/assets/images/partenaires/isocel.png'
-import urphoran from '@/assets/images/partenaires/urphoran.png'
-import euphorbia from '@/assets/images/partenaires/euphorbia.png'
-import uac from '@/assets/images/partenaires/uac.png'
-import esa from '@/assets/images/partenaires/ESA.png'
-import arcep from '@/assets/images/partenaires/ARCEP-LOGOTYPE-INSTITUTIONEL-scaled-675x339.jpg'
-import moov from '@/assets/images/partenaires/moov.png'
-import mdn from '@/assets/images/partenaires/mdn.jpg'
+import mapcom from '@/assets/images/partenaires/mapcom.webp'
+import mtfp from '@/assets/images/partenaires/MTFP.webp'
+import isocel from '@/assets/images/partenaires/3a24f92a81c22982b53190d76bdc3bed951ae60d.webp'
+import urphoran from '@/assets/images/partenaires/4fd1b530702ee754f5f10304033354a88c503a20.webp'
+import euphorbia from '@/assets/images/partenaires/25f10de13e520b5c326cb5109c9023fbddbf5417.webp'
+import uac from '@/assets/images/partenaires/820adb56763a3ee2184346c5eb05f27a813b5c7e.webp'
+import esa from '@/assets/images/partenaires/ESA.webp'
+import arcep from '@/assets/images/partenaires/ARCEP-LOGOTYPE-INSTITUTIONEL-scaled-675x339.webp'
+import moov from '@/assets/images/partenaires/moov.webp'
+import mdn from '@/assets/images/partenaires/mdn.webp'
 
 const logos = [
   { src: mapcom, alt: 'Mapcom' },

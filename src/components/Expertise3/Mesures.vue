@@ -54,7 +54,7 @@
         data-aos="zoom-in"
       >
         <img
-          src="@/assets/images/6ab586cd3e62adc11b0bd8e0829a29e81a252b41.jpg"
+          src="@/assets/images/Expertise/6ab586cd3e62adc11b0bd8e0829a29e81a252b41.webp"
           alt="Projets IoT appliqués"
           class="w-full h-full object-cover rounded-[20px] transition-transform duration-700 hover:scale-105"
         />

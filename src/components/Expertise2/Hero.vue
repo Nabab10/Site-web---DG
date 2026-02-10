@@ -34,7 +34,7 @@
 <script setup>
 import { ref, onMounted } from "vue";
 import Header from '@/components/Header.vue';
-import heroBg from '@/assets/images/f170f8785344b2605af9fc53cc9b4172c4526112.jpg'
+import heroBg from '@/assets/images/Expertise/f170f8785344b2605af9fc53cc9b4172c4526112.webp'
 
 const fullText = "QoS Mobile (2G/3G/4G/5G) / Mobile QoS";
 const typedText = ref("");

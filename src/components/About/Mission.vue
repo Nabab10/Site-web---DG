@@ -8,7 +8,7 @@
       class="image-content w-full lg:w-[743px] h-[320px] sm:h-[420px] lg:h-[655px] overflow-hidden order-1"
     >
       <img
-        src="/src/assets/images/62ca323dc4b9fdc6e0ea1cd16eb2e2b52186d381.jpg"
+        src="/src/assets/images/A-Propos/62ca323dc4b9fdc6e0ea1cd16eb2e2b52186d381.webp"
         alt="Mission DELCOM Group"
         class="w-full h-full object-cover lg:rounded-bl-[150px]"
       />

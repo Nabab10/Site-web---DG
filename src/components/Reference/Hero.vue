@@ -33,7 +33,7 @@
 <script setup>
 import { ref, onMounted } from "vue";
 import Header from '@/components/Header.vue';
-import heroBg from '@/assets/References/b21ae0e1a28b265d41d60fdf0b977554fccb7787.jpg'
+import heroBg from '@/assets/References/b21ae0e1a28b265d41d60fdf0b977554fccb7787.webp'
 
 const fullText = "Références";
 const typedText = ref("");

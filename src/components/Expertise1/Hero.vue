@@ -32,7 +32,7 @@
 <script setup>
 import { ref, onMounted } from "vue";
 import Header from '@/components/Header.vue';
-import heroBg from '@/assets/images/5601c8cc985831201c96d1597af9a4f8c68edaa2.jpg';
+import heroBg from '@/assets/images/Expertise/5601c8cc985831201c96d1597af9a4f8c68edaa2.webp';
 
 const fullText = "Rayonnements non ionisants (RNI HF/BF) / EMF Compliance (HF/LF)";
 const typedText = ref("");

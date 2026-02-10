@@ -50,9 +50,9 @@
 </template>
 
 <script>
-import backgroundImage from '@/assets/images/b28defaa0793ab61b1759b3dc576b333df5e305f.png'
+import backgroundImage from '@/assets/images/Home/b28defaa0793ab61b1759b3dc576b333df5e305f.webp'
 import image1 from '@/assets/images/193221f69218faf2aa0058a01dcd41e7c86a2997.jpg'
-import image2 from '@/assets/images/58e3dd9c630c83cdc9055a32af36d68784d2b6cc.jpg'
+import image2 from '@/assets/images/Home/58e3dd9c630c83cdc9055a32af36d68784d2b6cc.webp'
 
 export default {
   name: "Filiere",

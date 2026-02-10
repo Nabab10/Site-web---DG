@@ -130,7 +130,7 @@
 
 <script setup>
 import { ref, computed, onMounted, watch } from 'vue'
-import logo from '@/assets/References/a727b9d5ed45da62d90e9e5147106250ddff568b.jpg'
+import logo from '@/assets/References/a727b9d5ed45da62d90e9e5147106250ddff568b.webp'
 
 /* Animation */
 const isVisible = ref(false)

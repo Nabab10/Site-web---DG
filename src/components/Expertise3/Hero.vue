@@ -32,7 +32,7 @@
 <script setup>
 import { ref, onMounted } from "vue";
 import Header from '@/components/Header.vue';
-import heroBg from '@/assets/images/c7f911f551bc0e54d7f952aa6b7e16b4aed86ac5.jpg'
+import heroBg from '@/assets/images/Expertise/c7f911f551bc0e54d7f952aa6b7e16b4aed86ac5.webp'
 
 const fullText = "IoT appliqué";
 const typedText = ref("");

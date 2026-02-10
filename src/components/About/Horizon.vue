@@ -34,7 +34,7 @@
     <!-- Image -->
     <div class="horizon-image w-full lg:w-1/2 order-2 lg:order-1 overflow-hidden">
       <img
-        src="/src/assets/images/7c67d0aa3754fbf71834e2d3b74bfd898a2cc884.jpg"
+        src="/src/assets/images/A-Propos/62ca323dc4b9fdc6e0ea1cd16eb2e2b52186d381.webp"
         alt="Horizon 2030 - DELCOM GROUP"
         class="w-full h-auto lg:w-[743px] lg:h-[655px] object-cover lg:rounded-br-[150px]"
       />

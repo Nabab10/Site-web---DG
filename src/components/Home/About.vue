@@ -40,7 +40,7 @@
         data-aos-delay="200"
         class="relative w-full lg:w-[400px] flex-shrink-0 mt-8 lg:mt-0">
         <img 
-          src="@/assets/images/jeune-femme-afro-americaine-portant-un-casque-d-architecte-sur-fond-jaune copie 1.png" 
+          src="@/assets/images/Home/jeune-femme-afro-americaine-portant-un-casque-d-architecte-sur-fond-jaune copie 1.webp" 
           alt="Expert terrain" 
           class="block w-full max-w-[300px] lg:max-w-[400px] mx-auto object-contain" />
       </div>
@@ -48,7 +48,7 @@
 
     <!-- Background réseau léger -->
     <div class="absolute inset-0 opacity-10 pointer-events-none">
-      <img src="@/assets/images/b28defaa0793ab61b1759b3dc576b333df5e305f.png" class="w-full h-full object-cover" alt="" />
+      <img src="@/assets/images/Home/b28defaa0793ab61b1759b3dc576b333df5e305f.webp" class="w-full h-full object-cover" alt="" />
     </div>
   </section>
 </template>

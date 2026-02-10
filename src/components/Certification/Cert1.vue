@@ -45,7 +45,7 @@
         <div class="w-full flex justify-center">
           <div class="overflow-hidden rounded">
             <img
-              src="@/assets/images/Certification/Cert1.png"
+              src="@/assets/images/Certification/Cert1.webp"
               alt="NCA License Building 2023-2024"
               class="w-[90%] sm:w-[92%] h-auto shadow-[0_12px_30px_rgba(0,0,0,0.15)]
                      transition-transform duration-500 ease-out

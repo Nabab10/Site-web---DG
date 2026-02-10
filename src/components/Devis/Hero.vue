@@ -32,7 +32,7 @@
 <script setup>
 import { ref, onMounted } from "vue";
 import Header from '@/components/Header.vue';
-import heroBg from '@/assets/images/e939d5f932230242823d816f6adf9a6cf7160ce1.jpg'
+import heroBg from '@/assets/images/Contact/e939d5f932230242823d816f6adf9a6cf7160ce1.webp'
 
 const fullText = "Demandez un devis";
 const typedText = ref("");

@@ -52,7 +52,7 @@
         data-aos="zoom-in"
       >
         <img
-          src="@/assets/images/eda3eb72d358bf3e5ea81e1f5ff3b2be110e193d.jpg"
+          src="@/assets/images/Expertise/eda3eb72d358bf3e5ea81e1f5ff3b2be110e193d.webp"
           alt="Mesures et conformité électromagnétique"
           class="w-full h-full object-cover rounded-[20px] transition-transform duration-700 hover:scale-105"
         />

@@ -76,8 +76,8 @@ export default {
     return {
       currentIndex: 0,
       images: [
-        new URL("@/assets/images/Certification/Cert3-1.png", import.meta.url).href,
-        new URL("@/assets/images/Certification/Cert3-2.png", import.meta.url).href,
+        new URL("@/assets/images/Certification/Cert3-1.webp", import.meta.url).href,
+        new URL("@/assets/images/Certification/Cert3-2 (2).webp", import.meta.url).href,
       ],
       interval: null,
     };
