@@ -128,10 +128,10 @@ export default {
   },
   methods: {
     goToFormation1() {
-      this.$router.push("/formation1");
+      this.$router.push("/formation-reseaux-cybersecurite");
     },
     goToFormation2() {
-      this.$router.push("/formation2");
+      this.$router.push("/formation-fibre-optique");
     }
   },
   mounted() {

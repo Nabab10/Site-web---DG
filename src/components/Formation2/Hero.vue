@@ -27,7 +27,7 @@
           </h1>
 
           <p class="text-lg sm:text-xl md:text-2xl text-white opacity-90">
-            Accueil / Formations
+            Accueil / Fibre optique
           </p>
         </div>
       </div>

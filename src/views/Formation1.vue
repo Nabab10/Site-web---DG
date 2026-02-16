@@ -1,12 +1,12 @@
 <template>
   <div>
-    <Meta title="Formations – Delcom Group | Réseaux, Télécommunications & IoT"
-      description="Delcom Group est une entreprise spécialisée en réseaux informatiques, télécommunications et solutions IoT. Nous accompagnons les entreprises dans la conception, le déploiement et la sécurisation d'infrastructures numériques performantes et innovantes." />
+    <Meta
+      title="Formation Réseaux & Cybersécurité (Cisco NetAcad) – DELCOM Group"
+      description="Formation professionnelle Cisco NetAcad : parcours réseaux et cybersécurité, préparation aux certifications, encadrement par des formateurs certifiés. DELCOM Group." />
     <Hero />
     <Container>
+      <About />
     </Container>
-    <About />
-    
     <Formulaire />
     <Faq />
     

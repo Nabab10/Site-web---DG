@@ -1,52 +1,55 @@
 <template>
   <section
     ref="section"
-    class="horizon-section w-full flex flex-col lg:flex-row bg-white"
+    class="horizon-section w-full max-w-[1440px] mx-auto flex flex-col lg:flex-row bg-white px-4 sm:px-6 lg:px-8 py-12 lg:py-16"
   >
     <!-- Contenu textuel -->
     <div
-      class="horizon-text w-full lg:w-1/2 order-1 lg:order-2 flex flex-col justify-center px-4 sm:px-8 lg:px-[80px] py-8 lg:py-0"
+      class="horizon-text w-full lg:w-1/2 order-1 lg:order-2 flex flex-col justify-center lg:pl-12 lg:pr-8"
     >
-      <h1
-        class="text-[#0a1a62] font-['Be_Vietnam_Pro'] font-bold text-[28px] sm:text-[32px] lg:text-[40px] leading-[2.3] mb-5 lg:mb-[20px]"
+      <h2
+        class="text-[#0a1a62] font-['Be_Vietnam_Pro'] font-bold text-[28px] sm:text-[32px] lg:text-[40px] leading-[1.3] mb-5 lg:mb-[20px]"
       >
-        Notre approche
-      </h1>
+        À propos de la formation
+      </h2>
 
       <ul
-        class="list-disc pl-6 lg:pl-[30px] text-black font-['Be_Vietnam_Pro'] font-normal text-[18px] sm:text-[20px] lg:text-[24px] leading-[1.4] space-y-3 lg:space-y-4 lg:w-[450px]"
+        class="list-disc pl-6 lg:pl-[30px] text-black font-['Be_Vietnam_Pro'] font-normal text-[16px] sm:text-[18px] lg:text-[20px] leading-[1.5] space-y-3 lg:space-y-4 lg:max-w-[480px]"
       >
         <li>
-          <strong>Terrain + analyse :</strong> collecte rigoureuse et exploitation des données.
+          <strong>Théorie et pratique :</strong> concepts fondamentaux de la fibre optique et travaux pratiques sur équipements réels.
         </li>
         <li>
-          <strong>Méthodologie :</strong> processus, checklists qualité, livrables structurés.
+          <strong>Soudure et épissure :</strong> techniques de connexion et de raccordement des fibres, sur chantier et en labo.
         </li>
         <li>
-          <strong>Indépendance :</strong> recommandations basées sur les faits et les standards.
+          <strong>Tests et mesures :</strong> réflectométrie optique, tests de continuité et de perte, interprétation des résultats.
         </li>
         <li>
-          <strong>Transfert de compétences :</strong> formation et montée en compétence des équipes.
+          <strong>Déploiement terrain :</strong> études de cas réels, mise en situation professionnelle et bonnes pratiques.
         </li>
       </ul>
     </div>
 
     <!-- Image -->
-    <div class="horizon-image w-full lg:w-1/2 order-2 lg:order-1 overflow-hidden">
+    <div class="horizon-image w-full lg:w-1/2 order-2 lg:order-1 overflow-hidden mt-6 lg:mt-0">
       <img
-        src="/src/assets/images/A-Propos/62ca323dc4b9fdc6e0ea1cd16eb2e2b52186d381.webp"
-        alt="Horizon 2030 - DELCOM GROUP"
-        class="w-full h-auto lg:w-[743px] lg:h-[655px] object-cover lg:rounded-br-[150px]"
+        :src="aboutImage"
+        alt="Formation Fibre optique - DELCOM GROUP"
+        class="w-full h-[280px] sm:h-[360px] lg:h-[500px] object-cover lg:rounded-br-[150px]"
       />
     </div>
   </section>
 </template>
 
 <script>
-import { ref, onMounted, onBeforeUnmount } from 'vue';
+import aboutImage from '@/assets/images/A-Propos/62ca323dc4b9fdc6e0ea1cd16eb2e2b52186d381.webp'
 
 export default {
-  name: "Horizon",
+  name: "FormationFibreAbout",
+  data() {
+    return { aboutImage }
+  },
   mounted() {
     const observer = new IntersectionObserver(
       ([entry]) => {

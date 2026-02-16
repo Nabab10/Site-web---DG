@@ -49,7 +49,7 @@
             <router-link to="/qos-mobile"
               class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 font-[600] font-be-vietnam text-[16px] leading-[30px] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]"
               :class="route.path === '/qos-mobile' ? 'bg-[#FFF3A7] text-[#030C5B]' : 'bg-white text-[#0B1B5C]'">
-              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">QoS / QoE & optimisation
+              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">QoS & optimisation
                 réseau</span>
             </router-link>
 
@@ -57,7 +57,7 @@
               class="flex items-center justify-center gap-[10px] w-full h-[50px]  border-t border-gray-300 font-[600] font-be-vietnam text-[16px] leading-[30px] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]"
               :class="route.path === '/rni-cem' ? 'bg-[#FFF3A7] text-[#030C5B]' : 'bg-white text-[#0B1B5C]'">
               <span class=" h-[30px] text-center flex items-center justify-center">Contrôle de conformité électromagnétique
-                / EMF Compliance</span>
+             </span>
             </router-link>
             
           

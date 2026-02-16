@@ -67,15 +67,20 @@ const routes = [
     component: Formation
   },
   {
-    path: '/formation1',
-    name: 'formation1',
-    component: Formation1
+    path: '/formation-reseaux-cybersecurite',
+    name: 'formation-reseaux-cybersecurite',
+    component: Formation1,
+    meta: { title: 'Formation Réseaux & Cybersécurité - DELCOM Group' }
   },
   {
-    path: '/formation2',
-    name: 'formation2',
-    component: Formation2
+    path: '/formation-fibre-optique',
+    name: 'formation-fibre-optique',
+    component: Formation2,
+    meta: { title: 'Formation Fibre optique - DELCOM Group' }
   },
+  /* Redirections formations détaillées */
+  { path: '/formation1', redirect: '/formation-reseaux-cybersecurite' },
+  { path: '/formation2', redirect: '/formation-fibre-optique' },
   {
     path: '/certification',
     name: 'certification',
