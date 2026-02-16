@@ -46,32 +46,28 @@
           <div v-if="isServicesOpen"
             class="absolute top-full mt-3 w-[380px] bg-white rounded-xl shadow-lg overflow-hidden flex flex-col items-center">
 
-            <router-link to="/rni-cem"
-              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 font-[600] font-be-vietnam text-[16px] leading-[30px] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]"
-              :class="route.path === '/rni-cem' ? 'bg-[#FFF3A7] text-[#030C5B]' : 'bg-white text-[#0B1B5C]'">
-              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">Conformité électromagnétique
-                / EMF Compliance</span>
-            </router-link>
-
             <router-link to="/qos-mobile"
               class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 font-[600] font-be-vietnam text-[16px] leading-[30px] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]"
               :class="route.path === '/qos-mobile' ? 'bg-[#FFF3A7] text-[#030C5B]' : 'bg-white text-[#0B1B5C]'">
               <span class="w-[300px] h-[30px] text-center flex items-center justify-center">QoS / QoE & optimisation
                 réseau</span>
             </router-link>
-            
-            <!-- Compatibilité électromagnétique - Page non prête -->
-            
-            <router-link to="/com-electro"
-              class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 font-[600] font-be-vietnam text-[16px] leading-[30px] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]"
-              :class="route.path === '/com-electro' ? 'bg-[#FFF3A7] text-[#030C5B]' : 'bg-white text-[#0B1B5C]'">
-              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">Compatibilité électromagnétique</span>
+
+            <router-link to="/rni-cem"
+              class="flex items-center justify-center gap-[10px] w-full h-[50px]  border-t border-gray-300 font-[600] font-be-vietnam text-[16px] leading-[30px] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]"
+              :class="route.path === '/rni-cem' ? 'bg-[#FFF3A7] text-[#030C5B]' : 'bg-white text-[#0B1B5C]'">
+              <span class=" h-[30px] text-center flex items-center justify-center">Contrôle de conformité électromagnétique
+                / EMF Compliance</span>
             </router-link>
+            
+          
+            
+            
 
             <router-link to="/iot"
               class="flex items-center justify-center gap-[10px] w-full h-[50px] px-[20px] py-[15px] border-t border-gray-300 font-[600] font-be-vietnam text-[16px] leading-[30px] text-center transition-all duration-300 hover:h-[60px] hover:bg-[#FFF3A7]"
               :class="route.path === '/iot' ? 'bg-[#FFF3A7] text-[#030C5B]' : 'bg-white text-[#0B1B5C]'">
-              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">IoT & solutions data</span>
+              <span class="w-[300px] h-[30px] text-center flex items-center justify-center">IoT et solutions de données</span>
             </router-link>
 
             <!-- Fibre optique - Page non prête -->
@@ -158,26 +154,23 @@
                 </svg>
               </button>
               <div v-if="isMobileServicesOpen" class="ml-4 mt-2 space-y-2">
-                <router-link to="/rni-cem"
-                  class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded transition-colors"
-                  :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/rni-cem' }"
-                  @click="handleMobileNav">RNI & CEM / EMF & EM Compliance</router-link>
-                <router-link to="/qos-mobile"
+
+              <router-link to="/qos-mobile"
                   class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded transition-colors"
                   :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/qos-mobile' }"
                   @click="handleMobileNav">QoS mobile / Mobile QoS</router-link>
-                
-                <!-- Compatibilité électromagnétique - Page non prête -->
-                
-                <router-link to="/com-electro"
+                <router-link to="/rni-cem"
                   class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded transition-colors"
-                  :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/com-electro' }"
-                  @click="handleMobileNav">Compatibilité électromagnétique</router-link>
+                  :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/rni-cem' }"
+                  @click="handleMobileNav">Contrôle de conformité électromagnétique
+                / EMF Compliance</router-link>
+                
+               
                 
                 <router-link to="/iot"
                   class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded transition-colors"
                   :class="{ 'bg-[#F2DA46] text-[#030C5B] font-bold': route.path === '/iot' }"
-                  @click="handleMobileNav">IoT appliqué / Applied IoT</router-link>
+                  @click="handleMobileNav">IoT et solutions de données</router-link>
 
                   <router-link to="/fibre-optique"
                   class="block text-black font-be-vietnam text-sm py-1 hover:bg-gray-100 px-2 rounded transition-colors"

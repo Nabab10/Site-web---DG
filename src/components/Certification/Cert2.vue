@@ -21,7 +21,7 @@
               class="text-[24px] sm:text-[28px] leading-tight text-[#1f5fa9] hover:text-[#0C59C1] transition"
               style="font-family: 'Poppins', sans-serif;"
             >
-              MINISTERE DU TRAVAIL ET DE LA FONCTION PUBLIQUE 2025
+              CERTIFICAT PORTANT HABILITATION DES CENTRES ET CABINETS DE FORMATION CONTINUE 
             </h2>
 
             <svg

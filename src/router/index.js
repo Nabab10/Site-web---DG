@@ -6,6 +6,8 @@ import Apropos from '@/views/Apropos.vue'
 import Services from '@/views/Services.vue'
 import Contact from '@/views/Contact.vue'
 import Formation from '@/views/Formation.vue'
+import Formation1 from '@/views/Formation1.vue'
+import Formation2 from '@/views/Formation2.vue'
 import Reference from '@/views/Reference.vue'
 import Ressource from '@/views/Ressource.vue'
 import Blogs from '@/views/Blogs.vue'
@@ -63,6 +65,16 @@ const routes = [
     path: '/formation',
     name: 'formation',
     component: Formation
+  },
+  {
+    path: '/formation1',
+    name: 'formation1',
+    component: Formation1
+  },
+  {
+    path: '/formation2',
+    name: 'formation2',
+    component: Formation2
   },
   {
     path: '/certification',

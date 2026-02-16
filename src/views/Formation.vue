@@ -6,8 +6,7 @@
     <Container>
     </Container>
     <Filiere />
-    <Formulaire />
-    <Faq />
+    <!-- <Formulaire /> -->
     <Footer />
   </div>
 </template>

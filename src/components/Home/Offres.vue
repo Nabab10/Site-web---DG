@@ -163,7 +163,7 @@
 
           <!-- Titre -->
           <h3 class="text-[24px] lg:text-[28px] font-be-vietnam font-bold text-[#030C5B] mb-4 leading-tight group-hover:text-[#0619C1] transition-colors duration-300">
-            IoT & solutions data
+            IoT et solutions de données
           </h3>
 
           <!-- Description -->

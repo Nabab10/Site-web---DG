@@ -74,19 +74,7 @@
         </ul>
       </div>
 
-      <!-- Bouton Demandez un devis (mobile/tablette - CENTRÉ) -->
-      <div class="w-full lg:hidden flex justify-center mt-6">
-        <button class="flex items-center justify-center gap-2 rounded-[50px] bg-[#f1d93a] cursor-pointer transition-all duration-300 overflow-hidden border-none w-[180px] h-[35px] hover:w-[190px] group">
-          <span class="font-sans font-normal text-[#2a2a2a] text-xs transition-colors duration-300 group-hover:text-[#030C5B]">
-            Demandez un devis
-          </span>
-          <img
-            :src="arrowImg"
-            alt="Arrow"
-            class="w-3 h-3 opacity-0 -translate-x-1 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0"
-          />
-        </button>
-      </div>
+      
     </div>
   </section>
 </template>
