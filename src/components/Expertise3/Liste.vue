@@ -2,8 +2,8 @@
   <!-- Section 2: Projets IoT -->
   <section
     ref="sectionRef2"
-    class="w-full relative overflow-hidden bg-site"
-    :class="{ 'py-12 px-4 md:px-12 lg:px-48 xl:px-[180px]': true }"
+    class="w-full relative overflow-hidden bg-site "
+   
   >
     <img
       :src="bgImg2"

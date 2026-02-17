@@ -1,7 +1,8 @@
 <template>
   <div>
-    <Meta title="Expertise – Delcom Group | Réseaux, Télécommunications & IoT"
-      description="Delcom Group est une entreprise spécialisée en réseaux informatiques, télécommunications et solutions IoT. Nous accompagnons les entreprises dans la conception, le déploiement et la sécurisation d'infrastructures numériques performantes et innovantes." />
+    <Meta
+      title="Compatibilité électromagnétique (CEM) – DELCOM Group"
+      description="Mesures et audits CEM pour la conformité réglementaire et la fiabilité des équipements. DELCOM Group." />
     <Hero />
     <Container>
      <Mesures />

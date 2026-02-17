@@ -1,7 +1,8 @@
 <template>
   <div>
-    <Meta title="Expertise – Delcom Group | Réseaux, Télécommunications & IoT"
-      description="Delcom Group est une entreprise spécialisée en réseaux informatiques, télécommunications et solutions IoT. Nous accompagnons les entreprises dans la conception, le déploiement et la sécurisation d'infrastructures numériques performantes et innovantes." />
+    <Meta
+      title="QoS / QoE & optimisation réseau – DELCOM Group"
+      description="Qualité de service des réseaux mobiles (2G/3G/4G/5G), drive tests, audits QoS/QoE et optimisation. DELCOM Group." />
     <Hero />
     <Container>
      <Mesures />

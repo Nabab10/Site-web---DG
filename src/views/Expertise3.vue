@@ -1,12 +1,13 @@
 <template>
   <div>
-    <Meta title="Expertise – Delcom Group | Réseaux, Télécommunications & IoT"
-      description="Delcom Group est une entreprise spécialisée en réseaux informatiques, télécommunications et solutions IoT. Nous accompagnons les entreprises dans la conception, le déploiement et la sécurisation d'infrastructures numériques performantes et innovantes." />
+    <Meta
+      title="IoT et solutions de données – DELCOM Group"
+      description="Solutions IoT appliquées : conception, installation et maintenance. Capteurs, connectivité et plateforme. DELCOM Group." />
     <Hero />
     <Container>
      <Mesures />
+     <Liste />
     </Container>
-    <Liste />
     <Faq />
     
     <Footer />

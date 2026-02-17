@@ -1,7 +1,8 @@
 <template>
   <div>
-    <Meta title="Expertise – Delcom Group | Réseaux, Télécommunications & IoT"
-      description="Delcom Group est une entreprise spécialisée en réseaux informatiques, télécommunications et solutions IoT. Nous accompagnons les entreprises dans la conception, le déploiement et la sécurisation d'infrastructures numériques performantes et innovantes." />
+    <Meta
+      title="RNI / Conformité électromagnétique – DELCOM Group"
+      description="Mesures et audits des rayonnements électromagnétiques (RNI HF/BF), contrôle de conformité radioélectrique. DELCOM Group, agréé ARCEP." />
     <Hero />
     <Container>
       <Mesures />
