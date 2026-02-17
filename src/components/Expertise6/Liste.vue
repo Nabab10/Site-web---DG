@@ -2,8 +2,7 @@
   <!-- Section 2: Projets IoT -->
   <section
     ref="sectionRef2"
-    class="w-full relative overflow-hidden bg-site"
-    :class="{ 'py-12 px-4 md:px-12 lg:px-48 xl:px-[180px]': true }"
+    class="w-full relative overflow-hidden bg-site py-12 px-4 sm:px-6 lg:px-8"
   >
     <img
       :src="bgImg2"
@@ -15,13 +14,13 @@
       <!-- LEFT (boutons) -->
       <div
         :class="[
-          'w-full lg:w-[619px] h-auto lg:h-[394px] flex flex-col gap-4 lg:gap-6',
+          'w-full lg:flex-1 lg:min-w-0 h-auto lg:h-[394px] flex flex-col gap-4 lg:gap-6',
           isVisible2 ? 'opacity-100 translate-y-0' : 'opacity-0 -translate-y-4 transition-all duration-700 ease-out'
         ]"
       >
         <button
           @click="activeTab2 = 'offre'"
-          class="group w-full lg:w-[619px] h-[55px] lg:h-[65px] flex items-center gap-[22px] px-4 lg:px-[66px] py-3 lg:py-[20px] border-2 border-[#030C5B] rounded-[50px] text-base lg:text-[20px] font-normal text-black hover:bg-gradient-to-l hover:from-[#0619C1] hover:to-[#030C5B] transition-all duration-300"
+          class="group w-full h-[55px] lg:h-[65px] flex items-center gap-[22px] px-4 lg:px-[66px] py-3 lg:py-[20px] border-2 border-[#030C5B] rounded-[50px] text-base lg:text-[20px] font-normal text-black hover:bg-gradient-to-l hover:from-[#0619C1] hover:to-[#030C5B] transition-all duration-300"
           :class="{ 'bg-gradient-to-l from-[#0619C1] to-[#030C5B] text-white': activeTab2 === 'offre' }"
         >
           <span class="text-xl lg:text-[28px] group-hover:text-white">›</span>
@@ -30,7 +29,7 @@
 
         <button
           @click="activeTab2 = 'urgence'"
-          class="group w-full lg:w-[619px] h-[55px] lg:h-[65px] flex items-center gap-[22px] px-4 lg:px-[66px] py-3 lg:py-[20px] border-2 border-[#030C5B] rounded-[50px] text-base lg:text-[20px] font-normal text-black hover:bg-gradient-to-l hover:from-[#0619C1] hover:to-[#030C5B] transition-all duration-300"
+          class="group w-full h-[55px] lg:h-[65px] flex items-center gap-[22px] px-4 lg:px-[66px] py-3 lg:py-[20px] border-2 border-[#030C5B] rounded-[50px] text-base lg:text-[20px] font-normal text-black hover:bg-gradient-to-l hover:from-[#0619C1] hover:to-[#030C5B] transition-all duration-300"
           :class="{ 'bg-gradient-to-l from-[#0619C1] to-[#030C5B] text-white': activeTab2 === 'urgence' }"
         >
           <span class="text-xl lg:text-[28px] group-hover:text-white">›</span>
@@ -39,7 +38,7 @@
 
         <button
           @click="activeTab2 = 'livrables'"
-          class="group w-full lg:w-[619px] h-[55px] lg:h-[65px] flex items-center gap-[22px] px-4 lg:px-[66px] py-3 lg:py-[20px] border-2 border-[#030C5B] rounded-[50px] text-base lg:text-[20px] font-normal text-black hover:bg-gradient-to-l hover:from-[#0619C1] hover:to-[#030C5B] transition-all duration-300"
+          class="group w-full h-[55px] lg:h-[65px] flex items-center gap-[22px] px-4 lg:px-[66px] py-3 lg:py-[20px] border-2 border-[#030C5B] rounded-[50px] text-base lg:text-[20px] font-normal text-black hover:bg-gradient-to-l hover:from-[#0619C1] hover:to-[#030C5B] transition-all duration-300"
           :class="{ 'bg-gradient-to-l from-[#0619C1] to-[#030C5B] text-white': activeTab2 === 'livrables' }"
         >
           <span class="text-xl lg:text-[28px] group-hover:text-white">›</span>
@@ -50,7 +49,7 @@
       <!-- RIGHT (contenu dynamique) -->
       <div
         :class="[
-          'w-full lg:w-[341px] h-auto lg:h-[330px] flex items-end',
+          'w-full lg:flex-1 lg:min-w-0 h-auto lg:h-[330px] flex items-end',
           isVisible2 ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10 transition-all duration-700 ease-out'
         ]"
       >

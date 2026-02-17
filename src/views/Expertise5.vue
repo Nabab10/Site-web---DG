@@ -6,12 +6,10 @@
     <Hero />
     <Container>
      <Mesures />
-     
-     
-      
+     <Liste />
+     <Faq />
     </Container>
-    <Liste />
-    <Faq />
+ 
     <Footer />
   </div>
 </template>

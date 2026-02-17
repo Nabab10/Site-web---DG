@@ -1,15 +1,15 @@
 <template>
   <section
     ref="section"
-    class="mx-auto bg-site w-full h-[810px] lg:h-[810px]"
+    class="mx-auto bg-site w-full max-w-[100%] h-[810px] lg:h-[810px] px-4 sm:px-6 lg:px-8 py-8 lg:py-[80px]"
   >
     <div
-      class="grid h-full grid-cols-1 lg:grid-cols-2 gap-4 lg:gap-[22px] px-4  py-8 lg:py-[80px]"
+      class="grid h-full grid-cols-1 lg:grid-cols-2 gap-4 lg:gap-[22px]"
     >
       <!-- Bloc texte -->
       <div
         ref="textBlock"
-        class="text-block flex flex-col justify-between text-white rounded-[20px] p-4 lg:p-[33px] w-full lg:w-[529px] h-auto lg:h-[610px] bg-gradient-to-r from-[#0C59C1] to-[#0619C1]"
+        class="text-block flex flex-col justify-between text-white rounded-[20px] p-4 lg:p-[33px] w-full min-w-0 lg:min-h-[610px] bg-gradient-to-r from-[#0C59C1] to-[#0619C1]"
       >
         <div>
           <h2
@@ -38,7 +38,7 @@
       <!-- Bloc image -->
       <div
         ref="imgBlock"
-        class="img-block w-full lg:w-[529px] h-[300px] lg:h-[610px] rounded-[20px] overflow-hidden"
+        class="img-block w-full min-w-0 h-[300px] lg:min-h-[610px] rounded-[20px] overflow-hidden"
       >
         <img
           src="/src/assets/images/Expertise/640308da05eb6a6900a98e767c98e2764dabefaa.webp"

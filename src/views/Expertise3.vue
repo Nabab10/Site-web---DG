@@ -7,9 +7,8 @@
     <Container>
      <Mesures />
      <Liste />
+     <Faq />
     </Container>
-    <Faq />
-    
     <Footer />
   </div>
 </template>

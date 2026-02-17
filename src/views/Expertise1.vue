@@ -1,14 +1,12 @@
 <template>
   <div>
-    <Meta
-      title="RNI / Conformité électromagnétique – DELCOM Group"
+    <Meta title="RNI / Conformité électromagnétique – DELCOM Group"
       description="Mesures et audits des rayonnements électromagnétiques (RNI HF/BF), contrôle de conformité radioélectrique. DELCOM Group, agréé ARCEP." />
     <Hero />
     <Container>
       <Mesures />
       <Liste />
     </Container>
-
     <Faq />
     <Footer />
   </div>
