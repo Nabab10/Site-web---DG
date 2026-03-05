@@ -43,7 +43,6 @@
                  border border-[#B4B4B5] rounded-[5px] focus:outline-none focus:ring-2 focus:ring-blue-400
                  placeholder:text-[14px] sm:placeholder:text-[15px] md:placeholder:text-[18px] lg:placeholder:text-[24px]
                  placeholder:leading-[100%] placeholder:text-left placeholder:text-[#696868]"
-          required
         />
 
         <input
@@ -55,7 +54,6 @@
                  border border-[#B4B4B5] rounded-[5px] focus:outline-none focus:ring-2 focus:ring-blue-400
                  placeholder:text-[14px] sm:placeholder:text-[15px] md:placeholder:text-[18px] lg:placeholder:text-[24px]
                  placeholder:leading-[100%] placeholder:text-left placeholder:text-[#696868]"
-          required
         />
       </div>
 
@@ -64,22 +62,19 @@
         v-model="form.email"
         type="email"
         placeholder="Adresse Email"
-        class="w-full sm:w-[90%] md:w-[95%] lg:w-[1018px] h-[45px] sm:h-[50px] md:h-[55px] lg:h-[58px]
+        class="mx-auto w-full max-w-[95%] sm:max-w-[90%] md:max-w-[85%] lg:max-w-[1080px] h-[45px] sm:h-[50px] md:h-[55px] lg:h-[58px]
                px-3 sm:px-4 md:px-5 lg:px-[55px] py-1.5 sm:py-2 md:py-2.5 lg:py-[14px]
                border border-[#B4B4B5] rounded-[5px] focus:outline-none focus:ring-2 focus:ring-blue-400
                placeholder:text-[14px] sm:placeholder:text-[15px] md:placeholder:text-[18px] lg:placeholder:text-[24px]
                placeholder:leading-[100%] placeholder:text-left placeholder:text-[#696868]"
-        required
       />
 
       <select
   v-model="form.pays"
-  class="w-full sm:w-[90%] md:w-[95%] lg:w-[1018px] h-[45px] sm:h-[50px] md:h-[55px] lg:h-[58px]
+  class="mx-auto w-full max-w-[95%] sm:max-w-[90%] md:max-w-[85%] lg:max-w-[1080px] h-[45px] sm:h-[50px] md:h-[55px] lg:h-[58px]
          px-3 sm:px-4 md:px-5 lg:px-[55px] py-1.5 sm:py-2 md:py-2.5 lg:py-[14px]
          border border-[#B4B4B5] rounded-[5px] focus:outline-none focus:ring-2 focus:ring-blue-400
-         bg-white text-[14px] sm:text-[15px] md:text-[18px] lg:text-[24px] leading-[100%] text-left text-[#696868]"
-  required
->
+         bg-white text-[14px] sm:text-[15px] md:text-[18px] lg:text-[24px] leading-[100%] text-left text-[#696868]">
   <option value="" disabled>Sélectionnez votre pays</option>
 
   <option>Afghanistan</option>
@@ -303,24 +298,10 @@
 </select>
 
 
-      <!-- Formation -->
-      <select
-        v-model="form.formation"
-        class="w-full sm:w-[90%] md:w-[95%] lg:w-[1018px] h-[45px] sm:h-[50px] md:h-[55px] lg:h-[58px]
-               px-3 sm:px-4 md:px-5 lg:px-[55px] py-1.5 sm:py-2 md:py-2.5 lg:py-[14px]
-               border border-[#B4B4B5] rounded-[5px] focus:outline-none focus:ring-2 focus:ring-blue-400
-               bg-white text-[14px] sm:text-[15px] md:text-[18px] lg:text-[24px] leading-[100%] text-left text-[#696868]"
-        required
-      >
-        <option value="" disabled>Sélectionnez une formation</option>
-        <option>Réseaux (Cisco NetAcad) / Networking (Cisco NetAcad)</option>
-        <option>Fibre optique / Fiber optics (théorie + pratique)</option>
-      </select>
-
       <!-- Niveau -->
       <select
         v-model="form.niveau"
-        class="w-full sm:w-[90%] md:w-[95%] lg:w-[1018px] h-[45px] sm:h-[50px] md:h-[55px] lg:h-[58px]
+        class="mx-auto w-full max-w-[95%] sm:max-w-[90%] md:max-w-[85%] lg:max-w-[1080px] h-[45px] sm:h-[50px] md:h-[55px] lg:h-[58px]
                px-3 sm:px-4 md:px-5 lg:px-[55px] py-1.5 sm:py-2 md:py-2.5 lg:py-[14px]
                border border-[#B4B4B5] rounded-[5px] focus:outline-none focus:ring-2 focus:ring-blue-400
                bg-white text-[14px] sm:text-[15px] md:text-[18px] lg:text-[24px] leading-[100%] text-left text-[#696868]"
@@ -348,23 +329,9 @@
          placeholder:text-[#696868]"
   required
 ></textarea>
-
-
       <select
-        v-model="form.engager"
-        class="w-full sm:w-[90%] md:w-[95%] lg:w-[1018px] h-[45px] sm:h-[50px] md:h-[55px] lg:h-[58px]
-               px-3 sm:px-4 md:px-5 lg:px-[55px] py-1.5 sm:py-2 md:py-2.5 lg:py-[14px]
-               border border-[#B4B4B5] rounded-[5px] focus:outline-none focus:ring-2 focus:ring-blue-400
-               bg-white text-[14px] sm:text-[15px] md:text-[18px] lg:text-[24px] leading-[100%] text-left text-[#696868]"
-        required
-      >
-        <option value="" disabled>Êtes-vous prêt à vous engager serieusement ?</option>
-        <option>Oui</option>
-        <option>Non</option>
-      </select>
-      <select
-        v-model="form.niveau"
-        class="w-full sm:w-[90%] md:w-[95%] lg:w-[1018px] h-[45px] sm:h-[50px] md:h-[55px] lg:h-[58px]
+        v-model="form.connu"
+        class="mx-auto w-full max-w-[95%] sm:max-w-[90%] md:max-w-[85%] lg:max-w-[1080px] h-[45px] sm:h-[50px] md:h-[55px] lg:h-[58px]
                px-3 sm:px-4 md:px-5 lg:px-[55px] py-1.5 sm:py-2 md:py-2.5 lg:py-[14px]
                border border-[#B4B4B5] rounded-[5px] focus:outline-none focus:ring-2 focus:ring-blue-400
                bg-white text-[14px] sm:text-[15px] md:text-[18px] lg:text-[24px] leading-[100%] text-left text-[#696868]"
@@ -380,7 +347,7 @@
 
       <select
         v-model="form.pages"
-        class="w-full sm:w-[90%] md:w-[95%] lg:w-[1018px] h-[45px] sm:h-[50px] md:h-[55px] lg:h-[58px]
+        class="mx-auto w-full max-w-[95%] sm:max-w-[90%] md:max-w-[85%] lg:max-w-[1080px] h-[45px] sm:h-[50px] md:h-[55px] lg:h-[58px]
                px-3 sm:px-4 md:px-5 lg:px-[55px] py-1.5 sm:py-2 md:py-2.5 lg:py-[14px]
                border border-[#B4B4B5] rounded-[5px] focus:outline-none focus:ring-2 focus:ring-blue-400
                bg-white text-[14px] sm:text-[15px] md:text-[18px] lg:text-[24px] leading-[100%] text-left text-[#696868]"
@@ -440,6 +407,8 @@
 </template>
 
 <script>
+import { useFormationStore } from '@/stores/formation.store'
+
 export default {
   name: "Formulaire",
   data() {
@@ -471,9 +440,24 @@ export default {
     observer.observe(this.$refs.sectionRef);
   },
   methods: {
-    handleSubmit() {
-      console.log("Form submitted:", this.form);
-      alert("Formulaire envoyé !");
+    async handleSubmit() {
+      const formationStore = useFormationStore()
+
+      await formationStore.submitApplication(this.form, 'FIBRE_OPTIC')
+
+      this.form = {
+        nom: "",
+        prenoms: "",
+        email: "",
+        pays: "",
+        formation: "",
+        niveau: "",
+        motivation: "",
+        engager: "",
+        connu: "",
+        pages: "",
+        reseaux: []
+      }
     },
   },
 };

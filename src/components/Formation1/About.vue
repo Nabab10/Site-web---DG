@@ -34,21 +34,21 @@
     <!-- Image -->
     <div class="horizon-image w-full lg:w-1/2 order-2 lg:order-1 overflow-hidden mt-6 lg:mt-0">
       <img
-        :src="aboutImage"
+        :src="cyber_ccna"
         alt="Formation Réseaux & Cybersécurité - DELCOM GROUP"
-        class="w-full h-[280px] sm:h-[360px] lg:h-[500px] object-cover lg:rounded-br-[150px]"
+        class="w-full h-[280px] sm:h-[360px] lg:h-[500px] object-cover "
       />
     </div>
   </section>
 </template>
 
 <script>
-import aboutImage from '@/assets/images/A-Propos/62ca323dc4b9fdc6e0ea1cd16eb2e2b52186d381.webp'
+import cyber_ccna from '@/assets/images/formations/ccna_cyberops_formation.jpg'
 
 export default {
   name: "FormationReseauxAbout",
   data() {
-    return { aboutImage }
+    return { cyber_ccna }
   },
   mounted() {
     const observer = new IntersectionObserver(
@@ -73,12 +73,6 @@ export default {
   opacity: 0;
   transform: translateY(40px);
   transition: opacity 0.8s ease-out, transform 0.8s ease-out;
-}
-
-.horizon-image {
-  opacity: 0;
-  transform: translateX(-60px);
-  transition: opacity 0.9s ease-out, transform 0.9s ease-out;
 }
 
 /* Visible */

@@ -34,7 +34,7 @@
     <!-- Image -->
     <div class="horizon-image w-full lg:w-1/2 order-2 lg:order-1 overflow-hidden mt-6 lg:mt-0">
       <img
-        :src="aboutImage"
+        :src="fibre_optic_formation"
         alt="Formation Fibre optique - DELCOM GROUP"
         class="w-full h-[280px] sm:h-[360px] lg:h-[500px] object-cover lg:rounded-br-[150px]"
       />
@@ -43,12 +43,12 @@
 </template>
 
 <script>
-import aboutImage from '@/assets/images/A-Propos/62ca323dc4b9fdc6e0ea1cd16eb2e2b52186d381.webp'
+import fibre_optic_formation from '@/assets/images/formations/fo_formation.jpg'
 
 export default {
   name: "FormationFibreAbout",
   data() {
-    return { aboutImage }
+    return { fibre_optic_formation }
   },
   mounted() {
     const observer = new IntersectionObserver(
