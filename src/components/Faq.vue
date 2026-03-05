@@ -135,12 +135,8 @@ export default {
           question: "Quelles formations proposez-vous ?",
           answer:
             "Nous proposons des formations pratiques aux métiers du numérique, couvrant notamment les réseaux informatiques, les télécommunications, et les technologies de l'information. Nos formations sont conçues pour répondre aux besoins du marché et permettent d'acquérir des compétences directement applicables en entreprise."
-        },
-        {
-          question: "Comment obtenir un devis pour vos services ?",
-          answer:
-            "Pour obtenir un devis personnalisé, vous pouvez remplir le formulaire de demande de devis disponible sur notre site web ou nous contacter directement via nos coordonnées. Notre équipe analysera vos besoins et vous proposera une solution adaptée avec un devis détaillé dans les plus brefs délais."
         }
+      
       ]
     }
   },
