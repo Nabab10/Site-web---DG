@@ -178,8 +178,13 @@ import isocel1 from '@/assets/References/Copie de Pose et soudure de démarcatio
 import isocel2 from '@/assets/References/Copie de fixation du queue de cochon (1).jpg'  
 import QoS from '@/assets/images/services/qos.png'  
 import formation1 from '@/assets/References/Copie de IMG_20191001_125801 (1).jpg'  
-import formation2 from '@/assets/References/Copie de Remise de Attestation2 (1).jpg'  
+import formation2 from '@/assets/References/Copie de Remise de Attestation2 (1).jpg'   
+import agrement from '@/assets/images/Certification/Cert1.png'
 
+import formation3 from '@/assets/References/Copie de IMG_20191001_125938 (1).jpg'  
+import formation4 from '@/assets/References/Copie de Remise de Attestations (1).jpg'  
+import formation5 from '@/assets/References/Copie de IMG_20191002_115316 (1).jpg' 
+import formation6 from '@/assets/References/Copie de IMG_20191002_095931 (1).jpg'
 
 const isVisible = ref(false)
 const sectionRef = ref(null)
@@ -251,7 +256,7 @@ const cards = ref([
   },
   {
     id: 6,
-    image: QoS,
+    image: logo,
     title: 'Campagne de mesures de la qualité de service des réseaux mobiles pour quelques structures du Ministère de la Défense Nationale (MDN) du BENIN',
     
     zone: 'SUD',
@@ -261,7 +266,7 @@ const cards = ref([
   },
   {
     id: 7,
-    image: QoS,
+    image: logo,
     title: 'Réalisation de mesures de contrôles de la couverture et de la qualité de service de réseaux mobiles (30 arrondissements et 10 axes routiers)',
     
     autorite: 'MOOV AFRICA BENIN SA',
@@ -270,7 +275,7 @@ const cards = ref([
   },
   {
     id: 8,
-    image: QoS,
+    image: logo,
     title: 'Réalisation de mesures de contrôles de la couverture et de la qualité de service de réseaux mobiles (52 arrondissements)',
     
     zone: 'TOUT LE BENIN',
@@ -370,7 +375,7 @@ const cards = ref([
   },
   {
     id: 18,
-    image: formation1,
+    image: formation4,
     title: 'Mise à jour et intégration de modules sur une plateforme de formation et de gestion pédagogique',
     
     zone: 'SUD',
@@ -380,7 +385,7 @@ const cards = ref([
   },
   {
     id: 19,
-    image: formation1,
+    image: formation5,
     title: 'Mise à jour et intégration de modules sur une plateforme de formation et de gestion pédagogique',
     
     zone: 'SUD',
@@ -390,7 +395,7 @@ const cards = ref([
   },
   {
     id: 20,
-    image: formation1,
+    image: agrement,
     title: 'Agrément Centre de Formation Professionnelle Continue',
     
     zone: 'TOUT LE BENIN',
@@ -400,7 +405,7 @@ const cards = ref([
   },
   {
     id: 21,
-    image: formation1,
+    image: agrement,
     title: 'Agrément Centre de Formation Professionnelle Continue',
     
     zone: 'TOUT LE BENIN',
@@ -420,7 +425,7 @@ const cards = ref([
   },
   {
     id: 23,
-    image: formation2,
+    image: agrement,
     title: 'Agrément Centre de Formation Professionnelle Continue',
     
     zone: 'TOUT LE BENIN',
@@ -540,7 +545,7 @@ const cards = ref([
   },
   {
     id: 35,
-    image: formation2,
+    image: formation3,
     title: 'Formation CCNA au profit de 50 étudiants',
    
     zone: 'SUD',
@@ -550,7 +555,7 @@ const cards = ref([
   },
   {
     id: 36,
-    image: formation2,
+    image: formation6,
     title: 'Formation CyberOps au profit de 15 personnes',
   
     zone: 'SUD',
