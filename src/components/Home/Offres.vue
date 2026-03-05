@@ -19,7 +19,7 @@
         <!-- Image de fond avec effet zoom -->
         <div class="relative h-[280px] lg:h-[320px] overflow-hidden">
           <img 
-            :src="offres3" 
+            :src="offres1" 
             alt="RNI & CEM"
             class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
           />
@@ -43,7 +43,7 @@
 
           <!-- Titre -->
           <h3 class="text-[24px] lg:text-[28px] font-be-vietnam font-bold text-[#030C5B] mb-4 leading-tight group-hover:text-[#0619C1] transition-colors duration-300">
-            Conformité électromagnétique<br />/ EMF Compliance
+            Conformité électromagnétique<br />
           </h3>
 
           <!-- Description -->
@@ -79,7 +79,7 @@
         <!-- Image de fond avec effet zoom -->
         <div class="relative h-[280px] lg:h-[320px] overflow-hidden">
           <img 
-            :src="offres1" 
+            :src="offres2" 
             alt="QoS Mobile"
             class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
           />
@@ -139,7 +139,7 @@
         <!-- Image de fond avec effet zoom -->
         <div class="relative h-[280px] lg:h-[320px] overflow-hidden">
           <img 
-            :src="offres2" 
+            :src="offres3" 
             alt="IoT Appliqué"
             class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
           />
@@ -204,7 +204,7 @@
     <!-- Image -->
     <div class="relative h-[280px] lg:h-[320px] overflow-hidden">
       <img
-        :src="offres1"
+        :src="offres4"
         alt="Compatibilité électromagnétique"
         class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
       />
@@ -258,7 +258,7 @@
   >
     <div class="relative h-[280px] lg:h-[320px] overflow-hidden">
       <img
-        :src="offres2"
+        :src="offres5"
         alt="Fibre optique"
         class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
       />
@@ -307,7 +307,7 @@
   >
     <div class="relative h-[280px] lg:h-[320px] overflow-hidden">
       <img
-        :src="offres3"
+        :src="offres6"
         alt="Audit & conseil"
         class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
       />
@@ -356,8 +356,11 @@
 import { onMounted } from 'vue'
 import AOS from 'aos'
 import offres1 from '@/assets/images/offres/6afff83e16f39d963d87c2fadac318f9f4c079e2.webp'
-import offres3 from '@/assets/images/offres/2af1f809eb1b19eaba99653a30fde6f3d6585e0e.webp'
-import offres2 from '@/assets/images/offres/9f35e019cf4414586884de99e7caaec09fc172cc.webp'
+import offres2 from '@/assets/images/services/qos.png'
+import offres3 from '@/assets/images/services/iot.jpg'
+import offres4 from '@/assets/images/offres/9f35e019cf4414586884de99e7caaec09fc172cc.webp'
+import offres5 from '@/assets/images/services/fibre_optique.webp'
+import offres6 from '@/assets/images/services/audit.jpg'
 
 onMounted(() => {
   AOS.refresh()

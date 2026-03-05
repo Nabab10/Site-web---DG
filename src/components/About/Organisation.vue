@@ -10,7 +10,7 @@
 
     <!-- Direction -->
     <h2 class="org-subtitle w-full max-w-[1180px] font-bold text-[32px] text-[#0748b9] text-center relative after:block after:content-[''] after:w-[130px] after:h-[6px] after:mx-auto after:mt-2 after:bg-[#FFB700] after:rounded-[12px] transition-all duration-300">
-      Direction
+      Direction Générale 
     </h2>
 
     <!-- Cartes Direction -->

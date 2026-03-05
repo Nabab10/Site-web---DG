@@ -48,8 +48,7 @@ const typedText = ref("");
 
 onMounted(() => {
   let i = 0;
-  const speed = 45; // vitesse d'écriture (ms)
-
+  const speed = 45; 
   const typing = () => {
     if (i < fullText.length) {
       typedText.value += fullText[i];

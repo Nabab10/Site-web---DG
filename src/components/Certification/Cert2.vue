@@ -1,5 +1,5 @@
 <template>
-  <section class="w-full bg-[#e5e8e9] py-24 rounded-[40px]">
+  <section class="w-full bg-[#e5e8e9] py-24 ">
     <div
       class="max-w-[1200px] mx-auto px-6 flex flex-col lg:flex-row items-center gap-16"
     >
@@ -13,7 +13,7 @@
             href="https://www.travail.gouv.bj/"
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center justify-center gap-3 rounded-xl border border-[#F2DA46]/70 bg-[#F2DA46]/15 px-4 py-3 no-underline
+            class="inline-flex items-center justify-center gap-3  border border-[#F2DA46]/70 bg-[#F2DA46]/15 px-4 py-3 no-underline
                    hover:bg-[#F2DA46]/25 hover:border-[#F2DA46] transition
                    focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F2DA46] focus-visible:ring-offset-2"
           >
@@ -21,7 +21,7 @@
               class="text-[24px] sm:text-[28px] leading-tight text-[#1f5fa9] hover:text-[#0C59C1] transition"
               style="font-family: 'Poppins', sans-serif;"
             >
-              CERTIFICAT PORTANT HABILITATION DES CENTRES ET CABINETS DE FORMATION CONTINUE 
+              CERTIFICAT PORTANT HABILITATION DES CENTRES ET CABINETS DE FORMATION CONTINUE  2025-2027
             </h2>
 
             <svg
@@ -52,7 +52,7 @@
             :key="index"
             class="min-w-full flex justify-center"
           >
-            <div class="overflow-hidden rounded">
+            <div class="overflow-hidden ">
               <img
                 :src="img"
                 alt="NCA Electrical License"

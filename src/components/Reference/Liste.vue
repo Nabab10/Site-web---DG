@@ -131,16 +131,15 @@
 <script setup>
 import { ref, computed, onMounted, watch } from 'vue'
 import logo from '@/assets/References/a727b9d5ed45da62d90e9e5147106250ddff568b.webp'
+import mapcom_fo from '@/assets/images/ressources/fo_mapcomm.jpg'
 
-/* Animation */
+
 const isVisible = ref(false)
 const sectionRef = ref(null)
 
 onMounted(() => {
-  // Afficher immédiatement le contenu, puis ajouter l'animation si nécessaire
   isVisible.value = true
   
-  // Optionnel : animation au scroll pour un effet plus fluide
   const observer = new IntersectionObserver(([entry]) => {
     if (entry.isIntersecting) {
       isVisible.value = true
@@ -153,9 +152,6 @@ onMounted(() => {
   }
 })
 
-/* =========================
-   📝 SAISIE DES CARTES ICI
-   ========================= */
 const cards = ref([
   {
     id: 1,

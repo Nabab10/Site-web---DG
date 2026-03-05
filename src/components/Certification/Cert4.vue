@@ -21,7 +21,7 @@
               class="text-[24px] sm:text-[28px] leading-tight text-[#1f5fa9] hover:text-[#0C59C1] transition"
               style="font-family: 'Poppins', sans-serif;"
             >
-              CERTIFICAT PORTANT HABILITATION DES CENTRES ET CABINETS DE FORMATION PROFESSIONNELLE CONTINUE 
+              CERTIFICAT PORTANT HABILITATION DES CENTRES ET CABINETS DE FORMATION PROFESSIONNELLE CONTINUE 2019-2021
             </h2>
 
             <svg
