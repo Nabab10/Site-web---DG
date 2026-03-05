@@ -27,10 +27,10 @@
           data-aos="fade-up" 
           data-aos-delay="400"
           class="flex justify-center lg:justify-start">
-          <button class="savoir-btn">
+          <router-link to="/a-propos" class="savoir-btn">
             <span class="savoir-text">En savoir plus</span>
             <img src="@/assets/images/maki_arrow.png" alt="Arrow" class="savoir-icon" />
-          </button>
+          </router-link>
         </div>
       </div>
 

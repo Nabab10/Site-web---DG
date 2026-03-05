@@ -307,7 +307,7 @@ onBeforeUnmount(() => {
 }
 
 .router-link-active {
-  color: #F2DA46;
+  
 }
 
 .router-link-active::after {
